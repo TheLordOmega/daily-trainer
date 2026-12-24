@@ -1,0 +1,101 @@
+{
+ "id": "./",
+ "name": "Daily Trainer",
+ "short_name": "Trainer",
+ "description": "Chess with Stockfish, C++ and Chinese. One lesson a day in each.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#15162b",
+ "theme_color": "#f6f6fb",
+ "lang": "en",
+ "categories": [
+  "education"
+ ],
+ "launch_handler": {
+  "client_mode": "navigate-existing"
+ },
+ "icons": [
+  {
+   "src": "icons/192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/mask192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/mask512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icons/shot1.png",
+   "sizes": "1080x2160",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "icons/shot2.png",
+   "sizes": "1080x2160",
+   "type": "image/png",
+   "form_factor": "narrow"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Puzzles",
+   "url": "./#do=puzzles",
+   "icons": [
+    {
+     "src": "icons/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "My mistakes",
+   "url": "./#do=mistakes",
+   "icons": [
+    {
+     "src": "icons/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Repeat words",
+   "url": "./#do=words",
+   "icons": [
+    {
+     "src": "icons/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "My games",
+   "url": "./#games",
+   "icons": [
+    {
+     "src": "icons/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

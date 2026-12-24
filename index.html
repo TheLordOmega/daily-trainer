@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daily trainer</title>
+<meta name="claude:search" content="A daily learning trainer with one lesson a day for chess, C++ and Mandarin Chinese over 28 days. Stockfish 19 reviews your games move by move, trains you with rated puzzles and plays against you. Read your own C++ book inside the page with your reading counted, run C++ code in the browser, and learn Chinese by ear, by writing and with dialogues. It keeps a streak and points, and sends reminders when installed as a desktop app.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<link rel="stylesheet" href="engine/pieces.css">
+<link rel="stylesheet" href="app.css">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/192.png">
+<meta name="theme-color" content="#f6f6fb">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<div id="app">
+  <nav id="nav" aria-label="Main"></nav>
+  <main id="main"></main>
+</div>
+<div id="lesson" hidden role="dialog" aria-modal="true" aria-label="Lesson"></div>
+<script src="pwa.js"></script>
+<script src="engine/chess.js"></script>
+<script src="engine/hanzi-writer.min.js"></script>
+<script src="data/chess.js"></script>
+<script src="data/code1.js"></script>
+<script src="data/code2.js"></script>
+<script src="data/zh.js"></script>
+<script src="data/learn.js"></script>
+<script src="core.js"></script>
+<script src="board.js"></script>
+<script src="review.js"></script>
+<script src="book.js"></script>
+<script src="code.js"></script>
+<script src="zh.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
