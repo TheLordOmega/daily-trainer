@@ -39,6 +39,9 @@
     notif: () => window.Notification?.permission == 'granted' ? 'granted' : 'off',
     askNotif: async () => { if (!window.Notification) return say('Open this page in Chrome for notifications.'); const p = await Notification.requestPermission(); event(); if (p == 'granted') code(); else if (p == 'denied') say('Blocked. Press the icon left of the address, then Permissions.') },
     testNotif: async () => { await swr; reg?.showNotification('It works', { body: 'Your reminders come like this.', icon: 'icons/192.png', badge: 'icons/badge.png', tag: 'test', data: '#today' }) },
+    // One short line that the Claude widget reads: day, streak, points, next lesson of each subject, the last 7 days.
+    line: () => `Trainer ${day()}: ${streak()} days, ${xpAll()} points, lessons ${KEYS.map(k => next(k) || 29).join('.')}, week ${Array.from({ length: 7 }, (_, i) => +active(addDays(i - 6))).join('')}`,
+    toWidget: async () => { const text = window.TrainerApp.line(); try { if (nav.share) await nav.share({ text }); else { await nav.clipboard.writeText(text); say('Copied. Paste it in the widget.') } LS.set('tow', text); event() } catch { } },
     pinWidget: () => { install(); return true },
   };
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => applyTheme());
