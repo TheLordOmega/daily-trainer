@@ -1,0 +1,420 @@
+y1wsd|2R2k2/6p1/4K3/4P1Pp/7P/p2r4/8/8 b - -|d3d8 c8d8|400|hangingPiece,mateIn1,rookEndgame
+tMKnp|4r2k/4r2p/8/8/8/Pp6/1P4R1/1K5R w - -|g2h2 e7e1 h1e1 e8e1|400|mateIn2,rookEndgame
+rFCtP|6k1/p7/6K1/7p/8/1P2r3/P2R4/8 b - -|h5h4 d2d8 e3e8 d8e8|400|mateIn2,rookEndgame
+93z4v|1r6/4ppkp/p5p1/2R5/8/p1P5/1P3PPP/6K1 w - -|b2a3 b8b1|406|backRankMate,mateIn1,rookEndgame
+Kyuwi|3r4/1pp2k1p/8/4q3/8/8/PP3PPP/4R1K1 w - -|e1e5 d8d1 e5e1 d1e1|409|backRankMate,mateIn2,rookEndgame
+hSt6r|R7/5pkp/2rr2p1/p2P1p2/8/8/5PPP/3R2K1 w - -|d5c6 d6d1|410|backRankMate,hangingPiece,mateIn1,rookEndgame
+ceBks|4r1k1/p4ppp/2p2r2/5P2/4Q3/1P2P2P/P4P1K/3R4 b - -|e8e4 d1d8 e4e8 d8e8|423|backRankMate,mateIn2,rookEndgame
+GuLsv|8/4R3/5rpk/6p1/8/6K1/8/8 b - -|h6h5 e7h7|431|mateIn1,rookEndgame
+simiY|8/p3p2p/5kp1/1P6/P7/r7/6PP/3R3K w - -|d1d4 a3a1 d4d1 a1d1|431|backRankMate,mateIn2,rookEndgame
+wBJSH|4r2k/4Q1pp/pp3p2/7P/8/6P1/5P2/3R2K1 b - -|e8e7 d1d8 e7e8 d8e8|434|backRankMate,mateIn2,rookEndgame
+pUivU|8/3R4/8/6P1/8/r2pk2P/8/3K4 w - -|g5g6 a3a1|435|mateIn1,rookEndgame
+1ISXF|4r1k1/5ppp/8/pp2P3/3p4/3P3P/1PR2PP1/6K1 b - -|e8e5 c2c8 e5e8 c8e8|436|backRankMate,mateIn2,rookEndgame
+wUiwW|6k1/3r2pp/p3Pp2/1p1Np3/1P6/8/PP4PP/2R4K b - -|d7d5 c1c8 d5d8 c8d8|446|mateIn2,rookEndgame
+tNFs0|8/8/p7/5rp1/1P6/P5K1/8/4R2k b - -|f5f1 e1f1|447|hangingPiece,mateIn1,rookEndgame
+jBH32|4r2k/pRp3pp/4Qp2/8/8/2P4P/P4PP1/6K1 b - -|e8e6 b7b8 e6e8 b8e8|448|backRankMate,mateIn2,rookEndgame
+aOjpD|4r1k1/5pp1/p2p3p/1p1P4/8/P1Pq4/5PPP/3R2K1 w - -|d1d3 e8e1|449|backRankMate,mateIn1,rookEndgame
+LOvI9|5rk1/2p3p1/p6p/3q4/8/6P1/PPP4P/1K1R4 w - -|d1d5 f8f1 d5d1 f1d1|452|backRankMate,mateIn2,rookEndgame
+LxJLb|4rr2/pp4pk/7p/2q2p2/3P1P2/8/1P4PP/2R1R2K w - -|c1c5 e8e1|455|backRankMate,hangingPiece,mateIn1,rookEndgame
+tkXxl|8/2RR2pk/8/8/1r6/6pP/2p3P1/6K1 w - -|c7c2 b4b1 c2c1 b1c1 d7d1 c1d1|460|mateIn3,rookEndgame
+pSTcC|2r5/p4pkp/4p3/5p2/3P4/8/P4PPP/3R2K1 w - -|d1d2 c8c1 d2d1 c1d1|466|backRankMate,mateIn2,rookEndgame
+uEQpt|1k6/5R2/1K6/2P5/5p1r/8/8/8 b - -|h4h1 f7f8|473|mateIn1,rookEndgame
+55Zbc|8/1k6/1P4R1/8/1P5p/6pP/1r4P1/6K1 w - -|g6g4 b2b1|485|mateIn1,rookEndgame
+efzQo|2k4r/ppp3p1/8/5p2/5r2/1P2R2p/P4P1P/3R2K1 b - -|h8h6 e3e8|489|mateIn1,rookEndgame
+ZnOR9|5rk1/1p4pp/p7/8/3q4/P7/1PP2rPP/3RR2K w - -|d1d4 f2f1 e1f1 f8f1|494|backRankMate,mateIn2,rookEndgame
+9VIGz|2r2k2/4pp1p/2rp2pP/4P1P1/p7/Pp3P2/1P1R4/1K1R4 b - -|d6e5 d2d8 c8d8 d1d8|504|mateIn2,rookEndgame
+Jem5J|8/5r2/R2k4/1p2p3/p2pP3/P2P4/1P2K3/8 b - -|d6c7 a6a7 c7c6 a7f7|511|rookEndgame,skewer
+HOxGt|1r5k/8/p5pp/4p3/8/2P2P2/P2r2PP/3R3K w - -|d1d2 b8b1 d2d1 b1d1|513|backRankMate,mateIn2,rookEndgame
+Gi5yq|5R2/8/4r1p1/6P1/5K1k/8/8/8 b - -|e6a6 f8h8|514|mateIn1,rookEndgame
+RmWPq|5r1k/1p3Qpp/1p1p4/4p1P1/r3P2P/8/PP3P2/2R2RK1 b - -|f8f7 c1c8 f7f8 c8f8|516|backRankMate,mateIn2,rookEndgame
+CRBYm|R7/8/4p1p1/3p1k1p/P4P1P/2r1PK2/8/8 b - -|c3a3 a8f8|521|mateIn1,rookEndgame
+cExQb|3k4/1R3p2/1p1K1p2/p3p3/1r6/8/8/8 b - -|d8e8 b7b8|528|mateIn1,rookEndgame
+fJdEj|8/3R3p/5p2/8/PP1P4/5kP1/3r3P/6K1 w - -|g1f1 d2d1|530|mateIn1,rookEndgame
+8d1z2|8/r7/P4p2/3p1k2/R2P3K/7P/6P1/8 w - -|h4h5 a7h7|544|mateIn1,rookEndgame
+SPfUB|3r2k1/1p1P2pp/p5p1/8/8/P3P2r/5P2/2RR2K1 b - -|h3h5 c1c8 g8f7 c8d8|549|rookEndgame
+4PaHW|3r1rk1/4R2p/6p1/8/2p5/2R5/P5PP/6K1 w - -|c3c4 d8d1 e7e1 d1e1|557|mateIn2,rookEndgame
+cHmpw|1r6/3R1pk1/p6p/2p5/2p5/8/P4PPP/4R1K1 w - -|e1e7 b8b1 d7d1 b1d1 e7e1 d1e1|567|backRankMate,mateIn3,rookEndgame
+jebCV|4r1k1/p4ppp/1p3r2/8/3P4/4Q3/6PP/2RR3K b - -|e8e3 c1c8 e3e8 c8e8|567|backRankMate,mateIn2,rookEndgame
+viSBh|6k1/1R6/1p6/2p4r/8/4r1P1/PP3PP1/4R2K w - -|h1g1 e3e1|573|hangingPiece,mateIn1,rookEndgame
+5rPqw|8/7R/6p1/P4p2/1R6/4k3/r5PP/6K1 w - -|h7a7 a2a1 b4b1 a1b1|573|mateIn2,rookEndgame
+3jdXv|8/R7/2p1p3/1p1k4/3Pp1P1/1PP5/P4K2/2r5 b - -|c1c3 a7d7|574|mateIn1,rookEndgame
+AFcho|1r6/7p/2pp2p1/2p4k/p4K1P/P1PP1P2/1P3P2/1R6 b - -|h5h4 b1h1|574|mateIn1,rookEndgame
+Fntkl|7k/6pp/8/8/pR6/3r1P2/5KPP/8 b - -|a4a3 b4b8 d3d8 b8d8|574|backRankMate,mateIn2,rookEndgame
+fN3Qr|8/8/5k2/6R1/6pK/6P1/r6P/8 w - -|g5g4 a2h2|574|mateIn1,rookEndgame
+002vV|8/6k1/2R4p/5p1P/5P1K/6P1/8/r7 w - -|c6b6 a1h1|576|mateIn1,rookEndgame
+UG9nI|3r1r2/7p/p1R5/6k1/8/8/PPP5/1K1R4 w - -|d1d8 f8f1 d8d1 f1d1|577|backRankMate,mateIn2,rookEndgame
+28Aih|R7/8/8/6p1/5p2/6rk/8/5K2 b - -|g5g4 a8h8|580|mateIn1,rookEndgame
+C9Fab|4k3/4P3/r6p/5K2/pp1p1P2/8/PP2R3/8 w - -|f5e4 a6e6 e4d4 e6e2|581|rookEndgame,skewer
+hvxHI|8/6p1/8/6Pk/5K1P/8/p2r4/R7 b - -|h5h4 a1h1 d2h2 h1h2|582|mateIn2,rookEndgame
+ioQtj|6k1/p1p2ppp/8/8/P4P2/1r2rR2/6PP/1R5K w - -|f3e3 b3b1 e3e1 b1e1|582|backRankMate,hangingPiece,mateIn2,rookEndgame
+vOY3n|8/8/8/8/R7/K1k5/8/6r1 w - -|a4h4 g1a1|583|mateIn1,rookEndgame
+47LEh|5k2/1p3pp1/1PpK4/3p3R/rR5P/6P1/2r5/8 b - -|a4b4 h5h8|584|mateIn1,rookEndgame
+CwKnP|7r/8/8/kp6/8/2K5/7p/7R b - -|a5a4 h1a1|586|mateIn1,rookEndgame
+TFSs3|R7/8/8/8/6p1/8/1r5k/5K2 b - -|g4g3 a8h8|587|mateIn1,rookEndgame
+5jTBJ|8/pp6/8/5R2/2n5/1Pk5/P1P4r/1K6 w - -|b3c4 h2h1 f5f1 h1f1|587|mateIn2,rookEndgame
+dpJcn|8/4k3/4p2R/p4p2/5P2/P3P1p1/1r6/4K2R w - -|h1g1 b2b1 e1e2 b1g1|587|rookEndgame,skewer
+onYqN|8/7p/6p1/5pk1/8/4R2P/6K1/8 w - -|g2g3 f5f4 g3f3 f4e3|588|fork,rookEndgame
+OcROl|1r6/5ppp/4p3/4P3/5Pk1/4K3/1p6/6R1 b - -|g4f5 g1g5|589|mateIn1,rookEndgame
+QB70w|8/1kp3R1/p1r3p1/Pp2r1pp/8/1P6/5PPP/2R3K1 w - -|c1c6 e5e1|589|backRankMate,mateIn1,rookEndgame
+gLhU5|3r2k1/p1p1PRpp/1p6/8/P3r3/7P/2P3P1/5RK1 b - -|d8e8 f7f8 e8f8 e7f8q|590|advancedPawn,mateIn2,promotion,rookEndgame
+mIGqx|8/8/2R5/3p4/PR6/1P1k4/K4r2/5r2 w - -|a2a3 f1a1|590|mateIn1,rookEndgame
+RCrTM|8/r4R2/3Pp1k1/p1R1P2p/Pp4p1/1Pp2pP1/5K1P/8 b - -|g6f7 c5c7 a7c7 d6c7|592|advancedPawn,rookEndgame
+qGfb3|6R1/8/8/7P/6k1/5p2/7r/3K4 b - -|g4h5 g8h8 h5g4 h8h2|593|rookEndgame,skewer
+cBpni|r5k1/1R3pp1/r3p2p/2ppP3/P4P2/2P5/2P3PP/R5K1 w - -|g1f2 a6a4 a1a4 a8a4|595|rookEndgame
+cZjMw|8/3r4/8/2p1kp2/1pP5/1P1PKR2/1P6/8 w - -|f3f4 d7d3 e3d3 e5f4|595|deflection,rookEndgame
+4Hrnu|8/2r2p2/7k/5K1P/8/8/2p5/2R5 b - -|h6h5 c1h1|597|mateIn1,rookEndgame
+oPTsB|5k2/8/6RK/8/6P1/8/8/5r2 w - -|g4g5 f1h1|598|mateIn1,rookEndgame
+65SkB|8/8/2R1P3/3P1p1p/2p4P/K1k5/8/5r2 w - -|e6e7 f1a1|599|mateIn1,rookEndgame
+bXWEe|4k3/4p2R/3pP3/3P3p/4K3/8/7r/8 b - -|h5h4 h7h8|600|mateIn1,rookEndgame
+vj1yX|6k1/1p3ppp/P2p4/8/4P3/r2P2PP/2r1pR2/1R2K3 b - -|b7a6 b1b8 c2c8 b8c8|602|mateIn2,rookEndgame
+Numoa|2R5/p7/8/2P1kp2/1P3pK1/P1P1p3/2r5/8 w - -|g4f3 c2f2|604|mateIn1,rookEndgame
+yDNwO|8/p5pp/5p1k/1P6/5P2/6PP/7r/1R3K2 w - -|b1a1 h2h1 f1g2 h1a1|610|rookEndgame,skewer
+9oJC7|8/pp3p2/8/2pPkp2/2P1r3/5KP1/P1R4P/8 b - -|e4e1 c2e2 e1e2 f3e2|614|rookEndgame
+jpTu1|r7/p2k4/1pp5/7R/2P3pP/P2P2r1/4P3/R3K3 w Q -|h5g5 g3g1 e1d2 g1a1|615|rookEndgame,skewer
+0lumd|8/p2R4/1pp5/4k3/2P5/1P6/P3r3/1K6 b - -|a7a5 d7e7 e5f5 e7e2|616|rookEndgame,skewer
+rE08h|8/p4k1p/2r2p2/6p1/4P3/1P6/3p1PPP/3R2K1 w - -|f2f3 c6c1 g1f1 c1d1|616|pin,rookEndgame
+E1kSk|8/2r4p/3k2p1/1R2p1P1/2PK4/6P1/8/8 w - -|b5e5 c7c4 d4c4 d6e5|617|deflection,rookEndgame
+XiJvw|8/4k3/4P3/p2P4/P1p5/7r/4RK2/8 w - -|e2c2 h3h2 f2e3 h2c2|618|rookEndgame,skewer
+oZW5J|8/7p/6p1/p1R1kp2/p1P5/6P1/P2r3P/6K1 b - -|e5d4 c5d5 d4c4 d5d2|619|rookEndgame,skewer
+YPz87|5R2/2p3p1/1pr4k/1p3P1P/6K1/8/5P2/8 b - -|c6c5 f8h8|619|mateIn1,rookEndgame
+NSeGo|6k1/R6p/5Kp1/4p3/2r5/8/7P/8 b - -|e5e4 a7a8 c4c8 a8c8|620|mateIn2,rookEndgame
+RtLcY|8/8/5k2/5pRp/5P2/6PK/8/r7 w - -|g5h5 a1h1 h3g2 h1h5|621|rookEndgame,skewer
+lqo1h|1r6/1P2k3/7R/p2pP1p1/2rP2P1/2PK1P2/7P/8 b - -|b8b7 h6h7 e7e8 h7b7|621|rookEndgame,skewer
+iEh1z|2r3k1/3RKp1p/5P2/6P1/8/8/8/8 b - -|c8a8 d7d8 a8d8 e7d8 h7h6 g5h6|622|rookEndgame
+dOubQ|5r2/R7/5K2/5p2/5Pk1/6P1/8/8 w - -|a7f7 f8f7 f6f7 g4g3 f7e6 g3f4|622|rookEndgame
+yjI1N|8/3P3p/p1R5/5pk1/2br4/8/1P3RPP/7K w - -|c6c4 d4d1 f2f1 d1f1|622|backRankMate,mateIn2,rookEndgame
+a0vRD|r7/Prp5/2p1p1p1/4Pk1p/1P1p1P2/R4K2/5P1P/6R1 b - -|g6g5 g1g5|623|mateIn1,rookEndgame
+QNrpz|8/8/p3pRp1/3p4/r2Pk3/8/6K1/8 b - -|e4d4 f6f4 d4c5 f4a4|624|rookEndgame,skewer
+dc5pg|8/5kp1/p2R4/8/6PP/P1p1K3/2P5/2r5 w - -|e3d3 c1d1 d3c3 d1d6|625|rookEndgame,skewer
+pIwor|8/5r2/5P2/2p1p3/p1k5/K7/2P5/5R2 w - -|a3a4 f7a7|627|mateIn1,rookEndgame
+Quc1T|8/8/8/R7/5P1P/5kp1/7K/3r4 w - -|h2h3 d1h1|627|mateIn1,rookEndgame
+bMwu2|8/5p1p/5kpK/5r2/8/4R2P/5PP1/8 w - -|f2f3 f5h5|628|mateIn1,rookEndgame
+cQcRQ|8/8/p7/2p1k1r1/1pPp2Pp/1P1K1p2/P4P2/4R3 b - -|e5f4 e1e4|628|mateIn1,rookEndgame
+7W9M4|2RR4/5rkp/6p1/1p4P1/p7/5PKP/1r6/8 b - -|a4a3 d8g8|628|epauletteMate,mateIn1,rookEndgame
+iq1tY|8/1k6/7R/1Pp5/2r5/4K2p/8/8 w - -|h6h3 c4c3 e3f4 c3h3|629|rookEndgame,skewer
+ma5as|8/5pp1/8/R3kP2/4P2r/8/2K5/8 b - -|e5e4 a5a4 e4f5 a4h4|629|rookEndgame,skewer
+aPvSo|8/5p2/4kp2/2pR1p1p/1pP2K1P/1P2P1P1/r4P2/8 w - -|d5f5 a2f2 f4e4 f2f5|629|rookEndgame
+MECeb|4r3/8/2p4p/3k1p2/2p5/2P4P/4p1P1/4R1K1 b - -|d5e4 e1e2 e4d3 e2e8|631|rookEndgame,skewer
+e8lF7|8/7R/4p3/3k1p2/3rp3/6P1/5PKP/8 b - -|d4d2 h7d7 d5e5 d7d2|633|rookEndgame,skewer
+4ZTSd|6k1/pp3prp/2pR4/3p4/1P2r1PP/8/7K/6R1 b - -|e4g4 d6d8|633|backRankMate,mateIn1,rookEndgame
+fXv5h|8/2k5/2P1r3/p5Pp/8/6K1/2R3P1/8 b - -|e6c6 c2c6 c7c6 g5g6 a5a4 g6g7|635|advancedPawn,rookEndgame
+AAf6m|R7/8/6k1/6p1/4Pp2/5P2/6PK/1r6 w - -|h2h3 b1h1 h3g4 h1h4|635|mateIn2,rookEndgame
+Tukgl|2r5/3p1k2/1n1R1p1p/1R3P2/1P4P1/P7/7r/K7 w - -|b5b6 c8c1|636|mateIn1,rookEndgame
+6hh7n|8/p4pk1/1p3p2/2p5/8/2PPP1P1/P1P4r/2R2K2 w - -|d3d4 h2h1 f1e2 h1c1|636|rookEndgame,skewer
+YbK2o|8/p7/6Rp/4P3/PP3P2/2P2kP1/2r4P/6K1 w - -|g6d6 c2c1 d6d1 c1d1|637|mateIn2,rookEndgame
+y4ZDg|8/1R3p2/8/6Pp/5P1P/5k2/r7/5K2 w - -|b7f7 a2a1|639|mateIn1,rookEndgame
+Ru40K|5k1r/6p1/p6p/1p3p2/PR6/8/1P3PPP/6K1 b - -|b5a4 b4b8 f8e7 b8h8|640|rookEndgame,skewer
+m8Ddy|8/1p2r3/p7/1PPR4/P5k1/4Kp2/6p1/6R1 w - -|e3f2 e7e2|640|mateIn1,rookEndgame
+DVm2b|8/8/4k3/4rpp1/3p2Pp/1P1K1R1P/1P6/8 w - -|g4f5 e5f5 f3f5 e6f5|642|rookEndgame
+aTcRY|3Q4/2R5/8/4p1p1/5k2/3r1P2/5K2/8 b - -|d3d8 c7f7|642|mateIn1,rookEndgame
+ebz8m|8/5p2/4k3/1R6/7r/5P2/5K2/8 b - -|h4h6 b5b6 e6f5 b6h6|643|rookEndgame,skewer
+3HA0l|7r/1p4k1/p1p5/3p4/3Pp1p1/1P2P1P1/1P3PK1/R7 w - -|g2f1 h8h1 f1e2 h1a1|643|rookEndgame,skewer
+y21dD|7r/1R3R1p/p5pk/3p2P1/7P/6K1/r7/8 b - -|h6h5 f7h7 h8h7 b7h7|643|mateIn2,rookEndgame
+Bw1XZ|r4k2/5p2/1r2p1p1/p3P2p/R5PR/7P/5PK1/8 b - -|h5g4 h4h8 f8g7 h8a8|643|rookEndgame,skewer
+yOguQ|7R/8/8/5p2/5k2/r6p/8/6K1 b - -|f4f3 h8h3 f3g4 h3a3|644|rookEndgame,skewer
+MKhiQ|5k2/R7/2p2PKp/4p3/5p1P/5Pp1/2P5/1r6 b - -|g3g2 a7a8 b1b8 a8b8|644|mateIn2,rookEndgame
+qxVt9|8/1p4k1/p3r3/3p2P1/4p3/2P1K2R/PP6/8 b - -|g7g6 h3h6 g6g5 h6e6|645|rookEndgame,skewer
+b5w8Z|8/8/8/5R2/2r2p1k/5K2/8/8 b - -|h4h3 f5h5|648|mateIn1,rookEndgame
+b8Vm5|8/8/8/8/P2k4/7R/r2p4/3K4 b - -|a2a4 h3h4 d4d3 h4a4|648|rookEndgame,skewer
+MMH3a|8/8/p6p/4k2P/7r/PPR1K3/8/8 b - -|h4h5 c3c5 e5f6 c5h5|650|rookEndgame,skewer
+u8bd0|8/8/6p1/8/4p1kP/4P3/1r3PK1/7R w - -|h1h3 b2f2 g2f2 g4h3|651|deflection,rookEndgame
+I9UEM|7r/4k2p/p5p1/1pK1P3/4pP2/7P/P5P1/3R4 w - -|c5d4 h8d8 d4e4 d8d1|652|rookEndgame,skewer
+uGuoL|2r1k1r1/R4p2/1p2p3/3pP3/5P2/6P1/2P4P/5K1R b - -|c8c2 a7a8 e8e7 a8g8|655|rookEndgame,skewer
+7RN04|8/4k2R/1r5p/8/8/6P1/2r2P1P/6K1 b - -|e7f6 h7h6 f6f7 h6b6|655|rookEndgame,skewer
+a2gU6|7k/1R5p/1p4pP/p4rP1/3r4/KP6/8/8 b - -|d4d6 b7b8 d6d8 b8d8 f5f8 d8f8|655|mateIn3,rookEndgame
+xsRC5|6R1/pp2k1p1/6P1/8/7p/P7/1PP2r2/2K5 b - -|e7f6 g8f8 f6g5 f8f2|656|rookEndgame,skewer
+DTVLt|7k/3R3p/p4Pp1/1p6/3pr3/1P6/2P3P1/6K1 b - -|e4f4 d7d8|656|mateIn1,rookEndgame
+8ihMT|8/6pR/p3p3/1p1pPk2/3P4/1P6/1P3r2/2K5 b - -|g7g5 h7f7 f5e4 f7f2|656|rookEndgame,skewer
+4RHQD|6k1/7r/4P1P1/2p5/3p4/1p1P4/4RK2/8 b - -|h7g7 e6e7 g7e7 e2e7|658|advancedPawn,rookEndgame
+XLYAE|8/8/3R4/4rp2/7k/5K1P/8/8 b - -|h4h3 d6h6|658|mateIn1,rookEndgame
+QWXAg|8/8/8/8/5rk1/R3K3/8/8 w - -|e3d3 f4f3 d3d4 f3a3|658|rookEndgame,skewer
+O4LdE|8/8/2R5/P7/5p2/1r4k1/8/7K w - -|a5a6 b3b1 c6c1 b1c1|660|mateIn2,rookEndgame
+Te0f8|2R5/8/p2r4/1p6/3r1pp1/P6k/KPR4P/8 b - -|f4f3 c8h8 d6h6 h8h6|660|mateIn2,rookEndgame
+dlLZ4|8/k7/P6r/3PKp2/R4p2/8/8/8 w - -|e5f4 h6h4 f4f5 h4a4|661|rookEndgame,skewer
+xkHwQ|8/8/5K2/6rp/7k/6p1/8/3R4 b - -|g5g4 d1h1|663|mateIn1,rookEndgame
+YyUAK|8/8/1p4r1/3pk1pp/PR3p2/5P1P/5K2/8 b - -|e5d6 b4b6 d6d7 b6g6|663|rookEndgame,skewer
+bFd5W|6k1/8/6pp/5p2/3R1P2/3K2P1/7P/7r w - -|d4d6 h1d1 d3e3 d1d6|664|rookEndgame,skewer
+YkL3R|7R/8/8/5p2/5k2/1r5p/8/5K2 b - -|f4f3 h8h3 f3f4 h3b3|664|rookEndgame,skewer
+yOxSW|1R6/5ppk/7p/2P5/8/1K1P2P1/8/7r w - -|c5c6 h1b1 b3c4 b1b8|665|rookEndgame,skewer
+OwpEr|8/5K1P/7k/8/8/6r1/p7/5R2 b - -|h6h7 f1h1 g3h3 h1h3|666|mateIn2,rookEndgame
+zrOO9|8/2R3pk/7p/4P3/6PK/3r1r1P/8/q6R w - -|h1a1 f3h3|666|mateIn1,rookEndgame
+rHael|5R2/8/1r6/8/5p2/5k1p/5P1K/8 w - -|h2h3 b6h6|669|mateIn1,rookEndgame
+LIGw3|2r2k2/6pp/5p2/3Rp3/2pp4/6PP/2R2P2/5K2 w - -|f1e2 d4d3 e2d1 d3c2|669|advancedPawn,fork,rookEndgame
+2Tvd1|8/p3R3/1p2p3/2p5/8/2P2k2/r4P1P/6K1 w - -|e7e6 a2a1 e6e1 a1e1|669|mateIn2,rookEndgame
+SM2rt|3r4/4k3/2P3p1/1K3p1p/7P/1R3PP1/1P6/8 w - -|b5b6 d8b8 b6c5 b8b3|669|rookEndgame,skewer
+LUwsb|7k/1p4p1/1p5p/3P4/1r3P2/8/5P1P/3R2K1 b - -|h8g8 d5d6 b4f4 d6d7|670|advancedPawn,rookEndgame
+FyrDE|8/7R/8/7k/6r1/5K2/8/8 b - -|h5g5 h7g7 g5f6 g7g4|671|deflection,rookEndgame,skewer
+KRfav|8/3R4/4p1pk/4P3/1Pp5/2P1K2P/7r/8 w - -|e3d4 h2d2 d4c4 d2d7|671|rookEndgame,skewer
+gij5d|8/6r1/4pk2/3p4/R7/P3K3/5P2/8 b - -|f6e7 a4a7 e7d6 a7g7|672|rookEndgame,skewer
+5kD6A|8/8/8/8/8/K1R5/p7/k2r4 b - -|d1d2 c3c1|672|mateIn1,rookEndgame
+M5wYY|1R6/7p/4p3/1P2k1p1/6P1/3r3P/3p4/3K4 b - -|e5d6 b8d8 d6c5 d8d3|673|rookEndgame,skewer
+a5vKy|r7/7p/6p1/3k1p2/1p5P/1P1K2P1/P3RP2/8 w - -|d3c2 a8a2 c2d3 a2e2|676|rookEndgame
+gz5qF|7R/8/p4p2/P3rk2/8/P4K2/8/8 b - -|e5a5 h8h5 f5e6 h5a5|678|rookEndgame,skewer
+YnmJc|4k3/8/4KR2/4P3/8/8/8/r7 w - -|f6h6 a1a6 e6f5 a6h6|678|rookEndgame,skewer
+BN0uN|8/8/6p1/R4k1p/3pp2P/3r2P1/6K1/8 b - -|f5g4 a5g5|679|mateIn1,rookEndgame
+q34lG|8/5p2/p1r2kp1/1p6/8/2P5/KP6/7R b - -|g6g5 h1h6 f6e5 h6c6|679|rookEndgame,skewer
+SciD0|8/6k1/7p/1R5K/1p4P1/pP6/P4r2/8 w - -|b5b4 f2h2|680|mateIn1,rookEndgame
+fz6nU|8/8/2p5/p1k2rp1/P3K1Rp/7P/2P3P1/8 b - -|f5f4 g4f4 g5f4 e4f4|681|rookEndgame
+cUktH|8/2k2P2/4p2p/8/6P1/8/R6K/5r2 b - -|f1f7 a2a7 c7d6 a7f7|681|rookEndgame,skewer
+lgQ7t|8/5p2/1r3k2/7R/6pP/8/6P1/6K1 b - -|g4g3 h5h6 f6f5 h6b6|681|rookEndgame,skewer
+o9qe8|8/8/2p5/2P5/R7/1p6/p1k5/K7 w - -|a4a3 b3b2 a1a2 b2b1q|682|advancedPawn,mateIn2,promotion,rookEndgame
+lAoXP|1k6/1p3R2/p3p3/3p3P/3P4/4PK2/6P1/r7 w - -|h5h6 a1f1 f3e2 f1f7|684|rookEndgame,skewer
+IzGRP|8/p7/4k3/4P1pp/P7/1P4P1/7r/1R3K2 w - -|b3b4 h2h1 f1e2 h1b1|684|rookEndgame,skewer
+1Y7AX|2k5/1ppr1p2/1R6/4P3/P4p2/3r2P1/5P2/2R3K1 w - -|g3f4 d3d1 g1g2 d1c1|684|rookEndgame
+TpVpA|7r/4k1p1/p7/1pR5/5Pp1/8/PP5P/6K1 b - -|e7f8 c5c8 f8e7 c8h8|685|rookEndgame,skewer
+xex5i|8/8/2Pk4/1R6/P4p2/6p1/r5P1/6K1 w - -|b5b4 a2a1 b4b1 a1b1|686|mateIn2,rookEndgame
+qQO3H|R7/P4p2/6p1/7p/7P/5kP1/r4P2/5K2 w - -|a8f8 a2a1|686|mateIn1,rookEndgame
+k9xAW|4k3/4p3/2p5/P6r/P7/2P5/2RK4/8 w - -|c2a2 h5h2 d2d1 h2a2|687|rookEndgame,skewer
+XFzUe|3r2k1/5pp1/8/p6R/3p4/6PP/P4P1K/8 w - -|h2g1 d4d3 h5b5 d3d2|688|advancedPawn,rookEndgame
+oUGwY|8/8/8/pPr1k3/7R/5K2/2P5/8 b - -|c5b5 h4h5 e5d4 h5b5|689|rookEndgame,skewer
+uFhVF|2r5/5pkp/5p2/4p3/8/3PP3/6PP/1Rr2K1R w - -|b1c1 c8c1 f1f2 c1h1|690|rookEndgame,skewer
+gKHfH|8/8/5kr1/8/R7/3K4/8/8 w - -|d3e4 g6g4 e4d3 g4a4|690|rookEndgame,skewer
+ODVX1|8/1r3kp1/8/7R/8/8/2K5/8 b - -|g7g6 h5h7 f7f6 h7b7|690|rookEndgame,skewer
+CtQwp|8/8/pr3k1p/1pRK1Pp1/6P1/6P1/P7/8 b - -|a6a5 c5c6 b6c6 d5c6|691|rookEndgame
+8f9Ig|4R3/2p1P3/3k4/pp1r4/8/P1K5/1P6/8 b - -|d6d7 e8d8 d7e7 d8d5|692|rookEndgame,skewer
+gtIgg|8/r7/5K1k/5P2/8/1R5p/8/8 b - -|h3h2 b3h3|692|mateIn1,rookEndgame
+kAbM5|5R2/8/6kp/6r1/4K3/5P2/8/8 b - -|g5g1 f8g8 g6f6 g8g1|692|rookEndgame,skewer
+geGRq|7k/P5pp/8/8/8/5P1P/6r1/R2qK3 w - -|e1d1 g2g1 d1d2 g1a1|693|rookEndgame,skewer
+RUY2z|8/p7/1p1p4/3k1R2/r7/3P2K1/8/8 b - -|d5d4 f5f4 d4d3 f4a4|694|rookEndgame,skewer
+LxIcC|r2r1k2/3PRppp/2p5/1p6/2p5/2P5/5PPP/4R1K1 b - -|a8a7 e7e8 d8e8 d7e8q|694|advancedPawn,mateIn2,promotion,rookEndgame
+QWm6f|8/7p/5k2/4pP2/6PP/7r/1p2K3/1R6 w - -|b1b2 h3h2 e2e3 h2b2|694|rookEndgame,skewer
+VX9qP|5k2/4R3/3K4/8/3r4/8/8/8 w - -|d6e6 d4e4 e6d5 e4e7|695|deflection,rookEndgame,skewer
+kwGxg|3k2r1/pR4pp/5p2/2p2K2/8/P4P1P/8/8 b - -|a7a6 b7b8 d8e7 b8g8|697|rookEndgame,skewer
+UYlRx|5k2/3r2p1/7p/4PK2/6PP/8/8/8 b - -|f8f7 e5e6 f7f8 e6d7|699|advancedPawn,fork,rookEndgame
+ROEXD|2R5/5R2/5Ppk/7p/3rp2P/8/1r4P1/7K b - -|e4e3 c8h8|699|mateIn1,rookEndgame
+2iA9U|8/p6R/2r2k2/2P2pp1/4p3/4P3/P5P1/6K1 b - -|a7a6 h7h6 f6e5 h6c6|699|rookEndgame,skewer
+VkGsr|8/6k1/4R2p/2P3p1/4P3/1P2rp2/P6P/7K w - -|e4e5 e3e1|702|mateIn1,rookEndgame
+Fh8zw|8/6R1/7p/r7/4k3/6K1/6P1/8 b - -|a5g5 g7g5 h6g5 g3g4|702|rookEndgame
+Uo3KU|8/8/1p3p1R/1r5p/5k1P/5P2/4K3/8 b - -|f4f5 h6h5 f5g6 h5b5|703|rookEndgame,skewer
+wOBmT|8/5p2/4kr2/1p1p2RP/6P1/4p3/1PP3K1/8 w - -|g5f5 f6f5 g4f5 e6f5|703|rookEndgame
+NrtR7|5rk1/p5pp/8/8/4p3/1PR1R1P1/P1Pr2PP/6K1 w - -|e3e4 d2d1 e4e1 d1e1|705|mateIn2,rookEndgame
+lnHbV|8/8/8/1P1k4/5R2/5pK1/5P2/1r6 b - -|b1b5 f4f5 d5d6 f5b5|705|rookEndgame,skewer
+diaRg|3R4/1p3p2/2p1kp2/4p3/1P2P1P1/2P1K2P/8/2r5 w - -|e3d3 c1d1 d3e2 d1d8|706|rookEndgame,skewer
+UGsyl|5R2/5p2/8/1Pk4p/5p2/7P/1r4P1/6K1 b - -|c5b5 f8b8 b5c5 b8b2|706|rookEndgame,skewer
+H4cMl|8/8/4Rppk/7p/1p3P1K/4r1PP/8/8 w - -|e6e3 g6g5 f4g5 f6g5|706|mateIn2,rookEndgame
+xI4Mh|R7/5pp1/7p/p3k3/8/2K3P1/r3PP1P/8 b - -|a2e2 a8e8 e5d5 e8e2|708|rookEndgame,skewer
+Nifnh|4R3/pp6/2p2kp1/5r1p/7K/5P2/PPP5/8 b - -|f5f3 e8f8 f6e5 f8f3|709|rookEndgame,skewer
+yoAYN|1r6/8/2K5/1p4k1/1P6/1R4P1/8/8 w - -|b3c3 b8c8 c6b5 c8c3|710|rookEndgame,skewer
+Vrorf|8/2R5/8/3Bpp2/3k1p1P/8/3r4/6K1 b - -|d4d5 c7d7 d5e6 d7d2|711|rookEndgame,skewer
+90rhs|8/8/2kr4/4K3/8/7R/8/8 w - -|h3h5 d6d5 e5e4 d5h5|711|rookEndgame,skewer
+0CyzE|6k1/1R1p3p/5p2/p1P5/2PK2P1/4P3/7P/r7 w - -|b7d7 a1d1 d4c3 d1d7|712|rookEndgame,skewer
+cMH9S|6k1/6pp/p7/8/2P3P1/1P1R1p2/r4n1P/5R1K w - -|f1f2 a2a1 d3d1 a1d1 f2f1 d1f1|712|mateIn3,rookEndgame
+mzMEM|8/1p6/8/1K1kp3/P5r1/3P4/8/2R5 b - -|d5d4 c1c4 d4d3 c4g4|712|rookEndgame,skewer
+0z3WJ|2R5/8/1k6/8/K7/8/8/5r2 b - -|f1b1 c8b8 b6c6 b8b1|712|rookEndgame,skewer
+zH3uD|8/8/3pk2r/8/8/3p4/R6P/4K3 b - -|d6d5 a2a6 e6f5 a6h6|715|rookEndgame,skewer
+cfTG0|rk6/6R1/ppK5/2p5/P7/8/8/8 b - -|a8a7 g7g8|717|mateIn1,rookEndgame
+eW2HZ|8/5k1p/4p3/p1rr2p1/4p3/7P/PPR1RPP1/6K1 w - -|g1f1 d5d1 e2e1 d1e1 f1e1 c5c2|717|rookEndgame
+M37Q7|8/4R3/8/r7/6PR/6kP/8/6K1 w - -|h4h5 a5a1 e7e1 a1e1|717|mateIn2,rookEndgame
+s3Hfm|8/p3r2p/R7/1p3ppk/1P1Pp3/2P1K1PP/1P6/8 w - -|a6c6 f5f4 g3f4 g5f4|719|rookEndgame
+yboyd|5R2/8/8/4k1p1/7p/7P/5PK1/5r2 b - -|f1e1 f8e8 e5f5 e8e1|719|rookEndgame,skewer
+jvoLE|R7/4rppk/1p6/p6P/6PK/1r6/8/8 b - -|h7h6 a8h8|720|mateIn1,rookEndgame
+LKSkv|2k3r1/1pp2p1p/p7/r7/3P1R2/1P1PP3/7R/7K w - -|f4f7 a5a1 f7f1 a1f1|722|mateIn2,rookEndgame
+5tTVv|8/3R4/p2P1kp1/8/P1p1rp2/2K5/8/8 b - -|f6e6 d7e7 e6f6 e7e4|722|rookEndgame,skewer
+zfpTi|3r2r1/p4R1p/2p5/2k1P3/8/8/Pq5P/1R5K w - -|b1b2 d8d1 f7f1 d1f1|723|mateIn2,rookEndgame
+EdRDu|8/2r5/2P2k2/2PP2p1/6p1/P7/4K3/8 b - -|f6e5 d5d6 c7c6 d6d7 c6c5 d7d8q|723|advancedPawn,promotion,rookEndgame
+dLkkp|8/6pk/1R2R2p/3rPp2/5P2/8/r3K1PP/8 w - -|e2f3 d5d3|723|mateIn1,rookEndgame
+sm0ST|2kr4/1pp2ppp/8/8/1PP2P2/P3p2P/1R1R2P1/5K2 b - -|d8d2 b2d2 e3d2 f1e2 d2d1q e2d1|723|rookEndgame
+notNp|7R/8/4p3/4k3/4p3/r7/4K3/8 b - -|a3a5 h8h5 e5d4 h5a5|723|rookEndgame,skewer
+UT0Kq|7R/4Pk1p/4r1p1/8/8/6P1/7P/7K b - -|e6e7 h8h7 f7f6 h7e7|724|rookEndgame
+tzMrD|8/8/4pk2/PR4p1/1K6/2P5/8/r7 w - -|b5b8 a1b1 b4c5 b1b8|724|rookEndgame,skewer
+vToTn|2k5/2P4R/2r2K2/8/8/8/8/8 w - -|f6e7 c6c7 e7d6 c7h7|725|rookEndgame,skewer
+NPV2l|8/ppR5/8/6p1/6rk/1P3K2/P7/8 b - -|g4b4 c7h7|726|mateIn1,rookEndgame
+sB36i|8/R7/1p6/2p2kp1/5r1p/1PP4K/1P4P1/8 b - -|f4f2 a7f7 f5e4 f7f2|726|rookEndgame,skewer
+Fslw5|6k1/5p2/4p3/P3P1p1/4r3/R7/5K2/8 b - -|e4e5 a5a6 e5c5 a6a7|726|advancedPawn,rookEndgame
+ok8L4|8/1kp4r/2R1p3/Pr6/R7/3P4/5PP1/6K1 w - -|c6e6 b5b1 e6e1 b1e1|727|mateIn2,rookEndgame
+PayVt|8/6k1/3PR2p/8/6PP/4K3/8/3r4 w - -|h4h5 d1e1 e3d4 e1e6|727|rookEndgame,skewer
+xtBPY|3r3k/3P2pp/1r1R4/8/8/6P1/P5P1/4R1K1 b - -|b6d6 e1e8 d8e8 d7e8q|728|advancedPawn,backRankMate,mateIn2,promotion,rookEndgame
+gZukg|8/2P2k2/7R/6p1/5pK1/8/6P1/2r5 b - -|c1c7 h6h7 f7e6 h7c7|729|rookEndgame,skewer
+IYF0t|R7/8/6pk/5p2/5P1P/7r/5K2/8 b - -|h3h4 a8h8 h6g7 h8h4|729|rookEndgame,skewer
+bIrvY|2r5/2P4R/pk1K4/8/8/8/7P/8 w - -|d6d7 c8c7 d7e6 c7h7|729|rookEndgame,skewer
+KuOvQ|8/8/3k4/1PR2K2/8/8/8/1r6 w - -|c5e5 b1f1 f5e4 f1e1|729|rookEndgame
+3xHyR|4r3/RbP5/8/8/8/K1k5/8/8 w - -|a7b7 e8a8 b7a7 a8a7|731|mateIn2,rookEndgame
+azHiv|8/8/1P1P4/2p4p/2P1K3/5r2/6k1/8 b - -|f3b3 d6d7 b3b6 d7d8q|731|advancedPawn,promotion,rookEndgame
+JGydi|7r/8/8/8/2k5/3R4/4K3/8 w - -|e2d2 h8h2 d2e3 h2h3|731|rookEndgame
+w9qoD|2R5/8/5kp1/4p2p/7P/3r2PK/8/8 b - -|d3f3 c8f8 f6e6 f8f3|732|rookEndgame,skewer
+XAdEV|5r2/pp3rkp/8/5Pp1/6P1/8/P4R1P/5R1K b - -|f7e7 f5f6 f8f6 f2f6|733|fork,rookEndgame
+oqPx2|6r1/6P1/5KP1/8/5k2/8/8/8 b - -|f4g4 f6f7 g8a8 g7g8q a8g8 f7g8|733|advancedPawn,promotion,rookEndgame
+fyVUc|8/p4r1k/R2K2p1/2p4p/2P5/P2P4/2P2PP1/8 w - -|f2f3 f7f6 d6c5 f6a6|734|rookEndgame,skewer
+MuGn0|2r5/8/4p3/2k2p2/7P/6P1/2p1KP2/2R5 b - -|c5c4 c1c2 c4d5 c2c8|734|rookEndgame,skewer
+flxC5|4r3/6p1/ppp1r2p/3pP1k1/P5P1/1PP3KP/4R3/4R3 b - -|g7g6 h3h4|735|mateIn1,rookEndgame
+ccTsP|8/8/3r1k2/1pR1ppp1/p7/P2r2PP/1PR2P2/2K5 w - -|c5c6 d3d1|735|mateIn1,rookEndgame
+Fb2n4|5R2/1P1k1p2/8/6p1/7p/1r5P/5KP1/8 b - -|b3b7 f8f7 d7c6 f7b7|735|rookEndgame
+QD8cz|6k1/pp4pp/7r/8/2PR1RP1/1P6/P3r3/6K1 b - -|h6h2 d4d8 e2e8 d8e8|736|mateIn2,rookEndgame
+eSxRp|1r6/7p/8/R5R1/2k1p3/4P1P1/7r/3K4 w - -|a5d5 b8b1|736|mateIn1,rookEndgame
+7x7gl|1R6/5p2/3pk2p/p1p5/4r3/6P1/1P3PKP/8 b - -|e4e2 b8e8 e6d5 e8e2|738|rookEndgame,skewer
+luyaQ|2r5/4R3/8/5P2/8/6P1/5kPK/8 w - -|f5f6 c8h8 e7h7 h8h7|738|mateIn2,rookEndgame
+vEuNO|2R5/8/4kp2/3p2pP/3P2P1/5P2/5K2/7r w - -|c8c2 h1h2 f2g3 h2c2|738|rookEndgame,skewer
+vUCZW|8/1R6/2p4p/k2p4/8/6PK/r6P/8 b - -|d5d4 b7a7 a5b4 a7a2|741|rookEndgame,skewer
+SK4m9|5k2/2R5/5K1p/p6P/8/7r/8/8 b - -|h3h5 c7c8|742|mateIn1,rookEndgame
+3nVmy|8/1p6/p7/7R/Pr2k3/5p2/5K2/8 b - -|b4a4 h5h4 e4d5 h4a4|743|rookEndgame,skewer
+atVlI|8/4K1r1/R7/7k/8/8/8/8 w - -|e7f6 g7g6 f6e5 g6a6|743|rookEndgame,skewer
+GnbEq|8/3k4/1r4p1/8/4K3/5P2/8/6R1 b - -|d7e6 g1g6 e6d7 g6b6|744|rookEndgame,skewer
+8vGga|8/R4p1p/2k3r1/3p4/5P2/3P4/5K1P/8 b - -|g6f6 a7a6 c6d7 a6f6|744|rookEndgame,skewer
+yIlU6|8/8/p1p4R/1pP2k2/2r5/3K4/8/8 b - -|c4c5 h6h5 f5e6 h5c5|744|rookEndgame,skewer
+3CTYJ|4r3/pp3R1p/5Pp1/3k4/5p1P/5P2/PP6/1K6 b - -|d5e5 f7e7 e5f6 e7e8|745|rookEndgame
+5POYa|8/1R4p1/p7/3Pk3/4P1K1/3P4/r7/8 w - -|b7g7 a2g2 g4f3 g2g7|746|rookEndgame,skewer
+8d2mD|8/8/1RK5/p7/Pr6/1Pk5/8/8 b - -|b4b3 b6b3 c3b3 c6b5 b3c3 b5a5|746|rookEndgame
+6R3QO|8/8/6p1/6Rp/5P2/p5PK/r6P/6k1 w - -|g5g6 a2h2|746|mateIn1,rookEndgame
+TiKwM|8/5P1p/8/8/8/pk2P2P/1rp5/R1K5 b - -|b2b1 a1b1 c2b1q c1b1 a3a2 b1a1|747|rookEndgame
+tWC2P|8/8/3k4/6R1/4PPK1/5P2/8/r7 w - -|g5g7 a1g1 g4f5 g1g7|747|rookEndgame,skewer
+7TWnJ|2R5/8/7k/8/5K1p/8/8/6r1 b - -|h6g6 c8g8 g6f7 g8g1|749|rookEndgame,skewer
+86O8D|1R4k1/p3R3/r1r1pp1p/3p2p1/5P2/7P/6PK/8 b - -|c6c8 b8c8|749|hangingPiece,mateIn1,rookEndgame
+gayoX|2rr1k2/2R2ppp/p1pP4/1p6/8/5P2/P4PKP/3R4 w - -|c7c8 d8c8 d6d7 c8d8|750|rookEndgame
+n1pbv|8/2p5/1p1p2r1/p2P4/4p3/2P2k2/3K4/5R2 b - -|f3g3 f1g1 g3f4 g1g6|750|rookEndgame,skewer
+StonP|8/3r3p/1k3p2/3p1P2/1p2P3/1P3K2/2R4P/8 w - -|c2d2 d5e4 f3e3 d7d2|751|discoveredAttack,rookEndgame
+LvGDi|8/1R6/3p4/3Pp3/4Pp1k/P6P/7r/5K2 b - -|h2h3 b7h7 h4g3 h7h3|751|rookEndgame
+SngQ6|6k1/5R2/6KP/8/6r1/8/8/8 w - -|g6f6 g4f4 f6e6 f4f7|752|rookEndgame
+B29p2|8/5R2/6p1/8/8/6kP/r7/6K1 w - -|f7e7 a2a1 e7e1 a1e1|752|mateIn2,rookEndgame
+rml6u|8/p5rp/8/3R1R2/8/P3P3/1PP1k2P/2K5 w - -|e3e4 g7g1 f5f1 g1f1 d5d1 f1d1|752|mateIn3,rookEndgame
+HugZj|8/7R/8/4K3/1k2P3/4r3/7p/8 b - -|e3e4 e5e4 h2h1r h7h1|753|hangingPiece,rookEndgame
+SlIYt|8/6pp/8/3k4/p1pp4/P4P1P/2RK2P1/8 w - -|c2b2 c4c3 d2c2 c3b2|754|advancedPawn,fork,rookEndgame
+whFWG|2r1r1k1/pp3ppp/8/3R4/8/3q4/PP3PPP/5K1R w - -|d5d3 c8c1 d3d1 c1d1|754|mateIn2,rookEndgame
+Qw2w3|8/8/4K2r/1R6/8/8/3k4/8 w - -|e6e5 h6h5 e5d6 h5b5|755|rookEndgame,skewer
+9NrPJ|8/1p3p2/6p1/1k1p1p1p/1P1P3P/2P1RK2/r5P1/8 b - -|a2a3 c3c4 b5c4 e3a3|756|discoveredAttack,rookEndgame
+MlzoS|8/8/8/8/4kr2/R5K1/8/8 b - -|e4f5 a3a5 f5e4 a5a4|756|rookEndgame
+ul8R9|8/2R5/2p1Rpk1/6p1/8/5PKP/P1rr2P1/8 w - -|c7c6 d2g2|756|epauletteMate,mateIn1,rookEndgame
+j3r0G|8/8/5K1k/8/8/3p3r/3R4/8 b - -|h3e3 d2h2 e3h3 h2h3|757|mateIn2,rookEndgame
+X7OKj|5r2/1Pk2p1p/6p1/2K5/6P1/5R2/6P1/8 w - -|f3f7 f8f7 b7b8r c7b8|757|hangingPiece,rookEndgame
+ox6s0|4R3/5p2/5P1P/3p1kP1/7K/6P1/r7/8 w - -|e8e7 a2h2|758|mateIn1,rookEndgame
+xtLOO|2k5/7R/2P5/6Kp/6p1/6r1/8/8 w - -|g5h5 g3h3 h5g5 h3h7|758|rookEndgame,skewer
+jU9ol|8/k7/1r6/8/8/7R/4K3/8 w - -|e2d3 b6b3 d3d4 b3h3|758|rookEndgame,skewer
+JAnYH|8/2p1r3/3p1k2/2p5/R7/1P3P2/P4K2/8 b - -|f6e6 a4e4 e6f7 e4e7|758|rookEndgame
+OOtsN|8/8/1R6/4K1p1/1P4kr/P2PP3/2P5/8 w - -|e5f6 h4h6 f6f7 h6b6|758|rookEndgame,skewer
+vjBpO|8/7k/7p/pp6/3P4/P5RP/1r4K1/8 w - -|g2f3 b2b3 f3e4 b3g3|759|deflection,rookEndgame,skewer
+rCe3Q|8/k1r5/8/8/1R5R/5P1P/7r/5K2 w - -|h4h5 c7c1|760|mateIn1,rookEndgame
+TO34P|6k1/5p1p/pR4p1/r3p3/4P3/1K3P2/1P5P/8 b - -|a5b5 b6b5 a6b5 b3b4 g8g7 b4b5|760|rookEndgame
+dQrYL|8/6p1/4k1rp/1R6/6P1/3K3P/8/8 b - -|e6d6 b5b6 d6e7 b6g6|760|rookEndgame,skewer
+giacp|8/6R1/8/7p/2P5/3k4/PP5r/2K5 w - -|c4c5 h2h1 g7g1 h1g1|761|mateIn2,rookEndgame
+MnFYi|1k6/6R1/1K4p1/3p1p1p/2r4P/8/8/8 b - -|c4g4 g7g8|761|mateIn1,rookEndgame
+KZrrp|7r/2R3R1/4p3/8/pP1P1P2/P2k2P1/4r3/4K3 w - -|e1f1 h8h1|761|mateIn1,rookEndgame
+Wkyil|2r5/2P5/8/5kPK/5P2/8/8/2R5 w - -|c1c4 c8h8|762|mateIn1,rookEndgame
+ox23u|8/8/2R5/1P2pkpp/8/2K4P/5PP1/1r6 w - -|b5b6 b1c1 c3b4 c1c6|763|rookEndgame,skewer
+e67IH|8/r3k3/7R/p4p2/1p3P1p/8/P5P1/6K1 b - -|a5a4 h6h7 e7d6 h7a7|763|rookEndgame,skewer
+FiY7V|8/8/8/4R3/8/5kp1/5r2/6K1 b - -|g3g2 e5f5 f3e3 f5f2|763|rookEndgame
+HB8RB|8/1r6/2p2pp1/2P1k1p1/1P1R4/3K3P/5PP1/8 w - -|d3c4 b7b4 c4b4 e5d4|763|deflection,rookEndgame
+bpNME|8/8/8/5r2/4k3/8/4K2R/8 b - -|f5a5 h2h4 e4d5 h4h5 d5c6 h5a5|763|rookEndgame,skewer
+YOZ8b|8/8/6R1/6p1/8/5k2/2r5/5K2 w - -|g6g5 c2c1|763|mateIn1,rookEndgame
+fEsht|3r1k2/pp3pp1/2pr4/4p1RP/4P3/P7/1PP5/2K3R1 w - -|g5g7 d6d1 g1d1 d8d1 c1d1 f8g7|763|rookEndgame
+4bBbn|3r2k1/1R1R1ppp/2p1p3/8/P4P2/6P1/2r4P/7K b - -|d8d7 b7b8 d7d8 b8d8|764|backRankMate,mateIn2,rookEndgame
+29K8S|4k3/R7/4K1p1/1P5p/5P2/8/8/1r6 b - -|h5h4 a7a8|764|mateIn1,rookEndgame
+6pFKj|5k2/1p3p2/4pP1P/p3P3/4r1P1/6K1/8/8 b - -|e4e5 h6h7 e5g5 h7h8q|764|advancedPawn,promotion,rookEndgame
+GJ6Cq|6k1/2R3p1/6Kp/p6r/2P2P2/8/8/8 b - -|h5h4 c7c8|764|mateIn1,rookEndgame
+spj8C|8/6p1/3k2p1/p1pr1p2/5P2/PPR1K2P/6P1/8 b - -|d5d1 c3d3 d1d3 e3d3 g6g5 f4g5|765|rookEndgame
+abM79|8/8/3R3p/2pKp1k1/4P3/1r3P2/6P1/8 w - -|d6d8 b3d3 d5e5 d3d8|765|rookEndgame,skewer
+Lovkz|3R1K2/8/5k2/8/8/8/8/1r6 w - -|d8d7 b1b8 d7d8 b8d8|765|mateIn2,rookEndgame
+VfMnh|5k2/6R1/5Kp1/4P3/5r2/8/8/8 w - -|f6g6 f4g4 g6f5 g4g7|765|deflection,rookEndgame,skewer
+OxSQv|8/R4p2/6pk/4P3/5K2/8/4r3/8 w - -|a7f7 e2f2 f4e3 f2f7|767|rookEndgame,skewer
+DDbpH|8/r7/3P4/7p/8/6k1/8/4R2K w - -|e1e7 a7a1 e7e1 a1e1|767|mateIn2,rookEndgame
+A9yyc|8/1pR5/p2p3R/3Pp3/7P/6k1/r7/6K1 w - -|h6d6 a2a1 c7c1 a1c1|767|mateIn2,rookEndgame
+TAbOw|8/4R3/5pp1/8/R5kP/6r1/1r6/5K2 b - -|g4h5 e7h7|768|mateIn1,rookEndgame
+uhXtj|6k1/4r2p/rp4pP/4p3/8/p4R2/P2P4/K1R5 b - -|b6b5 c1c8 e7e8 c8e8|768|mateIn2,rookEndgame
+Cguvj|8/8/P7/K1k5/8/1r6/8/3R4 w - -|a6a7 b3a3|768|mateIn1,rookEndgame
+XfORu|8/8/5k2/5p2/5P1K/8/4R3/6r1 w - -|h4h5 g1h1 e2h2 h1h2|768|mateIn2,rookEndgame
+RzTWT|8/8/7p/5Pk1/6r1/5R2/5K2/8 b - -|g4f4 f3f4 g5f4 f5f6 f4e5 f6f7|769|advancedPawn,rookEndgame
+uceQF|3r2k1/1R3pp1/8/1pP5/3p3P/1P6/P5P1/6K1 w - -|b7b5 d4d3 g1f2 d3d2|770|advancedPawn,rookEndgame
+3S26A|8/8/3pk3/1p1R2p1/4P1K1/5P2/8/1r6 w - -|d5g5 b1g1 g4f4 g1g5|770|rookEndgame
+9N1MM|8/6p1/4p3/4Pk1p/R4P1K/pr4PP/8/8 b - -|g7g6 g3g4 h5g4 h3g4|770|mateIn2,rookEndgame
+jFs6R|3r2k1/8/5p2/2R2P2/1pb5/pP4P1/P1P1p2P/1K5R w - -|c5c4 d8d1 h1d1 e2d1q|771|advancedPawn,mateIn2,promotion,rookEndgame
+d0Ofa|8/5r2/2P3R1/2kPr1pp/8/8/5KPP/3R4 w - -|f2g3 e5e3|771|mateIn1,rookEndgame
+hLxji|8/4k3/3R4/3K4/8/P7/8/5r2 w - -|d5c6 f1c1 c6d5 c1d1|771|rookEndgame
+B6gW1|5k2/pR3pp1/3R3p/4p3/1P6/r1r1P1P1/6KP/8 b - -|c3e3 d6d8|771|mateIn1,rookEndgame
+ObB5w|8/p1R5/3K4/3P1k1p/8/2r2P2/8/8 b - -|c3f3 c7f7 f5g4 f7f3|771|rookEndgame
+kqucR|6R1/8/8/6P1/8/5k2/1r6/5K2 w - -|g5g6 b2b1|772|mateIn1,rookEndgame
+nATQd|r7/P5R1/5P2/K1k5/7p/P6P/6P1/8 w - -|f6f7 a8a7|773|mateIn1,rookEndgame
+18xkn|8/R6p/5p1k/5P2/4P2P/p3K3/7r/8 w - -|a7a3 h2h3 e3d4 h3a3|773|rookEndgame,skewer
+T5YFz|8/3r4/p5Pp/2pp1k1P/4pP2/PRP1K3/1P6/8 w - -|b3b6 d5d4 c3d4 c5d4|773|rookEndgame
+GHFJJ|8/8/7p/5p1k/R5pP/6PK/1r6/8 w - -|a4g4 f5g4|774|mateIn1,rookEndgame
+m0bOf|8/4R3/8/pp2b3/2p5/P1Pk4/1P5r/2K5 w - -|e7e5 h2h1 e5e1 h1e1|774|mateIn2,rookEndgame
+lrbpC|1r6/7p/6p1/Pk1p1pP1/2pK1P1P/8/1P2R3/8 w - -|d4d5 b8d8 d5e5 d8e8 e5d4 e8e2|774|rookEndgame,skewer
+U9pmU|8/2r1k1pp/R4p2/4p3/2p1P3/P4P2/5KPP/8 w - -|f2e3 c4c3 e3d3 c3c2|775|advancedPawn,rookEndgame
+GTmMM|8/p7/8/2P2p2/6p1/K1R3P1/P1P2k2/6r1 b - -|g1g3 c3g3 f2g3 c5c6|775|rookEndgame
+NYDGu|8/8/2K5/3r4/3k4/8/2R5/8 b - -|d4e5 c2e2 e5d4 e2d2|776|rookEndgame
+VVWXQ|8/p7/5pk1/2R3p1/1PK4p/5P1P/1P1r2P1/8 w - -|c5c7 d2c2 c4d5 c2c7|776|rookEndgame,skewer
+HK8rL|8/8/1r3kpp/7P/5PK1/R5P1/8/8 b - -|g6h5 g4h5 b6b1 a3a6|777|rookEndgame
+9H729|8/6R1/7R/1p3p2/8/1P3k2/P2r3r/6K1 w - -|h6h2 d2d1|777|mateIn1,rookEndgame
+jkYzr|R7/8/5pk1/7r/7p/P7/6K1/8 b - -|g6f5 a8a5 f5e6 a5h5|777|rookEndgame,skewer
+PThb4|8/8/4R2p/4p1pP/4k1P1/5r2/6K1/8 b - -|e4f4 e6f6 f4g4 f6f3|777|rookEndgame
+Zb82M|5R2/8/5k2/5prp/7K/6P1/8/8 b - -|f6g6 f8g8 g6f6 g8g5|778|rookEndgame
+obL6C|8/p7/8/7p/4Rpk1/6P1/1r3P2/5K2 b - -|g4f3 e4f4|778|mateIn1,rookEndgame
+GiQGI|2k5/ppr5/8/3R1q1p/2P3rP/3P4/P4PP1/6RK w - -|d5f5 g4h4|779|mateIn1,rookEndgame
+bIl1v|8/p4p1p/6p1/8/8/2p2K2/P3RPP1/3k4 w - -|a2a4 c3c2 e2c2 d1c2|779|advancedPawn,rookEndgame
+oLtO6|5k2/5p2/2R1p3/1P4p1/2KP2P1/8/8/1r6 w - -|c6c7 b1c1 c4b4 c1c7|780|rookEndgame,skewer
+psSco|1r4k1/R5pp/4p3/2p5/8/6P1/PPr4P/5R1K b - -|b8b2 a7a8 b2b8 a8b8|780|mateIn2,rookEndgame
+b1p3H|7k/7P/5PPK/8/r5N1/8/8/8 b - -|a4g4 g6g7 g4g7 f6g7|780|advancedPawn,mateIn2,rookEndgame
+7Xz5b|1r6/2k3pp/4pp2/p1P5/P1K2P2/8/6PP/3R4 w - -|d1d4 b8b4 c4c3 b4d4|780|rookEndgame
+q6nPr|8/5p2/p1k1p3/1R1p1p1p/3P1P1P/r1PR2P1/P7/2K5 b - -|c6b5 c3c4 b5c4 d3a3|781|discoveredAttack,rookEndgame
+YI35T|8/p7/kpK5/P6p/1P4p1/5r2/8/8 b - -|b6a5 b4b5|781|mateIn1,rookEndgame
+fQdkY|6k1/6r1/8/3p1p2/2pP1P2/2r1P3/7R/5K1R w - -|h2a2 c3c1 f1e2 c1h1|781|rookEndgame,skewer
+UYfNv|5k2/R3n3/4K3/6P1/5r2/8/8/8 w - -|a7e7 f4e4 e6d6 e4e7|781|rookEndgame
+jTUUx|8/8/8/8/3b1R2/6k1/2r5/7K w - -|f4d4 c2c1 d4d1 c1d1|781|mateIn2,rookEndgame
+ONKaB|4k3/R7/5K1p/7r/8/8/8/8 b - -|e8f8 a7a8|782|mateIn1,rookEndgame
+lgU90|6R1/2Pk2p1/2r2p2/4p2p/4P2P/4K3/6P1/8 b - -|c6c7 g8g7 d7e6 g7c7|783|deflection,rookEndgame,skewer
+jUyJ5|8/8/3R4/5kpp/8/5P1P/r5K1/8 w - -|g2g3 h5h4|783|mateIn1,rookEndgame
+hJbV6|8/8/6p1/6k1/2R5/8/P2pr1PP/3R3K w - -|c4d4 e2e1 d1e1 d2e1q|783|advancedPawn,backRankMate,mateIn2,promotion,rookEndgame
+ddbSi|3r4/p5pp/1p2k3/2p5/5PP1/4P3/P1R1K3/8 b - -|e6d5 c2d2 d5c6 d2d8|783|rookEndgame,skewer
+r3F4f|6k1/4p3/1p2p1p1/7p/3R3P/2P1P1P1/rP3r2/2K4R w - -|h1d1 a2a1|783|mateIn1,rookEndgame
+X2HWh|8/8/5kp1/8/2R4P/5PK1/8/7r w - -|g3f4 h1h4 f4e3 h4c4|783|rookEndgame,skewer
+plHru|8/1p6/p1p5/4k3/1P3R2/2P2K2/P7/6r1 w - -|f4f7 g1f1 f3e3 f1f7|784|rookEndgame,skewer
+GSG9u|8/1r6/4k3/5p2/2P4K/8/8/6R1 w - -|h4g5 b7g7 g5f4 g7g1|784|rookEndgame,skewer
+XTnD7|2r5/6p1/K1kP3p/1p3p2/2p5/P4P2/1P4PP/3R4 w - -|d6d7 c8a8|784|mateIn1,rookEndgame
+kuWDT|8/5r2/8/8/8/8/R1Kp4/6k1 w - -|c2d2 f7f2 d2e3 f2a2|785|rookEndgame,skewer
+1oD6E|R2R4/P5p1/8/8/7p/r5kP/6P1/7K w - -|d8d3 a3d3 a8e8 d3d1 e8e1 d1e1|785|hangingPiece,mateIn3,rookEndgame
+3g9R8|8/8/r4pk1/PR5p/5ppP/8/6PK/8 b - -|f6f5 b5b6 a6b6 a5b6|786|rookEndgame
+etFKP|3r4/1p2kp2/p1p1p3/P1P1P1P1/5PKr/8/2P5/7R w - -|g4h4 d8h8 h4g3 h8h1|786|rookEndgame,skewer
+2Zu66|1r6/P7/8/1P2k3/3p4/4p3/2P1K3/8 b - -|b8a8 b5b6 e5d5 b6b7 a8a7 b7b8q|787|advancedPawn,promotion,rookEndgame
+2VSZJ|1r6/5k2/1P2p1pK/1R4P1/5P2/8/8/8 w - -|b6b7 b8h8|787|mateIn1,rookEndgame
+nkwV7|5R2/8/8/5krp/4pp2/6P1/5K2/8 b - -|f5g4 f8f4 g4h3 f4h4|787|mateIn2,rookEndgame
+fJbyr|1k5r/p7/3p4/3P4/4R3/4P2P/1r6/6RK w - -|e4g4 h8h3|788|mateIn1,rookEndgame
+fQTjm|2R5/8/8/8/K1k5/8/3r4/8 b - -|c4d5 c8d8 d5e4 d8d2|788|rookEndgame,skewer
+2Mf5F|8/8/7p/8/4KPk1/1R6/7r/8 w - -|e4e3 h2h3 e3e4 h3b3|788|rookEndgame,skewer
+jUEab|8/8/1k1p3R/4R3/3r4/6rP/KPP5/8 w - -|e5e6 d4a4 a2b1 g3g1 e6e1 g1e1|788|mateIn3,rookEndgame
+j4qaN|8/4k3/4p3/3pK1P1/r6p/P4R1P/8/8 w - -|g5g6 a4e4|788|mateIn1,rookEndgame
+3zuNS|8/6R1/Pk4p1/r7/1K6/1P6/8/8 b - -|a5a6 g7g6 b6b7 g6a6|788|rookEndgame
+gofsG|k7/8/1K6/6R1/P5p1/2r5/8/8 b - -|g4g3 g5g8 c3c8 g8c8|789|mateIn2,rookEndgame
+mocli|8/6R1/8/4pk2/r7/3p2P1/8/4K3 b - -|f5e4 g7g4 e4e3 g4a4 d3d2 e1d1|789|rookEndgame,skewer
+RIr5Y|r3k2r/1p3pp1/1p5p/4P3/2R5/1R6/P5PP/6K1 b kq -|a8a2 c4c8 e8e7 c8h8|789|rookEndgame,skewer
+Q0Viq|5k2/2R2p1p/4p2p/4P3/5P2/2K3P1/7P/7r w - -|h2h4 h1c1 c3d4 c1c7|789|rookEndgame,skewer
+8yP8M|5k2/R7/prpR4/3pP3/1P6/r7/5K2/8 b - -|b6b4 d6d8|790|mateIn1,rookEndgame
+Vn1qZ|5R2/r7/6k1/6p1/5p2/5P2/6PK/8 w - -|h2h3 a7h7 h3g4 h7h4|790|mateIn2,rookEndgame
+kMVRt|R7/6p1/2k1p3/8/1p3PKP/2r3P1/8/8 b - -|b4b3 a8c8 c6b5 c8c3|790|rookEndgame,skewer
+rBPit|8/8/2p4R/1p1k3P/r7/8/6PK/8 w - -|h6g6 a4h4 h2g3 h4h5|790|rookEndgame
+qpSNo|8/8/8/8/8/3k4/7r/2RK4 w - -|c1c7 h2h1|790|mateIn1,rookEndgame
+5645X|8/1rpk4/3p3p/1P2r1p1/8/1R6/5PPP/1R4K1 b - -|c7c6 b5c6 d7c6 b3b7|790|discoveredAttack,rookEndgame
+pd8Pr|R7/8/8/2pk4/7r/4K3/8/8 b - -|d5c4 a8a4 c4d5 a4h4|790|rookEndgame,skewer
+aHrYp|R7/3k2r1/p3p1p1/1p2p2p/1P1pP3/3P1P2/3K2PP/8 b - -|d7c7 a8a7 c7d6 a7g7|791|rookEndgame,skewer
+cgncn|r7/p5R1/2k2pp1/8/6PK/P3r3/8/3R4 w - -|g7g6 a8h8 g6h6 h8h6|791|mateIn2,rookEndgame
+aL51V|R7/8/2p5/7k/3p4/p4r2/2P3K1/8 b - -|h5g4 a8g8 g4f4 g8f8|791|rookEndgame
+sCoaH|8/5pp1/4p2p/1P1p4/2kP4/2r3P1/1R1K1PP1/8 b - -|c4d4 b2b4 c3c4 b4c4 d4c4 b5b6 c4c5 b6b7|791|advancedPawn,rookEndgame
+nLHfm|8/1p1R4/2p3p1/p3kpp1/P1P5/1P3PKP/4r1P1/8 b - -|b7b6 d7e7 e5d6 e7e2|791|rookEndgame,skewer
+BpDHN|8/8/7R/2p1p3/8/k1K5/6rp/8 b - -|e5e4 h6a6|792|mateIn1,rookEndgame
+0lZwO|8/pr5p/3k4/R2p2p1/3Pp1P1/1P5P/P2K4/8 b - -|b7f7 a5a6 d6d7 a6a7|792|interference,rookEndgame
+l6Wmd|8/5pk1/6p1/7p/1R4r1/K7/8/8 b - -|h5h4 b4g4 g7h6 g4h4|792|hangingPiece,rookEndgame
+DIjlw|8/p1p4R/1p1r1k2/4pPp1/8/2PP4/PP1K4/8 b - -|d6c6 h7h6 f6f5 h6c6|793|rookEndgame,skewer
+f4jC2|8/1p6/p3p3/P2pPp1k/3P2rp/2P2Rr1/1P4PK/6R1 b - -|g3f3 g2f3 g4g1 h2g1|793|rookEndgame
+xTlTg|2r2k2/R6R/3p3p/8/8/7P/5rP1/7K b - -|f2f6 h7h8|793|mateIn1,rookEndgame
+j7ZU0|8/pp6/8/5R2/P2k4/r5P1/5K2/8 b - -|a3a4 f5f4 d4c3 f4a4|793|rookEndgame,skewer
+FsZpm|7R/8/5k2/4pp1p/8/4P2K/5P2/6r1 w - -|h8h5 g1h1 h3g2 h1h5|793|rookEndgame,skewer
+q5XJm|r2k4/p4Rp1/2p1p2p/8/8/5P2/P4PKP/8 b - -|c6c5 f7f8 d8c7 f8a8|793|rookEndgame,skewer
+d9daB|8/6Rp/6pP/5p2/3k1P2/4r3/5K2/8 b - -|d4d3 g7d7 d3e4 d7e7 e4f4 e7e3|793|rookEndgame
+NnUbM|8/5k2/1R6/P4p1P/8/1K6/8/7r w - -|a5a6 h1b1 b3a4 b1b6|793|rookEndgame,skewer
+uzF6l|7r/1p4R1/8/5p1r/4p1Rk/1P2P2P/P4P1K/8 b - -|f5g4 g7g4|793|epauletteMate,mateIn1,rookEndgame
+vw5LW|5k2/R7/5Kp1/p4p1p/r6P/rP4P1/8/8 b - -|a3b3 a7a8 b3b8 a8b8|793|mateIn2,rookEndgame
+G3y11|8/3k4/8/1R6/3KP3/8/8/7r w - -|d4e5 h1h5 e5f6 h5b5|793|rookEndgame,skewer
+CYNYN|6k1/6Rp/1r4pK/R4p2/P7/7P/7r/8 b - -|g8f8 a5a8 b6b8 a8b8|793|mateIn2,rookEndgame
+HUsXb|8/8/1p5p/p2kR3/P1rP1pP1/5P1P/8/5K2 b - -|d5d4 e5e4 d4d5 e4c4|794|rookEndgame
+Vx0XN|1r4k1/8/4r1p1/1KP3P1/R7/1pP5/1P6/5R2 w - -|b5c4 e6e4 c4d3 e4a4|794|rookEndgame,skewer
+t7IfH|8/5pk1/1r6/1PR2p1p/8/8/1K6/8 b - -|g7g6 c5c6 b6c6 b5c6 h5h4 c6c7|795|advancedPawn,rookEndgame
+EL3gG|5k2/ppR3R1/7p/1P3r2/6p1/P5P1/3r2P1/6K1 w - -|g7h7 d2d1 g1h2 f5h5|795|mateIn2,rookEndgame
+eIaeM|8/1p6/pR6/2Pkr3/1P6/3K1R2/6r1/8 b - -|g2g7 b6d6|796|epauletteMate,mateIn1,rookEndgame
+Z7cJ0|8/8/3p4/8/2P1r3/1P1K1k1R/4p3/8 b - -|f3f4 h3h4 f4g5 h4e4 e2e1q e4e1|796|deflection,rookEndgame,skewer
+9JQe9|8/PR6/8/4p3/4k3/8/r5r1/2K4R w - -|c1d1 a2a1 b7b1 a1b1|796|mateIn2,rookEndgame
+5Eyit|2R5/p7/5k2/1P1Kp3/2P4p/2r2P2/8/8 b - -|c3f3 c8f8 f6g5 f8f3|796|rookEndgame,skewer
+TknuJ|8/p7/1p6/6R1/1P1P2p1/P3k1Pp/5r2/6K1 b - -|e3f3 g5f5 f3e3 f5f2|797|rookEndgame
+IVSMM|8/1r3k2/7R/6pp/8/7P/6PK/8 b - -|h5h4 h6h7 f7f6 h7b7|797|rookEndgame,skewer
+3McYz|8/7r/1p6/1k6/8/8/P1R2KP1/8 w - -|g2g4 h7h2 f2g3 h2c2|797|rookEndgame,skewer
+o8Lvi|8/4K2p/8/2R5/1pp3P1/p5k1/2P5/8 w - -|c5c4 a3a2 c4b4 a2a1q|797|advancedPawn,promotion,rookEndgame
+k4QKn|2R5/7p/3k1pp1/1p2p3/1P1r4/P1K3PP/5P2/8 b - -|d4d1 c8d8 d6e6 d8d1|798|rookEndgame,skewer
+1jxbP|8/P6P/3R4/2p5/4k3/4p3/7r/5K2 b - -|e3e2 f1e1 h2h1 e1e2|798|rookEndgame
+Npkux|6R1/8/8/8/5p2/5k1K/2r5/8 b - -|f3f2 g8g2 f2e3 g2c2|798|rookEndgame,skewer
+xxnN1|8/7k/6Rp/3r1K2/8/8/6PP/8 w - -|f5f6 d5d6 f6f5 d6g6|798|rookEndgame
+YnDFL|8/2R5/1k3r2/pp3p2/6p1/P1K1P1P1/5P2/8 w - -|c7c8 f6c6 c8c6 b6c6|799|rookEndgame

@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Daily Trainer",
  "short_name": "Trainer",
- "description": "Chess with Stockfish, C++ and Chinese. One lesson a day in each.",
+ "description": "Chess with Stockfish, C++ and Chinese. Short lessons, books and practice.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

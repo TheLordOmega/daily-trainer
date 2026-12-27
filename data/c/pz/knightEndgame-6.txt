@@ -1,0 +1,420 @@
+dOHTq|6b1/4N3/5P1P/8/k7/1p4p1/1K6/8 w - -|e7g8 g3g2 f6f7 g2g1q f7f8q g1d4|1850|advancedPawn,knightEndgame,promotion
+vQJsZ|8/1p2n2N/p5p1/6P1/2Pp3P/1Pk3P1/P3K3/8 w - -|g3g4 c3c2 h7f6 d4d3 e2e3 d3d2|1850|advancedPawn,exposedKing,knightEndgame
+fgj3r|8/3nnK2/4p1P1/3p4/2kP4/4P3/5P2/8 b - -|e7f5 f7e6 f5d4 e6d7 d4f5 d7e6|1851|knightEndgame
+z9f4m|6k1/1p3pP1/2p1pP2/p3K3/P7/2N4p/6N1/8 w - -|g2f4 h3h2 f4g6 f7g6|1852|advancedPawn,knightEndgame
+wyFrx|8/5N2/6P1/p4P2/2p2n2/2P5/1k1Kp3/8 b - -|a5a4 g6g7 f4d3 d2e2|1853|advancedPawn,knightEndgame
+pT3Et|8/8/3p4/2k2N2/2p5/1pK5/8/8 w - -|f5d4 b3b2 d4e6 c5d5 e6c7 d5c6 c3b2 c6c7 b2c3 d6d5|1853|advancedPawn,defensiveMove,knightEndgame
+u4gQT|8/3n1p2/p2k1ppp/Pp5P/1NpP1PP1/8/1P5K/8 b - -|d7b8 g4g5 f6g5 f4g5|1853|knightEndgame
+iYJxc|8/K4pp1/1p4kp/1P6/1nP5/6PP/8/8 b - -|b4d3 a7b6 d3e5 c4c5 e5d7 b6c6|1853|knightEndgame,quietMove
+XWClw|8/pp4N1/3kP3/2p5/3p3p/3P1KnP/PP6/8 w - -|f3g4 c5c4 d3c4 d4d3 c4c5 d6e7|1854|defensiveMove,knightEndgame
+BXwyM|8/8/1K6/7p/5pkP/5N2/8/8 w - -|f3g1 f4f3 g1f3 g4f3|1855|knightEndgame
+zGdFe|8/2n5/2P4p/1Pk2pp1/1N6/4K1P1/8/8 w - -|b4a6 c7a6 b5a6 c5c6|1856|knightEndgame
+7bGiT|8/8/4N3/8/6k1/3pp1P1/6K1/8 w - -|e6d4 d3d2 d4c2 e3e2|1856|advancedPawn,knightEndgame
+T9B10|2k5/pp3pp1/2PPp2p/PPKn4/5P2/6P1/7P/8 b - -|d5c3 d6d7 c8d8 c6b7|1856|advancedPawn,deflection,knightEndgame
+Ynfaj|8/1P6/2n2K2/8/4k3/8/1N1p4/8 w - -|f6e6 c6d8 e6d6 d8b7|1857|knightEndgame
+sCe1Q|4n3/4p3/2K1k3/1P1P2p1/6P1/8/5P2/8 b - -|e6f6 b5b6 e8d6 b6b7 d6b7 c6b7 f6e5 b7c6|1857|advancedPawn,defensiveMove,knightEndgame
+MiV5K|8/8/4n3/6k1/3p2P1/1p1N1K2/8/8 b - -|e6c5 d3c5 b3b2 c5e4 g5h6 e4d2|1858|defensiveMove,hangingPiece,knightEndgame
+A1UX4|8/3k1p2/3p1npp/2pP4/1pP2PPP/pP2K3/P6N/8 w - -|e3f3 f6d5 c4d5 c5c4 b3c4 b4b3|1858|knightEndgame,sacrifice
+Po0Sg|8/8/5kp1/3Np2p/2n5/p2K4/5PPP/8 b - -|f6f5 d3c4 a3a2 d5e3 f5f4 e3c2|1858|defensiveMove,hangingPiece,knightEndgame
+HQj0Z|8/4p3/1p2Pk1p/1P1p1n2/2p2KNP/8/2P5/8 b - -|f6g6 h4h5 g6h5 f4f5|1859|deflection,knightEndgame
+pXZyp|4k3/1p6/3PPK2/p1P4p/P2n4/7P/8/8 b - -|h5h4 d6d7 e8d8 e6e7 d8d7 f6f7|1860|advancedPawn,defensiveMove,exposedKing,knightEndgame
+7wwKd|8/7p/6p1/5p2/1pkN3P/p3PP2/2K3P1/8 w - -|g2g4 f5f4 e3e4 c4d4|1860|knightEndgame
+ZK0l6|8/8/6p1/7p/8/1ppkN1P1/5P1P/2K5 w - -|e3d5 b3b2 c1b1 c3c2 b1b2 d3d2|1860|advancedPawn,defensiveMove,exposedKing,knightEndgame
+ugJHt|8/8/1p1n2N1/p2p1k2/P2P4/1PP2P1p/5K2/8 w - -|g6h4 f5g5 f2g3 h3h2 f3f4 g5h5 g3h2 h5h4|1860|advancedPawn,defensiveMove,knightEndgame
+cM5fX|8/8/8/7p/1pP2k2/p2K1p1P/P4N2/8 w - -|c4c5 b4b3 c5c6 b3a2 c6c7 a2a1q|1861|advancedPawn,knightEndgame,promotion
+pFKXo|8/5p2/p4N2/7P/3k4/1Kp3P1/n7/8 b - -|d4d3 b3a2 c3c2 a2b2 d3d2 f6e4|1861|hangingPiece,knightEndgame
+8oHru|8/1pkP1K2/pNn5/P7/8/8/8/8 b - -|c6a5 f7e8 c7b6 d7d8q|1862|advancedPawn,knightEndgame,promotion
+An4wg|8/8/4p3/2n1p1Np/pp1kP3/1P3PP1/P2K4/8 w - -|d2c2 a4b3 a2b3 d4e3|1862|knightEndgame
+I1PdB|8/1k4p1/1P6/2P1Nn2/2K5/6p1/8/8 w - -|c4b5 f5d4 b5c4 g3g2 c4d4 g2g1q|1862|advancedPawn,knightEndgame,promotion
+LnYMQ|8/3k4/3pN1n1/1P1K4/2P4p/6p1/6P1/8 w - -|b5b6 g6e7 d5e4 d7e6 b6b7 e7c6|1863|defensiveMove,deflection,knightEndgame
+eQFw7|8/5p2/5kpp/1p6/p5P1/7P/5PK1/2N5 w - -|g2f3 b5b4 c1d3 b4b3 d3c5 b3b2|1863|advancedPawn,knightEndgame,quietMove
+jscJ9|8/8/4p3/1P1kP1N1/3P2p1/3n3p/7K/8 w - -|g5e6 d5e6 b5b6 d3b4|1863|defensiveMove,hangingPiece,knightEndgame
+3leFX|7n/7P/5N2/1K6/3kp3/8/8/8 w - -|b5c6 e4e3 f6d5 e3e2 d5b4 d4c3|1864|advancedPawn,knightEndgame
+JAw6F|5k2/8/4KPP1/8/p3n3/8/8/8 b - -|a4a3 g6g7 f8g8 f6f7 g8g7 e6e7 g7g6 f7f8q|1864|advancedPawn,exposedKing,knightEndgame,promotion
+s61VD|8/p3k3/4P3/5K2/P2p3P/4n1P1/8/5N2 w - -|f5g6 e3f1 h4h5 d4d3 h5h6 d3d2 h6h7 d2d1q|1865|advancedPawn,hangingPiece,knightEndgame,promotion
+sf429|2k5/4P3/1P4N1/2K2n2/8/7p/8/8 b - -|f5e7 g6e7 c8d7 e7f5|1866|defensiveMove,hangingPiece,knightEndgame
+TlTEd|8/p7/4k3/4Pp2/3N1K2/1Pn5/8/8 b - -|e6f7 f4f5 f7e7 d4c6 e7d7 c6a7|1866|exposedKing,knightEndgame
+UZ1hm|8/8/8/1Np1k3/2K5/Pp6/1n6/8 w - -|c4c5 b2a4 c5b4 b3b2 b4a4 b2b1q|1867|advancedPawn,knightEndgame,promotion
+L93iM|8/3N4/2p1n1p1/1p3p2/p1kP1P2/2P3P1/2K5/8 b - -|g6g5 d7b6|1867|knightEndgame,mateIn1
+g87Vu|8/4ppkp/2N3p1/p2PP3/2p1n2P/2P3P1/2K5/8 b - -|e4g3 d5d6 e7d6 e5d6 g7f6 d6d7|1868|advancedPawn,knightEndgame
+y7JDe|8/1p6/p3N3/7P/4k1n1/2P2p2/PP2K3/8 w - -|e2f1 e4e3 e6d4 g4h2 f1e1 f3f2|1868|advancedPawn,exposedKing,knightEndgame
+e8EYj|8/1pp5/p7/3P2p1/2P1kp1p/1P2N3/P3K2P/8 w - -|e3g2 f4f3 e2f2 f3g2 f2g2 g5g4|1870|advancedPawn,defensiveMove,fork,knightEndgame
+vFQ95|1k6/1P6/2P5/3K1pp1/p7/n3P3/5P2/8 b - -|a3c2 d5d6 c2a3 c6c7 b8b7 d6d7|1870|advancedPawn,defensiveMove,exposedKing,knightEndgame
+4t2n4|2N5/8/3k4/P1n1p3/2K2pp1/8/5PP1/8 b - -|d6c7 c4c5 c7c8 c5d5|1870|knightEndgame
+T814X|8/8/1k1n4/2p1p3/1pP1P3/1P4Kp/5N2/8 b - -|d6c4 b3c4 b6a5 f2d3 h3h2 g3h2 a5a4 d3c5|1870|hangingPiece,knightEndgame
+QJzy6|8/8/6k1/8/4PPN1/2n2Kp1/8/8 b - -|c3e4 f3e4 g3g2 g4e5 g6f6 e5f3|1871|defensiveMove,exposedKing,hangingPiece,knightEndgame
+vu8k2|8/8/4k3/3p1pp1/2pP2Pp/1pP2P1P/1P1K1Nn1/8 b - -|f5f4 f2d1 e6d7 d2e2 g2e3 d1e3|1871|knightEndgame,quietMove
+Mz6nc|8/8/4NK1p/1k6/8/4p1nP/6P1/8 w - -|e6f4 g3h5 f4h5 e3e2 h5f4 e2e1q|1871|advancedPawn,knightEndgame,promotion,sacrifice
+KXi7r|8/p3P1p1/3k1n1p/5PP1/7P/P2P1K2/8/8 b - -|f6e8 f5f6 g7f6 g5h6 d6e7 h6h7|1872|advancedPawn,deflection,knightEndgame
+OaY2p|8/1k1P1n2/p5p1/2P1p1N1/6p1/1K6/8/8 b - -|b7c7 g5f7 c7d7 f7e5 d7d8 e5g4|1873|exposedKing,hangingPiece,knightEndgame
+0CIIu|8/k1KN1pp1/P7/1P3P2/2n4p/8/8/8 w - -|d7e5 c4e5 b5b6 a7a6 b6b7 e5d7 c7d7 a6b7|1874|deflection,hangingPiece,knightEndgame,quietMove
+EaiHK|8/6p1/4Pp1p/pppnkP2/6PP/PP1K4/3N4/8 w - -|d2e4 c5c4 b3c4 b5c4 d3c4 e5e4|1875|exposedKing,knightEndgame
+K7SLy|8/2p3p1/6p1/kp6/p3PP2/3P3K/2N5/8 w - -|h3g3 b5b4 e4e5 b4b3 c2a3 a5b4 e5e6 b4a3 e6e7 b3b2 e7e8q b2b1q|1876|advancedPawn,knightEndgame,promotion,quietMove
+mgg8S|8/5n1P/5pK1/p2k4/8/1N6/P1p5/8 b - -|d5e6 b3d4 e6d7 d4c2|1876|knightEndgame
+PnOlM|8/8/2p3p1/1p2kp1p/p1P1p2P/P1KnP1P1/1P3P2/3N4 w - -|b2b3 b5b4 a3b4 a4a3|1876|knightEndgame
+X1bUU|8/8/p7/1p6/3N4/n1k1K3/P1P5/8 w - -|d4c6 a3c2 e3e4 c2b4|1877|knightEndgame
+tdoRz|8/3k4/1K6/2P5/5P2/8/8/7n b - -|d7c8 f4f5 h1g3 f5f6 c8d7 c5c6|1877|knightEndgame,quietMove
+NqJOF|8/p7/2p1p1p1/1p1p2k1/1P1P2P1/P1N2P2/4K1n1/8 b - -|g5f4 e2f2 g2h4 c3e2 f4g5 f2g3 h4f5 g4f5|1877|knightEndgame
+cRZlO|6n1/6P1/8/4p2P/2k1P3/5K2/8/8 b - -|c4d4 f3g4 d4e4 g4g5 e4d5 h5h6 g8h6 g5h6|1877|knightEndgame
+Wf44p|8/8/6p1/3kPpP1/1ppp1P2/5K2/1P4N1/8 w - -|g2h4 c4c3 b2c3 b4b3|1878|knightEndgame
+uS309|8/8/8/4N1p1/3k2P1/1p5P/p4P2/K7 w - -|e5f3 d4c3 f3e1 c3d2 e1g2 d2c1 g2e3 b3b2|1879|advancedPawn,defensiveMove,knightEndgame,zugzwang
+LvljS|4n3/8/5p1p/pNk2Pp1/P5P1/3K3P/8/8 b - -|e8d6 b5d6 c5d6 d3d4 d6c6 d4c4|1879|defensiveMove,knightEndgame,zugzwang
+T293w|k7/7p/8/3npN2/2p5/7P/5PPK/8 w - -|h2g1 c4c3 f5g3 d5f4 g3e2 f4e2|1879|knightEndgame
+EcWii|8/1p3p2/p2kn1pp/5P2/4K1P1/1P1N2P1/1P6/8 b - -|e6c5 d3c5 d6c5 e4e5 g6f5 g4f5|1880|knightEndgame
+3PUYi|5k2/5p2/pp5N/2p1P2p/P1Pn4/1P4P1/5P2/5K2 w - -|f2f4 f8g7 h6f7 g7f7|1882|knightEndgame,trappedPiece
+ET2DT|8/6K1/8/8/6kp/3N4/8/8 w - -|g7f6 g4g3 d3c5 h4h3|1882|knightEndgame
+wqOtO|8/8/4knKP/p4p2/P4P2/8/8/8 b - -|e6e7 h6h7 f6h7 g6h7 e7f7 h7h6|1884|advancedPawn,knightEndgame
+YYFhj|8/8/1p2nk2/1P4pp/3N4/4K1PP/8/8 b - -|f6e5 d4e6 e5e6 e3e4 e6f6 e4d5|1885|defensiveMove,knightEndgame,zugzwang
+06XlC|6k1/1p4P1/5K2/2P1n3/p7/4N3/8/8 b - -|a4a3 f6e5 a3a2 e3c2 a2a1q c2a1|1885|hangingPiece,knightEndgame,quietMove
+X97ZG|8/7p/1p4p1/2k5/p2pp1PP/PP6/3K4/5N2 w - -|b3b4 c5c4 d2c2 e4e3|1886|defensiveMove,knightEndgame
+tEyON|8/8/5k2/2PK2pp/5N1P/6n1/8/8 w - -|c5c6 g5f4 c6c7 g3f5|1886|hangingPiece,knightEndgame
+TMl5L|8/8/8/5npP/4k1K1/8/8/8 b - -|f5g7 h5h6 g7e8 g4g5|1887|knightEndgame
+9rYeR|8/8/6N1/p6p/1p1k3P/1P2p1P1/3K4/8 w - -|d2e2 a5a4 b3a4 b4b3 g6f4 b3b2|1887|advancedPawn,knightEndgame
+E5CeF|8/1N5p/6p1/3p1p2/1n2k3/1P2P3/3K2PP/8 b - -|g6g5 b7c5 e4e5 c5d3 b4d3 d2d3 d5d4 e3d4|1887|knightEndgame
+hyOUa|8/2p5/3p2k1/2nP2P1/3KP2P/8/8/8 b - -|g6h5 e4e5 c5a6 e5e6 c7c6 d5c6|1887|knightEndgame
+sSe7x|8/2k5/8/1P3pK1/p2p1P2/7P/2p5/2N5 w - -|h3h4 a4a3 h4h5 d4d3 c1d3 a3a2|1888|advancedPawn,knightEndgame
+NpKop|8/7p/1P2pnp1/p3kp2/P1K4P/4N3/8/8 b - -|f5f4 e3g4 f6g4 b6b7 e5e4 b7b8q|1890|advancedPawn,knightEndgame,promotion,sacrifice
+xazrI|5n2/6p1/4p3/3k1p2/3P1K1P/5N2/5P2/8 b - -|g7g6 f4g5 d5e4 f3e5|1890|knightEndgame
+Qu2yQ|8/8/8/8/1P4p1/5k1p/8/3N2K1 w - -|d1f2 h3h2 g1h1 f3f2 h1h2 g4g3|1891|advancedPawn,deflection,knightEndgame
+KBpxh|8/6p1/1n3p1p/pk2pP2/1p2P1P1/1P1K3P/PN6/8 b - -|b5c5 b2a4 c5b5 a4b6 b5b6 d3c4 b6c6 h3h4 c6b6 c4d5|1892|knightEndgame,quietMove
+BCAK8|5n2/4K3/5p2/8/3N1k2/8/6P1/8 b - -|f4e5 d4f3 e5e4 e7f8|1893|knightEndgame
+1gJBo|8/8/8/8/pk1p4/2bP4/1KP1N3/8 w - -|e2c3 a4a3 b2a1 b4c3|1893|deflection,knightEndgame
+2vISV|8/4pK2/1n4P1/1Pk1p3/2p5/8/8/8 b - -|b6d7 f7e7 d7b6 g6g7 c4c3 g7g8q|1894|advancedPawn,knightEndgame,promotion
+y9eMV|8/8/4K3/5P1p/4N1n1/7k/8/8 w - -|e4f2 g4f2 f5f6 f2e4 f6f7 e4g5 e6f5 g5f7|1895|deflection,hangingPiece,knightEndgame
+R1hkz|8/p4p2/4p1pp/1pp1P2P/2n1PPP1/k1PK1N2/P7/8 b - -|a3a2 g4g5 h6g5 h5h6|1896|knightEndgame
+9opTf|8/7p/1pn3k1/8/PPK2P2/7P/8/8 b - -|g6f5 c4b5 c6e7 b5b6 e7d5 b6c5|1896|knightEndgame
+5uTBm|8/1N6/8/3p4/ppp4p/7k/PPP5/6K1 w - -|b7d6 b4b3 c2b3 a4a3 b2a3 c4c3|1896|knightEndgame,sacrifice
+r7Tow|4nk2/8/5P2/8/p1K1N3/1p6/P7/8 w - -|a2a3 e8d6 e4d6 b3b2 d6e4 b2b1q|1896|advancedPawn,knightEndgame,promotion,sacrifice
+Gx43W|8/7p/2kp1P2/1npN4/2p1K2P/8/8/8 b - -|c4c3 f6f7 c3c2 f7f8q|1897|advancedPawn,knightEndgame,promotion
+GziOp|8/8/2N5/8/p3K3/8/1k6/8 w - -|c6a5 b2c3 a5c6 a4a3 c6d4 a3a2|1897|advancedPawn,knightEndgame
+r9Eku|5k2/5p2/p3p3/1p2P2P/1PpN4/2n3K1/P5P1/8 w - -|d4c6 c3a2 g3f2 c4c3 c6d4 a2b4|1898|knightEndgame
+6BzqH|8/4n3/2p4k/2P1Kp1P/5p2/5N1P/8/8 b - -|h6h5 e5d6 e7g6 d6c6|1899|knightEndgame
+PLqJQ|8/7p/2k1PKp1/2n5/4P3/7P/6P1/8 b - -|c6d6 e4e5 d6d5 e6e7|1899|advancedPawn,knightEndgame
+iwK7N|6k1/8/1pK5/p2P4/2P5/1n5P/5P2/8 b - -|b3c5 c6b6 a5a4 b6c5 a4a3 d5d6|1899|knightEndgame
+wwOUA|8/1p6/3kp3/p1n1N1P1/2P2P2/4K3/8/8 b - -|a5a4 g5g6 c5d7 e5d7|1902|knightEndgame
+noB5j|8/3k2N1/8/1p1PK3/p6p/8/1P2n1P1/8 w - -|g7f5 b5b4 f5e3 a4a3 b2a3 b4a3 e3c2 a3a2|1902|advancedPawn,knightEndgame,quietMove
+BIqKJ|8/p1k5/3p2P1/2pP1K2/2n5/P7/8/8 b - -|c4e5 g6g7 e5f7 f5g6|1902|advancedPawn,knightEndgame
+tB4Hq|8/8/p4p2/3k2p1/1K1Np2p/4P3/6PP/8 w - -|b4a5 d5c4 d4f5 c4d3|1903|knightEndgame
+3aP94|8/8/8/1p6/1P1Pk3/2K1N3/8/2n5 w - -|d4d5 e4e3 d5d6 c1e2|1903|hangingPiece,knightEndgame
+MBmD6|4k3/8/3P4/2P5/3n2P1/p1N5/8/6K1 w - -|g4g5 d4e2 c3e2 a3a2|1903|advancedPawn,knightEndgame,sacrifice
+5UybD|8/8/6N1/8/7P/2ppk3/8/3K4 w - -|g6e5 c3c2 d1c1 d3d2 c1c2 e3e2 c2c3 d2d1q|1904|advancedPawn,exposedKing,knightEndgame,promotion
+0eI76|8/2N5/4p3/2k2n2/1p3K1P/8/8/8 w - -|c7e6 c5c4 h4h5 b4b3 f4f5 b3b2|1905|advancedPawn,defensiveMove,knightEndgame,sacrifice
+LrLIE|8/6K1/8/3k4/5nPP/8/8/8 b - -|f4e6 g7f6 e6c7 h4h5|1905|defensiveMove,knightEndgame
+Y1cw9|8/p1n5/2pK3p/1pP4k/1P6/P7/8/8 b - -|c7a6 d6c6 h5g5 c6b7 a6c7 b7c7|1906|knightEndgame,trappedPiece
+SbLCk|8/2k2p2/P4pp1/1K6/2P5/8/5n2/7N b - -|f2h1 c4c5 h1g3 c5c6 g3e2 a6a7|1907|advancedPawn,knightEndgame,quietMove
+fH273|8/8/4P3/4Kn2/5N2/2pk4/8/8 b - -|d3c4 e5f5 c3c2 f4e2 c4d3 e2c1|1907|hangingPiece,knightEndgame,quietMove
+7yJjg|8/4k3/5P1p/2K2PpN/3P2n1/8/8/8 b - -|g4f6 h5f6 e7f6 d4d5 f6f5 d5d6 f5e6 c5c6 g5g4 d6d7 e6e7 c6c7|1907|advancedPawn,defensiveMove,knightEndgame,quietMove
+7mJ8a|8/6p1/p1k1pp2/1pNp4/1P1P1PP1/P3P1K1/3n4/8 b - -|d2e4 c5e4 d5e4 f4f5 e6f5 g4f5|1908|knightEndgame
+NHouo|8/1n4pp/5k2/1PP5/1K6/8/6PP/8 b - -|f6e6 c5c6 b7d6 b5b6 e6d5 b6b7|1908|advancedPawn,knightEndgame
+8nC7K|8/8/8/8/3Kp3/5k1p/8/5N2 w - -|f1d2 f3g2 d4e4 h3h2 d2f3 h2h1q|1909|advancedPawn,defensiveMove,knightEndgame,promotion
+IjEDo|8/8/8/1k3PK1/7p/7P/6n1/8 b - -|g2e3 f5f6 e3c2 f6f7 c2d4 g5f6|1910|advancedPawn,defensiveMove,knightEndgame
+MJqzo|8/8/8/pP4k1/P1N4p/7P/2pK1n2/8 b - -|f2e4 d2c2 e4c5 b5b6|1910|knightEndgame
+yzpgH|8/8/p1k5/P1p5/1p6/1K6/4N3/8 w - -|e2c1 c6b5 c1e2 c5c4 b3c2 b5a5|1911|exposedKing,knightEndgame
+2eZck|8/6N1/8/6kP/8/4p2K/8/8 w - -|h5h6 e3e2 g7e6 g5h6 h3g4 e2e1q|1911|advancedPawn,knightEndgame,promotion
+zAm3H|8/pp1k1N1p/2p2Pp1/4P3/6P1/3n4/7P/5K2 b - -|d7e6 f7g5 e6e5 f6f7 e5f6 f7f8q|1914|advancedPawn,knightEndgame,promotion
+v58zo|8/8/6p1/8/2pknP1P/6K1/8/3N4 w - -|g3g4 e4f2 d1f2 c4c3 g4g5 c3c2|1914|advancedPawn,knightEndgame,sacrifice
+HWlio|8/7p/4kN2/1p2p1p1/1P4P1/2K2P1n/8/8 w - -|f6h7 e6f7 c3d3 f7g7 h7g5 h3g5|1915|knightEndgame,trappedPiece
+PwExN|8/3N1pp1/1p2p2p/1P3k2/n4P2/5KP1/7P/8 b - -|f7f6 d7f8 h6h5 h2h3 e6e5 g3g4 h5g4 h3g4|1915|knightEndgame,mateIn4,quietMove
+GDOWz|8/5n2/1PK3p1/6k1/8/8/8/8 b - -|g5f5 c6c7 f5e4 b6b7|1916|advancedPawn,knightEndgame
+fl0S3|8/3nkPKp/8/p7/3N4/8/8/8 b - -|a5a4 d4c6 e7e6 c6b8 d7b8 f7f8q|1916|advancedPawn,deflection,knightEndgame,promotion
+EBISd|2N5/p7/8/3K4/4pk2/8/8/8 w - -|c8d6 e4e3 d6c4 e3e2 c4e5 f4e3|1916|advancedPawn,defensiveMove,knightEndgame
+b4ZJS|8/6p1/8/1p1k4/1K1pp1PP/8/3N4/8 w - -|b4b5 e4e3 d2f3 d4d3|1916|knightEndgame
+FECUD|8/8/pp1N1k2/2p1n1p1/3pK1P1/1P5P/P4P2/8 w - -|d6c4 e5c4 b3c4 b6b5 c4b5 a6b5|1918|knightEndgame
+sIzSz|3N4/8/1p1p4/pPpP1p2/K1k4p/7P/6P1/8 w - -|d8f7 c4d5 a4b3 c5c4 b3c3 d5c5|1918|knightEndgame
+r7pcu|2k5/8/1PPK2p1/7p/4p3/5nP1/7P/8 b - -|f3d4 b6b7 c8b8 c6c7 b8b7 d6d7|1919|advancedPawn,defensiveMove,exposedKing,knightEndgame
+JLIoZ|8/6p1/4p1p1/4k1K1/6P1/3p4/3N4/8 w - -|g5g6 e5f4 g6f7 e6e5|1919|defensiveMove,knightEndgame
+167jX|8/8/p3knKP/Pp6/1P6/2p1N3/8/8 b - -|f6d5 h6h7 d5e3 h7h8q|1921|advancedPawn,knightEndgame,promotion
+jj5Jm|8/4k3/p2p2Kp/2pn3P/P3N1P1/8/8/8 b - -|d5e3 g4g5 h6g5 h5h6|1921|knightEndgame
+VBVul|8/8/8/8/8/3Nkpp1/8/5K2 w - -|d3e5 g3g2 f1g1 f3f2 g1g2 e3e2 g2g3 f2f1q|1921|advancedPawn,exposedKing,knightEndgame,promotion
+tXywe|8/8/8/8/2pK4/6Np/6kP/8 w - -|d4c4 g2h2 g3f5 h2g1|1921|defensiveMove,knightEndgame
+UxRuI|8/8/2N5/8/6pp/4k3/6PK/8 w - -|g2g3 e3f2 g3h4 g4g3 h2h3 g3g2|1921|advancedPawn,knightEndgame
+c7tUW|8/8/1kPK4/8/P7/5n2/8/8 b - -|f3e5 a4a5 b6b5 c6c7|1922|advancedPawn,knightEndgame
+gjJvz|8/4k3/8/4P3/3pKP1p/4n1pP/8/4N3 w - -|e4d4 e3c2 e1c2 g3g2 c2e3 g2g1q|1922|advancedPawn,knightEndgame,promotion,sacrifice
+bijJl|6n1/p5P1/4N3/7p/7P/2P1ppk1/1P6/5K2 w - -|e6g5 e3e2 f1e1 f3f2 e1e2 g3g2|1922|advancedPawn,defensiveMove,exposedKing,knightEndgame
+LiorI|8/p7/2p5/3p4/5kNp/6pK/PPP5/8 w - -|b2b4 g3g2 h3g2 f4g4|1923|advancedPawn,deflection,knightEndgame
+miVXg|8/8/8/8/p4p2/2P1k1p1/P3N3/5K2 w - -|c3c4 g3g2 f1g2 e3e2 c4c5 f4f3 g2g3 f3f2|1923|advancedPawn,deflection,exposedKing,knightEndgame
+9YX6U|8/7p/p5p1/P7/1p2N3/1p1K2P1/7k/8 w - -|g3g4 h7h5 g4h5 g6h5|1923|knightEndgame
+GA7RA|8/7p/4N1p1/8/1Pkpn3/P7/3K2PP/8 w - -|d2e2 d4d3 e2d1 c4c3 e6f4 e4f2 d1e1 d3d2|1925|advancedPawn,exposedKing,knightEndgame
+50Y0t|8/8/1Pk5/2P3p1/3K3p/4N1pP/8/8 w - -|e3g2 g5g4 g2f4 g3g2 f4g2 g4h3|1925|advancedPawn,deflection,knightEndgame
+trsyC|5k2/p4pp1/4p2p/2P1N3/8/P5P1/1n3PP1/6K1 b - -|f7f6 c5c6 b2c4 e5c4|1925|knightEndgame
+mpk1p|4kN2/4n3/2p3p1/p1Pp1pP1/P2P1P2/2K5/8/8 w - -|f8h7 e7g8 h7f8 e8f8|1926|knightEndgame,quietMove
+WBnAY|8/6k1/3p4/P5p1/8/1P5p/2P3n1/2K2N2 b - -|g2e3 f1e3 h3h2 e3f5 g7f6 f5g3|1926|defensiveMove,exposedKing,hangingPiece,knightEndgame
+toN6r|8/8/8/6p1/8/4KP2/5N1p/5k2 w - -|f3f4 g5g4 f2g4 h2h1q|1926|advancedPawn,deflection,knightEndgame,promotion,quietMove
+V7yB3|2k5/5p2/1PPK2p1/7p/1n6/7P/8/8 b - -|f7f5 b6b7 c8b8 c6c7 b8b7 d6d7|1926|advancedPawn,defensiveMove,exposedKing,knightEndgame
+VAIsE|8/5k1N/5p2/7p/3KPPp1/6P1/8/8 w - -|d4d5 h5h4 g3h4 g4g3 e4e5 g3g2|1927|advancedPawn,knightEndgame
+ZdHjJ|k7/p1K5/Pn6/1P6/5N2/6p1/8/8 b - -|b6d5 f4d5 g3g2 c7c8 g2g1q d5c7|1927|hangingPiece,knightEndgame,mateIn3
+At7Qk|8/8/8/5p2/p2Pk2p/4P1p1/1p2K3/1N6 b - -|h4h3 b1c3|1928|knightEndgame,mateIn1
+9REA4|6k1/5p2/2p5/2N2Pp1/p7/2P4n/PPK5/8 w - g6|c5a4 g5g4 c3c4 g4g3 a4c3 h3f4 c2d2 g3g2 d2e3 g2g1q|1928|advancedPawn,knightEndgame,promotion,quietMove
+Bsgnm|8/pN4k1/2p5/5np1/1PP4p/P2P1K2/5P2/8 w - -|b7c5 h4h3 c5d7 g5g4 f3g4 h3h2|1928|advancedPawn,exposedKing,knightEndgame
+Gp9QL|2n5/1Pk2p2/K4p1p/8/3N4/8/8/8 b - -|h6h5 d4c6 c8d6 b7b8q|1928|advancedPawn,knightEndgame,promotion,quietMove
+LSvDC|8/7p/8/5p2/2k1p2P/PN1pK3/5P2/8 w - -|b3d4 f5f4 e3e4 d3d2 d4f3 d2d1q|1928|advancedPawn,knightEndgame,promotion
+m0PEy|8/6p1/1Np1k2p/2P1pp2/PK3n2/8/6PP/8 b - -|f4d5 b6d5 e6d5 a4a5 e5e4 a5a6 e4e3 b4c3|1928|defensiveMove,knightEndgame,quietMove
+iHt8c|8/4N3/3K4/1n1p4/2kPp3/4Pp2/5P2/8 w - -|d6c6 b5d4 e3d4 e4e3 f2e3 f3f2|1929|advancedPawn,knightEndgame,sacrifice
+rBqqG|7k/8/2N5/p1p5/8/1n1PK1P1/8/8 w - -|e3e2 a5a4 e2d1 a4a3 d1c2 a3a2|1929|advancedPawn,knightEndgame,quietMove
+NA2l5|8/8/p1p3p1/N1Pk3p/1P1p2p1/P2K1P1P/8/8 w - -|h3g4 h5h4 d3e2 d4d3 e2d3 h4h3|1929|exposedKing,knightEndgame,quietMove
+fbtNP|8/4n1pp/1P6/p3p3/P1k2p2/8/5PPP/2N3K1 b - -|c4b4 c1d3 b4c3 d3e5|1929|knightEndgame
+ycdot|8/5p1k/6p1/4P2p/5P2/2K3PP/8/n7 b - -|h7h6 c3b2 h6g7 b2a1|1930|knightEndgame,trappedPiece
+Vqqi1|8/ppp5/5p2/4k2P/6PK/2P1n3/PP6/8 b - -|e5f4 h5h6 e3g4 h6h7 g4e5 h4h5 e5f7 h5g6|1930|advancedPawn,knightEndgame
+4WXk0|2k5/5p2/p4P2/1pP2pPp/5n1P/P1p5/2N5/1K6 b - -|f4d3 g5g6 d3c5 g6g7|1931|advancedPawn,knightEndgame
+cBmrb|8/8/1p6/p1p2N2/P3P1pp/1P5k/2P2K2/8 w - -|f5h4 g4g3 f2f1 h3h4 e4e5 h4g5|1931|defensiveMove,intermezzo,knightEndgame
+xPLtv|8/p1Nk4/1n6/3p3p/2pP4/P1P3PK/1P6/8 w - -|c7b5 a7a6 a3a4 a6b5 a4a5 b6a4|1931|knightEndgame
+j1y37|8/8/8/p2K4/Pp4k1/1P5p/8/7N w - -|d5c5 g4f3 c5d4 f3g2 d4e3 g2h1 e3f2 h1h2|1931|knightEndgame,trappedPiece,zugzwang
+sEvlg|5k2/2p5/5n2/3Pp3/P3P3/2NK1p2/8/8 b - -|f6g4 a4a5 f3f2 d3e2 g4e3 e2f2 e3c4 a5a6|1932|knightEndgame,quietMove
+FiWnv|2k5/8/1PN3n1/2K5/4pp1p/7P/5P2/8 w - -|c6e5 g6e5 c5d4 e4e3 f2e3 f4f3|1933|hangingPiece,knightEndgame
+9wfF7|8/5pp1/8/7p/6p1/2pKN3/1k4PP/8 b - -|f7f5 e3d1 b2c1 d1c3|1933|deflection,knightEndgame
+rBYyB|8/p1pk4/1p1p4/4pn1P/8/1P1P4/P1P1N3/2K5 w - -|e2g3 f5g3 h5h6 g3e2 c1d2 e2f4|1934|hangingPiece,knightEndgame
+SlqOa|8/p1k5/P3n3/1PpKP3/2P5/8/8/8 b - -|e6d8 e5e6 d8e6 d5e6|1934|knightEndgame
+cuoTW|8/5pp1/4p3/4Pp1P/5PP1/1nk2K2/8/8 b - -|c3d4 g4g5 b3d2 f3e2 d2c4 h5h6 g7h6 g5h6|1934|defensiveMove,knightEndgame,quietMove
+P1snb|8/6p1/4p3/k2pPp1p/2pP1P1P/2Nn2P1/2K5/8 b - -|a5b4 c3d5 e6d5 e5e6 d3e1 c2d1|1934|knightEndgame,sacrifice
+FxUnc|8/8/8/6p1/4Kp1k/4p3/8/6N1 w - -|g1e2 h4g4 e2d4 g4g3|1934|defensiveMove,knightEndgame
+5AuOA|8/7p/n1P3p1/3N4/2Kpk3/6PP/8/8 w - -|c4b5 e4d5 c6c7 a6c7|1936|hangingPiece,knightEndgame
+oacBq|8/8/4n3/7K/4p1P1/3k4/2N5/8 w - -|c2e1 d3e2 e1c2 e2d2|1936|defensiveMove,knightEndgame
+jOGSp|8/2n5/1K1k2p1/P5P1/7P/8/8/8 b - -|c7a8 b6b7 a8c7 h4h5 g6h5 g5g6 c7e6 a5a6|1937|defensiveMove,knightEndgame
+jlxoh|8/8/8/2K5/2P5/1P3k2/2n5/8 b - -|c2e3 b3b4 f3e4 b4b5 e4d3 b5b6 e3c4 b6b7 c4e5 c5d6|1938|advancedPawn,knightEndgame,quietMove
+EjS9O|8/4k1p1/8/p1N5/1p5P/2nP1KP1/8/8 w - -|g3g4 a5a4 f3e3 b4b3 e3d2 b3b2|1939|advancedPawn,knightEndgame,quietMove
+r8un2|8/1p5p/1PN5/2P2p2/P7/4kpp1/8/5K2 w - -|c6e5 g3g2 f1g1 f3f2 g1g2 e3e2|1941|advancedPawn,defensiveMove,exposedKing,knightEndgame
+nO8gy|8/6p1/4N1Kp/1k6/1p6/8/6PP/8 w - -|g6g7 b5c4 g7h6 b4b3 g2g4 b3b2|1942|advancedPawn,knightEndgame
+6i78m|8/5k2/5N1P/5K2/3P4/2p5/4n3/8 w - -|h6h7 f7g7 f5e4 c3c2 e4d3 c2c1q|1942|advancedPawn,knightEndgame,promotion
+IKLLO|8/4Kp2/6k1/3N2pp/2P1n3/6P1/5P2/8 b - -|e4f2 c4c5 h5h4 g3h4 g5h4 c5c6 h4h3 d5f4 g6g5 f4h3|1942|knightEndgame,quietMove
+7iEhE|7n/8/8/4kPK1/7P/8/8/8 b - -|e5d6 g5f6 d6d7 f6g7 d7e7 g7h8|1942|knightEndgame,trappedPiece
+obKhB|8/8/ppp2n2/5kp1/3P4/1P1NK1P1/1P6/8 w - -|d3e5 f6g4 e3f3 g4e5|1943|knightEndgame
+Ep1Dx|3n4/3P4/8/4Kpk1/5N2/8/8/8 b - -|d8f7 e5e6 f7d8 e6e7 d8b7 f4e6 g5g4 e6c5 b7c5 d7d8q|1945|advancedPawn,defensiveMove,deflection,knightEndgame,promotion
+ZfTUq|1n6/3k3p/1K6/P2P1pN1/6p1/8/8/8 b - -|g4g3 b6b7 g3g2 g5f3 b8a6 b7a6|1945|knightEndgame,quietMove,trappedPiece
+x3Oog|5n2/8/8/1p1PP3/p7/3K1k2/P7/8 b - -|f3f4 e5e6 f8g6 d5d6 f4e5 e6e7 e5d6 e7e8q|1946|advancedPawn,knightEndgame,promotion
+KuWCY|4nN2/2p1k3/1pPp4/1P1Pp2p/4Pp1P/5P2/6K1/8 w - -|f8g6 e7f7 g6e5 d6e5|1946|defensiveMove,knightEndgame
+guZzm|8/p7/1P1P3p/P1n3p1/2Pk1p2/5P2/4K2P/8 b - -|a7b6 a5a6 c5a6 d6d7|1946|advancedPawn,knightEndgame
+jlLtS|8/4n3/pk3p2/1p2pPpp/4P3/P1P1N3/1P1K2PP/8 w - -|e3d5 e7d5 e4d5 b6c5 a3a4 c5d5 a4b5 a6b5 d2d3 e5e4 d3e3 d5e5|1948|knightEndgame
+B5g8b|8/pp6/6k1/2p1p1p1/P1P1N1Kp/1P1nP2P/6P1/8 w - -|e4d6 e5e4 g2g3 d3f2|1950|knightEndgame,mateIn2,quietMove
+6yyIH|8/8/8/5p1P/2kn1P2/1p1NK3/8/8 b - -|d4c2 e3d2 c2d4 h5h6|1950|defensiveMove,knightEndgame
+2YQxl|8/p2p3p/1p2pp2/1P3p2/P1k2P1P/3N4/3K4/8 b - -|c4b3 d3c5 b6c5 a4a5 b3c4 b5b6|1950|knightEndgame,quietMove,sacrifice
+2lUxF|8/2N1k3/2K1P1p1/5p1p/5P1P/5P2/4n3/8 b - -|e2f4 c7d5 f4d5 c6d5 g6g5 h4g5 h5h4 g5g6 e7f6 d5d6 h4h3 e6e7 h3h2 e7e8q|1951|advancedPawn,knightEndgame,promotion
+cpAMG|8/pK6/Pn6/1P5p/6p1/2N1pkP1/8/8 b - -|f3g3 b7a7 b6a4 b5b6 a4c3 b6b7 g3f3 b7b8q|1951|advancedPawn,knightEndgame,promotion,sacrifice
+YqQlu|6N1/8/4k1p1/4pp1p/3p4/3K1P2/6PP/8 w - -|g2g3 e6f7 g8h6 f7g7 h6f5 g6f5|1951|defensiveMove,knightEndgame,trappedPiece
+sugJE|8/1p4k1/1P4p1/p1n2pK1/P1N4P/6P1/8/8 w - -|c4a5 c5e6|1951|knightEndgame,mateIn1
+y5cMf|8/3N4/p7/2p2k2/P7/1P1p3P/2n2K2/8 b - -|d3d2 f2e2 c5c4 b3c4 c2e3 e2d2 e3c4 d2c3|1951|knightEndgame
+NliYS|8/5p2/4k2p/4P1p1/3P2P1/2n1NK2/8/8 b - -|c3d5 e3d5 e6d5 f3e3 d5c4 e3e4|1954|defensiveMove,knightEndgame
+hyIO5|8/7p/P1Nn2p1/4p3/1p6/1k6/6PP/5K2 b - -|d6c4 c6a5 c4a5 a6a7|1954|advancedPawn,knightEndgame,sacrifice
+p8rgz|8/4n3/8/2p2p1p/3k2pN/P5PP/2K3P1/8 w - -|a3a4 d4c4 a4a5 c4b5|1955|knightEndgame
+ZqICJ|8/n4p2/6p1/1pk5/pN3PPP/2K5/8/8 b - -|a4a3 h4h5 g6h5 g4h5 a7c8 h5h6|1955|knightEndgame
+YDlXc|8/8/8/5k2/PN1p1n1p/3P3P/3K4/8 b - -|f4h3 a4a5 h3g5 a5a6 g5e6 b4d5 f5e5 a6a7 e5d5 a7a8q|1955|advancedPawn,knightEndgame,promotion,quietMove
+wWR2Z|8/8/5p2/2K2kpp/8/3N2P1/8/8 w - -|c5d4 f5g4 d4e3 g4g3|1955|knightEndgame
+xjW4O|8/8/8/8/1pp2K1p/3k3P/P7/N7 w - -|f4g4 d3c3 g4g5 c3b2|1956|knightEndgame
+zny2M|8/8/2K3p1/4Pk2/P1n2P1p/5P1P/8/8 w - -|c6d5 c4b6 d5d6 b6a4 e5e6 a4b6 e6e7 b6c8 d6d7 c8e7 d7e7 f5f4|1957|knightEndgame,quietMove
+VYnQx|6k1/7p/1N6/2p2p1p/p7/P7/1PP2P2/2K5 w - -|b6a4 h5h4 a4c3 h4h3 c3e2 f5f4 e2f4 h3h2|1957|advancedPawn,knightEndgame,quietMove
+9sVBW|8/3n4/p1pN1p2/6P1/1k3P2/8/8/6K1 b - -|a6a5 g5g6 f6f5 d6e8|1958|defensiveMove,knightEndgame
+runX3|2n5/4k3/1p2p1Pp/pP2K2P/P1N5/8/8/8 w - -|c4d6 c8d6 g6g7 d6c4 e5d4 e7f7 g7g8q f7g8|1958|knightEndgame
+SX5xs|6k1/p7/4PP2/1p4K1/1P6/n7/8/8 b - -|g8f8 g5g6 a3c4 e6e7 f8e8 f6f7 e8e7 g6g7|1959|advancedPawn,defensiveMove,exposedKing,knightEndgame
+jvupR|8/8/8/5K2/p2p1P2/2kN4/5P1P/8 w - -|d3c1 d4d3 c1d3 c3d3 f5g6 a4a3 f4f5 a3a2|1960|advancedPawn,knightEndgame
+yHq9R|8/8/1p2k3/p1p5/2P1PP2/nPK5/8/8 b - -|a3b1 c3c2 b1a3 c2b2 a3c4 b3c4|1960|defensiveMove,knightEndgame,trappedPiece
+8EcWx|8/2K2Np1/7p/p7/3k4/8/5PPP/8 w - -|f2f4 a5a4 f7d6 d4c5|1960|knightEndgame,quietMove
+F0qbq|7n/7P/8/5P2/4K3/2k5/8/8 b - -|c3c4 e4e5 h8f7 e5f6|1960|defensiveMove,knightEndgame
+ik47w|8/8/8/6p1/8/5k1p/8/6KN w - -|h1f2 h3h2 g1h2 f3f2 h2h3 f2f3|1960|advancedPawn,defensiveMove,deflection,knightEndgame
+ICfmf|6n1/8/1p4P1/p2k1P2/3P1K2/P7/8/8 b - -|d5d6 f4g5 d6e7 d4d5 b6b5 d5d6 e7d6 f5f6 d6e5 f6f7|1961|advancedPawn,exposedKing,knightEndgame,quietMove
+eotEU|8/8/8/7p/1p1N1k2/4p3/6P1/5K2 w - -|f1g1 f4e4 d4b3 e4d3|1962|defensiveMove,knightEndgame
+PFLAG|3k4/1p6/p2PK2p/2P5/8/4N1p1/P2n4/8 b - -|d2c4 e3c4 g3g2 c4e5 g2g1q e5f7 d8c8 d6d7 c8b8 d7d8q|1962|advancedPawn,deflection,exposedKing,hangingPiece,knightEndgame,promotion,quietMove
+YT1qd|n7/Pk5p/2p3p1/2P5/1P1P4/2K4P/5P2/8 w - -|c3c4 a8c7 a7a8q b7a8|1963|knightEndgame,quietMove
+Y317D|8/p4k2/8/2N3pp/P1P5/1P2n1PK/7P/8 w - -|c5e4 g5g4 h3h4 f7g6 h2h3 e3g2|1963|knightEndgame,mateIn3
+zjXZo|8/8/Pkpn4/2N5/3K4/8/8/8 w - -|d4e5 b6c5 a6a7 d6c4 e5f6 c4b6|1964|defensiveMove,hangingPiece,knightEndgame
+JRJS0|8/1n2k3/2p1P3/pp2KP2/8/8/PP6/8 b - -|b7d8 f5f6 e7e8 e5d6 d8b7 d6c6|1964|knightEndgame
+HlRHp|8/8/2p1p2k/1p1pP3/3P2KP/1N6/2n5/8 b - -|c2d4 b3d4 b5b4 d4b3|1965|defensiveMove,hangingPiece,knightEndgame
+ODb2K|8/4n1N1/7p/5p2/5P1k/7P/6K1/8 b - -|h6h5 g2h2 e7d5 g7f5|1965|knightEndgame,mateIn2
+ij1gX|8/8/8/2k2p1p/P1p4P/2K2NP1/8/5n2 w - -|f3d2 f1d2 c3d2 c5b4 a4a5 b4a5 d2c3 a5b5|1966|defensiveMove,knightEndgame
+YCEbD|6k1/5p2/1Kp1pP2/4P2P/8/8/P1n5/8 b - -|c2b4 a2a4 c6c5 b6c5|1966|knightEndgame,quietMove
+De0e3|8/2P1kp2/1p1np1p1/3pN1p1/1p1P2K1/6P1/PP3P2/8 w - -|g4g5 f7f6 g5g6 f6e5 d4e5 d6c8|1966|defensiveMove,fork,knightEndgame
+AKlAC|8/8/5p2/3k4/3Pn1p1/1K3N2/6P1/8 w - -|f3h2 f6f5 h2f1 d5d4|1966|knightEndgame,quietMove
+GwAs3|8/6pp/1k1PK3/np6/6P1/8/1p1N3P/8 b - -|a5c4 d6d7 b6c7 e6e7|1966|advancedPawn,defensiveMove,knightEndgame
+pdBnh|4nk2/6p1/3p2P1/3Pp1KN/4P3/8/8/8 b - -|f8e7 g5f5 e7f8 f5e6|1967|knightEndgame,zugzwang
+CljV5|8/3n4/1p3k2/p1Pp1ppp/P7/1PPN1PP1/4K2P/8 b - -|d7c5 d3c5 b6c5 b3b4 c5b4 c3b4 a5b4 a4a5|1967|defensiveMove,knightEndgame
+4SwMj|2n5/2P5/2N5/p7/3K4/k7/8/8 b - -|a3a4 d4c5 a4b3 c6a5|1967|knightEndgame
+CcC9v|8/7p/3N1p2/5P1P/1k3n2/5K2/8/8 b - -|f4h5 d6e8 b4c5 f3g4 h5g3 g4g3|1969|knightEndgame,trappedPiece
+AtLcI|8/8/8/p3p2p/3k2p1/PP3K2/5N2/8 w - -|f3g3 e5e4 f2d1 e4e3 d1e3 d4e3|1969|knightEndgame,quietMove
+WKT81|6k1/8/5KPP/1p6/5n2/8/p7/N7 b - -|b5b4 h6h7 g8h8 g6g7 h8h7 f6f7|1969|advancedPawn,defensiveMove,exposedKing,knightEndgame
+60pGW|8/8/4N3/8/2k4P/3p4/8/3K1n2 w - -|h4h5 c4c3 e6f4 f1e3 d1e1 d3d2|1971|advancedPawn,exposedKing,knightEndgame
+R9bwN|8/1p3k2/2pP4/2P5/1n2p1PP/8/8/6K1 b - -|b4a6 d6d7 f7e7 h4h5|1973|advancedPawn,defensiveMove,knightEndgame
+77q0T|6k1/8/p5n1/1p1P1N2/4Pp2/5K1p/PP6/8 w - -|f5d4 g6h4 f3f4 h3h2|1974|advancedPawn,knightEndgame
+C2Js5|4K1k1/p5pp/2n2p2/1p3P2/3P2P1/2P4P/P7/8 b - -|g7g6 d4d5 c6e5 d5d6 g8g7 d6d7|1974|advancedPawn,knightEndgame
+Rlh56|3k4/8/1PPK4/7p/3n4/8/8/8 b - -|d8c8 b6b7 c8b8 c6c7 b8b7 d6d7 h5h4 c7c8q|1975|advancedPawn,exposedKing,knightEndgame,promotion
+MnsNU|8/7p/3n1kp1/3PNp2/8/3K3P/5PP1/8 w - -|d3d4 d6b5 d4c5 f6e5 f2f4 e5e4|1975|deflection,knightEndgame
+afAmp|3n4/3P4/5P2/3k2P1/5p1p/7P/6K1/8 b - -|d5e5 f6f7 d8f7 g5g6 f7d8 g6g7|1976|advancedPawn,knightEndgame
+AxqE2|8/4k2p/1pn3p1/1NpKppP1/2P2P1P/PP6/8/8 b - -|e5f4 d5c6 f4f3 b5c3 f3f2 c3d5 e7e6 d5e3 f5f4 e3f1|1976|defensiveMove,exposedKing,hangingPiece,knightEndgame,quietMove
+wa3xe|5N2/7p/6p1/8/P3ppP1/2kn3P/5PK1/8 w - -|a4a5 e4e3 f2e3 f4e3|1977|knightEndgame
+nXKcI|8/2n5/8/1p2k1p1/1Pp3P1/2N1KP2/8/8 w - -|e3f2 e5d4 c3e2 d4d3|1977|defensiveMove,knightEndgame
+0RnPo|8/8/p7/1P6/2K5/4k3/n7/8 b - -|a6a5 b5b6 a2b4 c4b5 e3d4 b6b7|1978|advancedPawn,knightEndgame
+7BWOV|3k4/8/8/3N2Kp/p3n2P/6P1/8/8 w - -|g5h5 e4f6 d5f6 a4a3 g3g4 a3a2|1979|advancedPawn,knightEndgame,sacrifice
+qgGQJ|8/8/3N1P2/7p/p2n4/Pk1p2P1/7P/3K4 b - -|b3a3 d6b5 d4b5 f6f7|1979|advancedPawn,knightEndgame,sacrifice
+5geC4|6k1/5pp1/p2N4/1p5p/P6P/1PP1n1P1/8/6K1 b - -|e3d5 a4b5 a6b5 d6b5|1980|knightEndgame
+YOZAt|8/7p/1p6/8/PP2k1p1/3N1pP1/5K1n/8 b - -|e4d3 a4a5 b6a5 b4a5 h7h5 a5a6 h5h4 a6a7 h4g3 f2g3|1981|advancedPawn,knightEndgame
+9DQkc|8/p5k1/4KpP1/5n2/P4N1p/8/8/8 b - -|h4h3 e6f5 h3h2 f4h5 g7f8 h5g3|1981|defensiveMove,hangingPiece,knightEndgame
+U4xS0|8/8/8/1P6/3k2K1/N1p5/5P2/8 w - -|a3b1 c3c2 b1d2 d4c3|1981|advancedPawn,knightEndgame
+UyHQU|8/5p2/3N1k2/2n4p/5P1P/5K2/8/8 w - -|d6e4 c5e4 f3e4 f6e6 f4f5 e6d6 e4f4 f7f6|1982|defensiveMove,knightEndgame,zugzwang
+zsEnl|8/4k2p/1P1n2p1/2N1p3/P7/3K1p1P/8/8 b - -|f3f2 d3e2 e7d8 a4a5|1986|defensiveMove,knightEndgame
+OXmAE|8/6Kp/4p1p1/8/1k2n3/5P1P/6P1/8 b - -|e4g5 h3h4 g5f7 g7f7|1986|knightEndgame,trappedPiece
+SiHhn|4N2k/8/p3K1P1/8/8/np6/8/8 b - -|b3b2 e6f7 b2b1q g6g7 h8h7 g7g8q h7h6 g8g7 h6h5 e8f6 h5h4 g7g4|1986|advancedPawn,exposedKing,knightEndgame,promotion
+wgvLo|8/8/8/1PPkpp2/1nN5/4K3/8/8 w - -|c5c6 d5c4 c6c7 b4d5|1987|hangingPiece,knightEndgame
+ndyB8|8/8/2k2pK1/3p1N2/1p1P2pp/1P2PP2/5nPP/8 w - -|g6f6 h4h3 g2h3 g4f3 e3e4 f2e4|1987|deflection,knightEndgame
+c6ctE|8/5N2/5kP1/p7/2p2p2/2P2P2/1n2K3/8 w - -|f7e5 a5a4 e2d2 a4a3 d2c2 b2d3 e5d7 f6g6|1987|knightEndgame,quietMove
+Hn36d|8/p7/8/5P1p/8/4K2P/n1k3P1/8 b - -|a2c3 e3d4 c3e2 d4e5 a7a5 f5f6 a5a4 f6f7 a4a3 f7f8q|1988|advancedPawn,defensiveMove,knightEndgame,promotion
+2RZwy|5k2/8/2N1P3/2K3Pp/7P/1p6/8/8 w - -|c6b4 b3b2 e6e7 f8e8 b4d5 b2b1q|1988|advancedPawn,defensiveMove,knightEndgame,promotion
+IectL|8/5k2/5P2/5KP1/8/7n/8/8 b - -|h3f2 g5g6 f7f8 f5e6 f2h3 g6g7 f8g8 f6f7 g8g7 e6e7|1989|advancedPawn,defensiveMove,exposedKing,knightEndgame
+d4OHl|8/5p1p/2K3p1/3p1kP1/3P1P2/3n4/4N3/8 b - -|d3f4 e2f4 f5f4 c6d5 f4g5 d5c6|1990|defensiveMove,knightEndgame
+dHQgF|8/p4p2/4k1p1/1p2p1Pp/nPp1P2P/2P2P2/P1K5/3N4 w - -|d1b2 a4b2 c2b2 f7f6 b2c2 f6g5|1990|knightEndgame
+2TatL|8/8/1p1n4/p1k2pp1/P5P1/1P2K1P1/3N4/8 w - -|d2c4 d6c4 b3c4 f5g4 e3d3 c5b4|1991|knightEndgame
+756Oa|8/8/P1k4p/2Npn1p1/1P4P1/4K3/8/8 w - -|b4b5 c6c5 a6a7 e5c4 e3e2 c4b6|1992|defensiveMove,exposedKing,hangingPiece,knightEndgame
+askMG|8/8/8/5n1p/P6N/2P3p1/1P2K3/7k w - -|h4f3 g3g2 a4a5 f5h4 f3h4 g2g1q|1992|advancedPawn,deflection,knightEndgame,promotion
+dljKp|6k1/8/5KPP/8/3n4/2p5/8/8 b - -|c3c2 h6h7 g8h8 g6g7 h8h7 f6f7 h7h6 g7g8q|1993|advancedPawn,exposedKing,knightEndgame,promotion
+Wzcpb|3k4/p7/1nKPP3/1P6/8/8/8/8 b - -|b6c4 e6e7 d8e8 d6d7 e8e7 c6c7|1993|advancedPawn,defensiveMove,exposedKing,knightEndgame
+IAIXn|8/1p6/5N2/p7/8/1k1K4/8/8 w - -|f6d5 a5a4 d3d4 a4a3 d5c3 b7b5 c3b5 a3a2|1993|advancedPawn,knightEndgame,quietMove
+O31lQ|8/2p4p/1p1k2p1/pP2p3/P1p1K3/2N5/6PP/8 b - -|d6c5 e4e5 c5b4 e5d4|1994|knightEndgame
+1yjkL|3k4/p2n4/2p4P/2Ppp1K1/3P1p2/4P3/P4P2/8 b - -|f4e3 h6h7 e3e2 h7h8q|1996|advancedPawn,knightEndgame,promotion
+3bPfj|2n5/4kpp1/7p/p2p2P1/Pp1PpP2/1P2P2N/4K1P1/8 w - -|f4f5 h6g5 h3g5 e7f6 g5h3 f6f5|1996|knightEndgame
+Co2pO|8/2N2k2/3P2p1/1p2P3/2n3p1/8/7P/6K1 b - -|b5b4 e5e6 f7f6 d6d7 f6e7 c7d5 e7d8 d5b4|1996|advancedPawn,knightEndgame
+O7ifa|8/7p/P1k5/8/2K1N3/5n1p/1P6/8 w - -|b2b4 f3d2 e4d2 h3h2 a6a7 c6b7|1997|advancedPawn,knightEndgame,sacrifice
+vQ10H|8/8/8/P5k1/8/N6p/5n2/7K w - -|h1h2 g5h4 a3b5 f2g4 h2g1 h4g3|1997|defensiveMove,exposedKing,knightEndgame
+TG4d3|8/8/8/8/3p1NK1/6p1/5k2/8 w - -|f4d3 f2e3 d3f4 d4d3 f4d3 g3g2 d3e5 g2g1q|1998|advancedPawn,defensiveMove,knightEndgame,promotion
+aGZvy|8/8/8/8/3kn1PP/p7/3NK3/8 w - -|d2b3 d4c3 b3c1 c3c2|1998|defensiveMove,knightEndgame
+ljdj6|8/pp4k1/4p1p1/nPPp2N1/P2P4/8/8/7K b - -|a5b3 c5c6 b7c6 b5c6 g7f6 c6c7|2000|advancedPawn,knightEndgame
+IbIs5|8/8/R3K2p/7k/1n2N3/6P1/8/8 b - -|b4a6 e6f5 a6b4 e4f6|2000|knightEndgame,mateIn2
+TlWqR|8/6k1/pN2n3/1p2p2p/1Pp1P1pP/P1P1K1P1/8/8 b - -|g7f7 b6d7 f7e7 d7e5|2000|knightEndgame
+L3G6P|8/5p2/1pk1p3/p2pPPP1/1n1P2P1/1N5K/4N3/4n3 b - -|a5a4 g5g6 f7g6 f5g6|2000|knightEndgame
+SQw6P|3k4/6pp/2KPP3/8/8/2n3P1/8/8 b - -|c3e4 e6e7 d8e8 d6d7 e8e7 c6c7 e4f6 d7d8q|2000|advancedPawn,exposedKing,knightEndgame,promotion
+mWt2m|4n3/8/3kNp1p/5Pp1/3K2P1/7P/8/8 b - -|e8c7 e6c7 d6c7 d4c5|2001|defensiveMove,knightEndgame,zugzwang
+IT9Ns|1N4k1/8/2p5/P3n1pp/1P6/8/8/6K1 b - -|g8f7 a5a6 e5c4 b8d7 f7e6 a6a7 e6d7 a7a8q|2002|advancedPawn,knightEndgame,promotion,quietMove
+VK42J|8/8/p7/1p2Nk1p/3K1pp1/1P6/P4P1P/8 w - -|f2f3 g4g3 h2g3 f4g3 f3f4 f5f4|2003|knightEndgame
+gVDoL|8/3n4/3K4/8/1P6/6k1/8/8 b - -|d7b8 b4b5 g3f4 d6c7 f4e5 c7b8|2003|knightEndgame,quietMove,trappedPiece
+SeA2s|8/8/3k2p1/2p2p1p/3n1K1P/2p1NP2/PP3P2/8 w - -|b2c3 d4e6 f4g3 f5f4 g3g2 f4e3|2004|fork,knightEndgame
+LvMye|6K1/5P2/4n3/8/8/8/1kp1N3/8 b - -|e6f4 e2f4 c2c1q f4d3 b2c2 d3c1|2004|fork,knightEndgame
+vWjJi|1k6/8/P1K2p2/1P1p3p/6p1/4PnP1/5P2/8 b - -|f3d2 b5b6 d2c4 a6a7 b8a8 b6b7 a8a7 c6c7|2004|advancedPawn,defensiveMove,exposedKing,knightEndgame
+Vje5J|8/8/6P1/8/pp1kN3/4nP2/P5K1/8 w - -|g2g3 b4b3 g6g7 e3f5 g3g4 f5g7 a2b3 a4a3|2005|knightEndgame
+9qQLL|8/8/Pk3p2/2Np4/1Pn1p1p1/2P1P3/2K3P1/8 w - -|b4b5 b6c5 a6a7 c4b6|2007|defensiveMove,hangingPiece,knightEndgame
+S8Xb4|8/1p2k1p1/1p2pn2/PP1pNp2/1K1P4/4P3/6P1/8 b - -|f6d7 a5a6 b7a6 b5a6|2008|knightEndgame
+Y9tEk|8/8/2N5/8/P4k2/1p6/5KP1/8 w - -|c6b4 f4e4 f2e2 b3b2 e2d2 b2b1q|2010|advancedPawn,knightEndgame,promotion
+UDNRt|8/1p3N2/8/p7/6p1/1K3kP1/8/8 w - -|f7e5 f3g3 b3a4 b7b6|2010|defensiveMove,knightEndgame
+dfa0o|5k2/5pp1/Pnp4p/5P2/5K2/2N4P/6P1/8 w - -|c3a4 b6a4 f4e5 f8e7 a6a7 a4b6|2013|defensiveMove,hangingPiece,knightEndgame
+jxScH|8/6pk/5p2/P4P1p/3K4/4n3/8/8 b - -|e3c2 d4c5 c2e3 a5a6 e3f5 a6a7|2013|advancedPawn,defensiveMove,knightEndgame
+qYA8z|8/1N6/2p4p/P2pn3/8/1P4k1/2P3P1/2K5 b - -|g3g2 b7c5 h6h5 a5a6 h5h4 a6a7 h4h3 a7a8q h3h2 a8g8|2013|advancedPawn,knightEndgame,promotion,quietMove
+Jih2k|8/p6p/1p4k1/2p1K1n1/P2pN1P1/3P4/1PP5/8 w - -|e5d6 g5e4 d3e4 c5c4 e4e5 d4d3|2013|knightEndgame,quietMove
+ajlJj|8/2N5/PN6/1p6/1P6/3kpp2/8/4K3 w - -|c7e6 f3f2 e1f1 e3e2 f1f2 d3d2 a6a7 e2e1q|2014|advancedPawn,exposedKing,knightEndgame,promotion
+QuiTY|8/7p/6p1/2K5/2P3PP/1pk1N3/8/8 w - -|c5b5 c3d2 e3d5 b3b2|2015|advancedPawn,knightEndgame
+ihc2f|8/6p1/n4p1p/1p1Pp2P/2p1P3/1kP2P2/2NK2P1/8 w - -|c2b4 a6b4 c3b4 b3b2 d2e2 c4c3 d5d6 c3c2 d6d7 c2c1q|2015|advancedPawn,knightEndgame,promotion
+6iw9O|8/4n3/4pNPK/2k1P3/5P2/3p4/8/8 b - -|e7g6 h6g6 c5d4 f6g4 d3d2 g4f2 d4e3 f2d1|2015|hangingPiece,knightEndgame,quietMove
+WfqI2|6k1/5pp1/1PK4p/3p4/6P1/1n4PP/8/8 b - -|d5d4 c6b5 d4d3 b6b7 g8h7 b7b8q|2017|advancedPawn,knightEndgame,promotion
+oA6dy|8/8/5p2/8/8/5k2/4N1p1/4K3 w - -|e2g1 f3e3 g1h3 f6f5 e1d1 f5f4|2017|defensiveMove,knightEndgame,quietMove
+qIcA7|8/8/5N2/2k1pK2/p1P5/8/8/8 w - -|f6d5 a4a3 d5c3 c5c4|2018|knightEndgame
+oqCMI|8/8/5p2/4p1p1/4K1k1/5N2/8/8 w - -|f3h2 g4h3 h2f1 g5g4 f1e3 g4g3|2018|defensiveMove,knightEndgame,quietMove
+NTe8K|8/5pk1/P3p3/4P3/6n1/5p1p/8/1N4K1 b - -|h3h2 g1h1 f3f2 b1d2 g4e3 a6a7 f2f1q d2f1|2018|advancedPawn,knightEndgame,quietMove
+dZvQy|4K3/8/p7/5N1p/PP6/5kp1/8/8 w - -|f5h4 f3g4 h4g2 h5h4|2020|defensiveMove,knightEndgame
+431XT|8/5N1p/6pb/8/1k1pP3/2p2PP1/2K4P/8 w - -|f7h6 d4d3 c2d3 b4b3 h6f7 c3c2|2020|advancedPawn,knightEndgame
+YCWPD|8/8/p7/1p3p2/2p4p/PN1k1P1P/1P3K2/8 w - -|b3c1 d3c2 c1e2 c2b2 f2e3 b2a3|2020|defensiveMove,knightEndgame
+7brt7|8/6K1/7p/8/5P2/4n1PP/3k4/8 b - -|e3f1 g3g4 d2e3 f4f5|2021|defensiveMove,knightEndgame,quietMove
+Fypsx|8/8/8/1p4N1/p1k5/8/1P3K2/8 w - -|f2e2 c4b3 g5e4 b3b2 e4d6 a4a3|2022|knightEndgame
+JkODN|8/N7/6pk/1P5p/P3n2K/3n4/4N3/8 w - -|b5b6 d3f2 a4a5 g6g5|2023|knightEndgame,mateIn2,quietMove
+Sye61|8/1k4pp/5p2/1Pn1pK2/1NP1P3/p5P1/8/8 b - -|c5d3 b4d3 a3a2 d3c5 b7c7 c5b3|2025|defensiveMove,exposedKing,hangingPiece,knightEndgame
+wSxHr|8/8/1p5p/p1p1k1p1/P1K2p2/8/5N1P/8 b - -|g5g4 f2g4 e5e4 g4h6 f4f3 h6g4 e4f4 g4f2|2025|defensiveMove,knightEndgame,quietMove
+45WtC|8/8/4k2p/1p3N2/2pK1Pn1/P7/1P5P/8 w - -|h2h3 e6f5 h3g4 f5f4 d4c5 f4g4 c5b5 h6h5 b5c4 h5h4|2025|defensiveMove,knightEndgame
+PjtVl|8/k1n5/5KP1/8/8/8/8/8 b - -|a7b6 f6f7 b6c5 g6g7|2026|advancedPawn,knightEndgame
+RMoqE|8/7p/7P/8/4kn2/4p3/P6N/3K4 w - -|a2a4 e4d3 h2g4 e3e2 d1e1 f4g2|2027|advancedPawn,exposedKing,knightEndgame
+d1MYj|3n4/5p2/2pk1K1N/1p1p4/p2P4/2P5/PP6/8 b - -|c6c5 h6f7 d8f7 f6f7|2027|knightEndgame
+7qBoh|8/8/8/p2p2pk/Pp1P1p2/1P1KnPpP/6P1/4N3 w - -|d3e2 h5h4 e2d3 e3g2 e1g2 h4h3|2027|knightEndgame,zugzwang
+NJYgZ|8/8/1p2p2p/8/3P4/8/PK3k2/5N2 w - -|f1h2 h6h5 b2c2 f2g2 c2d3 g2h2|2028|knightEndgame,quietMove,trappedPiece
+3vB1Q|8/5Kp1/1k2p2p/7P/p5P1/2n5/8/N7 b - -|c3e4 f7g7 e4f2 g4g5 h6g5 h5h6|2029|knightEndgame
+rtgW1|8/8/p3p2p/4kp2/6Pp/7N/PPP5/2K5 w - -|g4g5 h6g5 h3g5 e5f4|2029|knightEndgame
+FTMmc|8/nk6/1p1K4/8/1PP5/8/P7/8 b - -|b7a6 d6c7 a7b5 c4b5 a6b5 a2a3|2029|defensiveMove,knightEndgame
+LSylM|8/4n3/4k1pp/3p1p2/2pP1K1P/2P2PP1/8/5N2 w - -|f1e3 g6g5 h4g5 e7g6|2029|knightEndgame,mateIn2
+EeUz5|8/5Pk1/6P1/p2pN3/P2n2K1/8/2p5/8 w - -|e5d7 d4e6 g4f5 c2c1q|2030|advancedPawn,knightEndgame,promotion,quietMove
+drOVT|4k3/p5p1/3K1pN1/2P2Pp1/1p4n1/8/P7/8 b - -|a7a5 c5c6 g4e3 c6c7 e3f5 d6c6|2030|advancedPawn,defensiveMove,knightEndgame
+6dLs0|8/8/p4N2/1p4P1/1Pn2k1P/3K1p2/8/8 w - -|f6e4 c4e5 d3d4 e5c6|2030|knightEndgame
+5qMKi|8/8/8/7p/p2K4/5k2/5N2/8 w - -|f2e4 a4a3 e4d2 f3e2|2031|defensiveMove,knightEndgame
+GuzP8|8/8/3N4/6p1/5k1p/1p5P/6P1/1K6 w - -|d6c4 f4g3 c4d2 g3g2 d2e4 g5g4 h3g4 h4h3|2031|knightEndgame
+BdyKV|4N3/1p6/p3k1K1/P2p4/1Pn5/8/6P1/8 b - -|c4d6 e8d6 e6d6 g6f5 d5d4 f5e4|2031|knightEndgame
+SffPL|8/4k2p/8/8/8/2P5/1P2K2P/4n3 b - -|e1c2 e2d2 c2a1 b2b4|2032|defensiveMove,knightEndgame
+sATRg|7k/2K3p1/8/4p2p/8/1N6/2P5/8 w - -|b3d2 h5h4 c7d6 h4h3 d2e4 h3h2 e4g3 e5e4 d6c5 e4e3|2034|advancedPawn,knightEndgame,quietMove
+9TZFc|6n1/8/7k/3p1K1P/3P2P1/8/8/8 b - -|g8e7 f5e6 e7c6 e6d5 c6d8 d5d6|2034|defensiveMove,knightEndgame
+yYM6u|6k1/p5p1/5p1p/1N2p2P/1Pn1P1P1/8/4K3/8 b - -|a7a5 e2d3 c4b6 b4a5|2035|knightEndgame
+Kjatx|2N5/8/8/1p1k4/pP2p2K/P3P3/8/8 w - -|c8e7 d5c4 h4g3 c4b3 g3f4 b3a3 e7c6 a3b2 f4e4 a4a3 c6d4 a3a2|2035|advancedPawn,defensiveMove,knightEndgame
+BxKZO|6N1/p6p/1p1kp3/2n2pP1/P4P1P/5K2/8/8 b - -|c5a4 h4h5 a4c5 g5g6 h7g6 h5h6|2035|knightEndgame,quietMove
+UzvyV|8/4k3/8/1n1K2P1/3P1P2/8/8/8 b - -|b5c3 d5e5 c3b5 f4f5|2037|defensiveMove,knightEndgame
+k28bv|8/6pp/4k3/KP6/8/P7/6nP/8 b - -|e6d7 a5a6 g2f4 b5b6 f4d5 b6b7 d7c7 a6a7|2038|advancedPawn,defensiveMove,knightEndgame
+Tu7wx|8/1K5p/8/8/Pn1N2P1/4p1k1/8/8 w - -|a4a5 g3g4 b7b6 h7h5 a5a6 b4a6|2038|knightEndgame,quietMove
+5NQ6r|5n2/5k2/1p2p3/p3P1KP/3P4/P5P1/5P2/8 w - -|g3g4 b6b5 g5f4 b5b4 a3b4 a5a4|2039|defensiveMove,knightEndgame,quietMove
+WiA9h|7k/6pp/N4p2/4p3/P1p1P3/5P2/1n4PP/6K1 w - -|a4a5 b2d3 a6c5 d3c5|2039|knightEndgame,quietMove
+jP6lC|8/7p/8/7K/2nk2P1/3p4/3N1P2/8 w - -|d2f1 d4e4 h5g5 e4f3|2040|knightEndgame
+UV3lg|8/8/7p/5Pp1/1kN5/1n4P1/2K4P/8 w - -|f5f6 b4c4 f6f7 b3d4 c2b1 d4e6|2041|defensiveMove,exposedKing,hangingPiece,knightEndgame
+UqzNY|8/8/5K2/5p2/5Pkp/3N4/8/8 w - -|f6e5 g4g3 e5f5 h4h3 f5e4 h3h2|2041|advancedPawn,knightEndgame
+ywmcy|8/1n1k4/5p2/pp1P1N1p/3K3P/8/5PP1/8 b - -|b7d6 f5d6 d7d6 g2g4 h5g4 h4h5|2044|defensiveMove,knightEndgame
+Mpf9k|8/8/8/p3p3/1ppk1p2/1P1N1K2/P1P5/8 w - -|b3c4 e5e4 f3f4 e4d3 c2d3 a5a4|2048|defensiveMove,fork,knightEndgame
+sUjRw|8/8/5k1K/4n1p1/2pN1p2/2P5/1P4PP/8 w - -|d4f3 e5f3 g2f3 g5g4|2049|knightEndgame
+GOdev|3k4/1K4p1/p2P4/4N2p/8/1P4n1/P7/8 b - -|h5h4 b7c6 g3f5 e5f7 d8e8 d6d7|2049|advancedPawn,exposedKing,knightEndgame
+iatjm|8/pp6/3nP3/8/6N1/8/PPK4p/7k w - -|g4h2 h1h2 c2d3 h2g3 d3d4 g3f4 d4d5 d6e8 e6e7 f4f5|2050|defensiveMove,hangingPiece,knightEndgame,quietMove
+38zGl|8/8/1p3n2/p1pPN1K1/P1Pk4/1P6/4p3/8 w - -|g5f6 d4e4 d5d6 e2e1q|2051|advancedPawn,knightEndgame,promotion
+iveVw|8/8/p1N3p1/5pk1/1Pp5/4K3/7P/8 w - -|c6b8 f5f4 e3d2 f4f3 b8a6 c4c3|2051|knightEndgame
+kZYdI|8/8/p6p/2pkN2P/5P2/1PPpK3/6n1/8 w - -|e3f3 d3d2 f3e2 g2f4 e2d2 d5e5|2051|advancedPawn,knightEndgame
+3BtxC|5n2/1p3k2/2p3p1/3p2Kp/pP1P1N1P/2P3P1/P7/8 w - -|a2a3 f7g7 f4g6 f8g6|2051|knightEndgame
+MILhV|8/3K1p2/2p2Pk1/2P4p/3P4/7P/n7/8 b - -|g6f6 d4d5 c6d5 c5c6 a2c3 c6c7|2052|advancedPawn,knightEndgame
+AGbLW|8/8/5k2/1pPK1P2/2n5/P7/8/8 b - -|c4a3 c5c6 a3c4 d5c5 f6f5 c6c7 f5e5 c7c8q|2053|advancedPawn,knightEndgame,promotion
+BsJAT|4k3/7p/1K3Pp1/p3N3/Pn1p2P1/7P/8/8 w - -|b6a5 b4c6 e5c6 d4d3 f6f7 e8f8|2053|knightEndgame,sacrifice
+GMW4O|8/6p1/8/3PN1p1/p2kP3/Pn3K2/8/8 w - -|d5d6 d4e5 d6d7 b3d4|2054|hangingPiece,knightEndgame
+OnrAD|8/4kp2/2K3p1/4P1N1/pp3P2/n1P3PP/8/8 w - -|c3b4 a3b5 c6b5 a4a3 b5c4 a3a2|2055|advancedPawn,knightEndgame,quietMove,sacrifice
+GPnlS|8/4N3/7p/7P/3P2k1/p1P1p3/K7/8 w - -|e7d5 e3e2 d5e3 g4h5|2055|advancedPawn,knightEndgame
+bll0x|8/4n1P1/8/8/8/1p1k1N2/5K2/8 w - -|f3e5 d3c3 e5g6 e7g8|2055|defensiveMove,knightEndgame
+xq188|8/5p1p/6p1/3NPP2/n5P1/1k6/1p5P/1K6 b - -|b3c4 e5e6 f7e6 f5e6 c4d5 e6e7|2056|advancedPawn,knightEndgame,sacrifice
+4bwkQ|8/8/4pN2/p2pP1n1/2pP1K1k/PpP5/1P6/8 w - -|f6e8 g5e4 f4e3 e4c3|2057|knightEndgame
+Tgqq7|8/8/4K1p1/7p/p2kN2P/6P1/8/8 w - -|e4d6 d4c5 d6e4 c5b4|2058|defensiveMove,knightEndgame
+JbP63|8/8/2pN4/P1n5/8/4k1P1/5p2/5K2 b - -|c5b3 d6c4 e3f3 a5a6|2058|knightEndgame
+sQjH5|8/8/2P5/pP2nk2/3K4/5N1p/8/8 b - -|e5c6 b5c6 f5e6 d4c5 a5a4 c5b6 h3h2 f3h2|2059|hangingPiece,knightEndgame
+qarp5|8/6p1/3k1p2/p1p1nPp1/2PpK1P1/PP5P/3N4/8 w - -|d2f1 a5a4 b3a4 e5c4|2060|deflection,knightEndgame
+ke5xl|8/N6p/6p1/1P6/8/3p1P2/Pk3P2/5K2 w - -|a7c6 d3d2 b5b6 d2d1q f1g2 d1d7|2060|advancedPawn,knightEndgame,promotion
+FvDX0|8/7p/6p1/6P1/2k1K1N1/8/4n2P/8 b - -|e2d4 g4f6 d4e6 f6h7 c4c5 e4e5|2060|knightEndgame
+MLhqL|8/p7/1p6/1P2k2P/n7/5KN1/8/8 b - -|a4c3 h5h6 e5f6 g3e4|2062|knightEndgame
+ODybZ|8/8/5N2/8/kp1pP1P1/2pP4/2K5/8 w - -|f6d5 b4b3 c2b1 a4a3 e4e5 c3c2 b1c1 b3b2 c1c2 a3a2 d5b4 a2a1 c2b3 b2b1q|2062|advancedPawn,knightEndgame,promotion
+S8EeA|8/1nN5/1PK3p1/4p2p/6kP/8/6P1/8 b - -|e5e4 c6b7 e4e3 c7d5 e3e2 d5e3|2064|hangingPiece,knightEndgame
+Z8D5O|8/8/8/PKp5/2Nk4/8/3p4/8 w - -|c4b2 c5c4 b2d1 c4c3 d1c3 d4c3|2066|knightEndgame,quietMove
+Y8wFR|8/5n1P/2p1N3/4p3/pkp1P3/5P2/2K5/8 b - -|a4a3 e6d8 f7h8 d8c6 b4c5 c6e5|2066|knightEndgame
+FcBni|1k6/1P6/2K5/8/5Np1/4p2p/6P1/8 w - -|g2h3 g4h3 f4d5 h3h2 d5e3 h2h1q|2066|advancedPawn,knightEndgame,promotion
+CVGWj|8/4k1p1/3p1p2/1N1K4/2P2PP1/8/3n4/8 b - -|g7g5 f4g5 f6g5 b5d6 d2f1 d6f5|2066|knightEndgame
+8t2Cy|8/5p2/2p5/1p1pPP2/2kPn3/4KN2/8/8 b - -|b5b4 f3d2 e4d2 e3d2 c4d4 e5e6|2067|knightEndgame
+G9eCK|8/8/7p/p3NPp1/k7/1n4P1/6KP/8 b - -|a4b4 f5f6 b3c5 e5d3 c5d3 f6f7|2068|advancedPawn,knightEndgame,sacrifice
+OlE3u|8/8/p2p4/2pPp1kp/2PnP3/1P4P1/3N2K1/8 w - -|d2f3 d4f3 g2f3 a6a5|2068|defensiveMove,knightEndgame
+oSkOm|8/8/7p/1p6/pNk5/P7/1P5K/8 w - -|h2h3 c4b3 b4c6 b3b2 c6d4 b5b4 a3b4 a4a3|2069|knightEndgame
+dmjYr|8/8/3k4/p7/1p1nPN2/P4P2/6PP/6K1 w - -|a3b4 a5a4 f4d5 a4a3 d5c3 d4e2 c3e2 a3a2|2069|advancedPawn,knightEndgame,quietMove,sacrifice
+mNVfA|8/5n1p/pk1p4/1p1Pp3/1P2PpP1/P4P2/6K1/4N3 b - -|a6a5 g2h3 b6b7 h3h4|2070|defensiveMove,knightEndgame
+1obfE|8/8/4pk2/1PK5/7P/8/8/5n2 b - -|f1e3 b5b6 e3d5 b6b7 d5c7 c5b6|2070|advancedPawn,knightEndgame
+b16vU|8/8/6k1/6n1/5PP1/6K1/8/8 b - -|g5e6 f4f5 g6f7 f5e6 f7e6 g3h4 e6f7 h4h5 f7g7 h5g5|2070|defensiveMove,exposedKing,fork,knightEndgame,zugzwang
+K8K21|8/p7/3p4/1N1Pp3/4Ppk1/3P2p1/PP4K1/8 w - -|b5d6 f4f3 g2g1 g4h3 d6c4 f3f2 g1f1 g3g2 f1f2 h3h2|2071|advancedPawn,defensiveMove,exposedKing,knightEndgame
+1pzpv|2n5/5kp1/4p2p/3pP2P/p1pP1NP1/PpP5/1P3K2/8 w - -|f2g3 c8a7 g3f3 a7b5|2071|knightEndgame,quietMove
+KWFv6|8/8/2Nn4/Pk1P4/8/2p4K/7P/8 w - -|h3h4 d6f5 h4g4 c3c2 g4f5 c2c1q|2072|advancedPawn,knightEndgame,promotion
+qt5qx|8/8/2k5/1p2p1p1/1Pp1PnN1/2Pn1P1p/3K4/6N1 b - -|d3f2 g4f2 h3h2 g1e2 f4h3 f2h1|2073|defensiveMove,hangingPiece,knightEndgame
+Fd3O5|8/5pk1/2p3p1/p4p2/P2p4/1P1N3P/2n3P1/7K b - -|c2b4 d3b4 a5b4 h1g1|2073|defensiveMove,knightEndgame
+m6NCm|2n5/8/P7/2P5/1K6/6k1/8/8 b - -|c8a7 b4a5 a7c8 a5b5 g3g4 b5c6|2075|defensiveMove,knightEndgame
+G0G77|6k1/8/P3p2p/1n4p1/2NP1p2/6PP/8/K7 w - -|c4d6 f4g3 d6b5 g3g2 a6a7 g2g1q|2077|advancedPawn,knightEndgame,promotion,sacrifice
+dhzCF|8/8/4p1K1/3kPp1P/1P3n2/1P5P/8/8 w - -|g6g5 f4h3 g5h4 h3f4|2079|knightEndgame
+End9I|8/p3n3/7p/2P3p1/P1KN1k2/4p2P/6P1/8 b - -|e7c6 d4c6 e3e2 c6b4|2080|defensiveMove,hangingPiece,knightEndgame
+5gXLp|8/8/8/4NK2/4n3/3pk2P/8/8 w - -|h3h4 e4d6 f5e6 d3d2|2081|advancedPawn,knightEndgame
+1tXO6|8/p4p2/1p1p1k2/3P2p1/P1n5/2PN1KPP/8/8 w - -|g3g4 c4e5 f3e2 e5d3 e2d3 f6e5 d3c4 a7a6|2082|defensiveMove,knightEndgame
+cDcki|8/6p1/1p2k3/1K3p1n/2P2P2/3N4/8/8 b - -|h5f4 d3f4 e6e5 b5b6|2082|hangingPiece,knightEndgame
+7DX2s|8/8/8/5N2/6P1/2kp1K2/7n/8 w - -|f3g3 d3d2 f5e3 h2f1 e3f1 d2d1q|2082|advancedPawn,deflection,knightEndgame,promotion
+vCmfO|8/N2k1p2/4p1p1/2p1P2p/8/P2K1P2/1P3P2/5n2 w - -|a7b5 h5h4 d3e2 f1d2 e2d2 h4h3|2082|knightEndgame,quietMove,sacrifice
+8Schw|8/p7/1p4k1/6p1/1K2N1Pp/7P/1n3P2/8 b - -|b2d1 b4b3 a7a6 b3c2 d1f2 e4f2|2084|knightEndgame,trappedPiece
+oG6PU|8/1p4pk/6n1/PPP5/4K2p/4P3/8/8 b - -|g6e7 c5c6 h4h3 e4f3 h3h2 f3g2|2086|knightEndgame
+d2kTC|8/4k3/5pp1/8/2N1K1PP/8/4n3/8 b - -|e2g3 e4f3 g3f1 f3g2 e7e6 g2f1|2086|defensiveMove,knightEndgame,trappedPiece
+8B7As|6k1/1p6/8/6n1/2N5/P4p1P/1PP1pK2/8 w - -|h3h4 g5h3 f2e1 h3f4|2087|defensiveMove,knightEndgame
+TM7JA|8/8/5kp1/5n1p/5KPP/8/8/8 b - -|g6g5 h4g5 f6f7 g4f5|2087|knightEndgame
+JSCLU|8/8/3Np1k1/5p1p/5P1n/6K1/8/8 b - -|h4g2 g3g2 g6f6 d6c4|2088|defensiveMove,hangingPiece,knightEndgame
+kAXvk|8/8/k6p/5KP1/8/8/5n2/8 b - -|h6h5 g5g6 f2g4 f5g5 a6b6 g6g7|2089|advancedPawn,knightEndgame
+0ZPp8|8/7p/5p1P/4pP2/2kpP1N1/2p5/2K5/8 w - -|g4f6 d4d3 c2c1 c4b3 f6g4 d3d2 c1d1 c3c2 d1d2 b3b2 g4e5 c2c1q|2090|advancedPawn,exposedKing,knightEndgame,promotion
+fVT1T|8/3kN3/1P5p/6p1/2pK2P1/5n1P/8/8 w - -|d4c4 d7e7 b6b7 f3e5 c4b5 e5d7|2090|defensiveMove,hangingPiece,knightEndgame
+nKt8T|1N6/2n5/p7/P4p2/1P1Kp3/2P2k2/5P2/8 w - -|d4e5 f3f2 b8d7 e4e3|2091|knightEndgame
+dt9X4|2k5/P1n5/1K6/2N3p1/7p/1P6/7P/8 w - -|c5a6 c7a8 b6c6 g5g4 b3b4 g4g3 h2g3 h4h3 a6c5 h3h2 c5e4 h2h1q|2091|advancedPawn,knightEndgame,pin,promotion,quietMove
+2xNjl|5n2/8/1p6/p3K2P/2P5/1P3P2/Pk3P2/8 w - -|f3f4 b2a2 e5f6 a2b3 f6g7 a5a4|2091|defensiveMove,knightEndgame
+2NMmi|8/8/8/3kp3/5ppp/1N2K2P/6P1/8 w - -|e3d3 f4f3 g2f3 g4h3 b3d2 h3h2|2091|advancedPawn,deflection,knightEndgame
+5MfhD|8/8/6P1/5n2/p2N4/k2Kp3/2P5/8 b - -|f5d4 g6g7 e3e2 d3d2 e2e1q d2e1|2093|advancedPawn,knightEndgame
+Fxqd2|8/8/8/7n/6NP/2K2pP1/4k3/8 w - -|c3d4 h5f6 g4f6 f3f2 f6d5 f2f1q|2095|advancedPawn,knightEndgame,promotion,sacrifice
+3UAyu|8/8/8/5p2/3K1P2/4P3/p7/N1k5 w - -|e3e4 c1b2 e4e5 b2a1 e5e6 a1b1|2096|knightEndgame,trappedPiece
+0kX4R|5n2/p5p1/3k2p1/2N2pP1/3K1P1P/P7/8/8 b - -|f8e6 c5e6 d6e6 d4c5 e6d7 c5d5|2096|defensiveMove,knightEndgame
+mII4z|8/1pn1kp1p/3p1Np1/p1pP2P1/2P3P1/PP3P2/3K4/8 b - -|h7h6 g5h6 e7f6 g4g5 f6e7 h6h7|2097|advancedPawn,knightEndgame,sacrifice
+GLz7d|8/8/3npkP1/4N3/6K1/8/8/8 w - -|g4h5 f6e5 g6g7 d6e8 g7g8n e8f6 g8f6 e5f6 h5g4 f6e5|2097|defensiveMove,hangingPiece,knightEndgame
+LgyH3|8/8/4N1P1/3n4/2p5/K6k/8/8 b - -|c4c3 e6f4 d5f4 g6g7|2097|advancedPawn,knightEndgame,sacrifice
+3bRij|6k1/2p2pp1/5P2/2p1P1Pp/1pP4P/pP2n3/P3N3/6K1 b - -|e3c4 b3c4 b4b3 e2c3 g7f6 e5f6 b3a2 c3a2|2098|hangingPiece,knightEndgame,quietMove
+cAtf8|8/2k5/p2pP1p1/N1pP3p/2P1KP2/n7/8/8 b - -|a3c2 f4f5 h5h4 f5g6|2098|knightEndgame
+tQwya|8/8/2n5/8/6P1/5NkP/4Kp2/8 w - -|g4g5 c6d4 f3d4 g3g2|2098|knightEndgame,sacrifice
+357Eq|8/2p5/p7/2N1k2p/1PP3n1/P3pK2/8/8 w - -|c5a6 h5h4 a6c5 h4h3 c5d3 e5d4|2099|defensiveMove,knightEndgame,quietMove
+2F9Lk|8/8/4p3/3pNk2/pppP4/P4K2/1PP3P1/8 w - -|e5c6 c4c3 b2c3 b4b3|2099|knightEndgame

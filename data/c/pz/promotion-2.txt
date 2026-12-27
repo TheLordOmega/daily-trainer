@@ -1,0 +1,420 @@
+gzclx|8/6P1/R3pK2/3k1p1p/5P2/8/p7/6r1 b - -|a2a1q a6a1 g1a1 g7g8q|1005|advancedPawn,promotion
+x2jYJ|8/5pkp/p5n1/6QP/8/2P5/P2qp1PK/5R2 w - -|g5d2 e2f1n h2h3 f1d2|1007|advancedPawn,fork,hangingPiece,promotion,underPromotion
+37BOe|1Q6/7p/P5pk/2q2p2/3pn3/7P/6PK/8 b - -|c5d6 b8d6 e4d6 a6a7 d4d3 a7a8q|1007|advancedPawn,promotion
+3IsWW|1r5r/p1p1q1k1/6Pp/3p1P2/3P1Q2/7R/PPP2p2/2KR4 w - -|d1h1 e7e1 h1e1 f2e1q|1007|advancedPawn,mateIn2,promotion,queensideAttack
+9UUWS|r3Qb1r/p1kP1Rpp/1p6/3q4/8/8/PPP3PP/4K3 b - -|a8e8 d7e8q d5f7 e8f7|1010|advancedPawn,discoveredAttack,discoveredCheck,promotion
+EcAdf|7k/6p1/3P1p2/4pPnP/2B1P3/3P1P2/5K2/2r5 b - -|h8h7 d6d7 c1c4 d7d8q|1016|advancedPawn,promotion
+9r434|8/2K4p/4R1p1/5p2/8/1p4PP/4p3/k7 w - -|e6e2 b3b2 e2e8 b2b1q e8a8 a1b2|1017|advancedPawn,promotion,rookEndgame
+ufcHa|5R2/1P5k/8/6P1/8/1KP2p2/7p/6r1 w - -|b7b8q g1b1 b3c4 b1b8 f8b8 h2h1q|1018|advancedPawn,promotion,queenRookEndgame,skewer
+mWsnE|4r2k/1b1q2pp/r1p5/1pB5/1P6/PB4R1/1Q1p1PPP/R5K1 w - -|b2c2 e8e1 a1e1 d2e1q|1021|advancedPawn,kingsideAttack,mateIn2,promotion
+q842Z|2b1k3/1r2nrp1/2N4p/4R3/1B2P3/8/p1P2PPP/R5K1 w - -|b4e7 b7b1 a1b1 a2b1q|1021|advancedPawn,mateIn2,promotion
+2VmE3|6k1/2B2p1p/1P3Pr1/8/2P5/3P4/p5rP/5R1K w - -|b6b7 g2g1 f1g1 g6g1 h1g1 a2a1q|1024|advancedPawn,attraction,promotion
+7lH0M|5k2/5p2/3N2p1/2P1p1Pp/4P2P/3K1n2/8/8 b - -|f3h4 c5c6 f8e7 c6c7 e7d6 c7c8q|1028|advancedPawn,knightEndgame,promotion
+qkpuJ|8/4q2k/pR4p1/1p3b1p/3Q4/P1P1p2P/6P1/6K1 w - -|d4d5 e3e2 b6b7 e2e1q|1029|advancedPawn,promotion
+eMmY1|8/5p2/1p3Pp1/pP2K1Pp/Pk5P/8/8/8 b - -|b4a4 e5d6 a4b5 d6e7 a5a4 e7f7 a4a3 f7g6 a3a2 f6f7 a2a1q f7f8q|1030|advancedPawn,pawnEndgame,promotion
+WSFtj|8/5KPk/7P/4p3/p3P3/P3nP2/2p5/8 b - -|c2c1q g7g8q h7h6 g8g6|1031|advancedPawn,mateIn2,promotion
+slwvm|5k2/8/8/3RB3/1P2P1p1/P3bpP1/3n3P/5K2 w - -|f1e1 f3f2 e1e2 f2f1q|1031|advancedPawn,promotion
+EwMWQ|8/8/P5k1/2p4p/2Nn3P/1P4P1/6K1/4b3 b - -|d4c6 c4e5 c6e5 a6a7 e5d7 a7a8q|1035|advancedPawn,promotion,sacrifice
+BZDP4|8/1b3ppk/PP5p/4Pp2/1b3P2/6PK/5B1P/1r6 b - -|b1b2 a6b7 b2f2 b7b8q|1043|advancedPawn,hangingPiece,promotion
+4rZXt|6k1/6pp/8/1R6/Pp6/1P6/1rp3PP/R6K w - -|b5b4 b2b1 a1b1 c2b1q|1043|advancedPawn,backRankMate,mateIn2,promotion,rookEndgame
+3XOts|8/p7/1pk1p3/3pP3/3Pb1PQ/8/PK3P1p/8 w - -|g4g5 h2h1q h4h1 e4h1 g5g6 h1e4 g6g7 e4h7|1044|advancedPawn,defensiveMove,promotion
+z8Tbr|8/2p3r1/4P3/1P2R3/6p1/5k1p/8/6K1 b - -|f3f4 e6e7 f4e5 e7e8q|1045|advancedPawn,promotion,rookEndgame
+uBLGY|2b3rk/pN2Pp1p/2p2p2/4p3/8/2N5/PPPq2PP/5Q1K b - -|c8b7 f1f6 g8g7 e7e8q|1045|advancedPawn,deflection,mateIn2,promotion
+SGFYX|6k1/6Pr/p3qP2/2bpBpQ1/4p3/3p3P/PP4K1/R7 b - -|e6e5 f6f7 g8f7 g7g8q|1046|advancedPawn,attraction,mateIn2,promotion
+uMauq|3r3k/1P3pp1/2Rpn2p/p1p1p3/4P1P1/P2PP1KP/b7/8 b - -|h8h7 c6c8 d8c8 b7c8q|1047|advancedPawn,promotion
+QNWfI|8/7p/4K1p1/3P1p2/6kP/7r/8/6R1 b - -|h3g3 g1g3 g4g3 d5d6 f5f4 d6d7 f4f3 d7d8q|1048|advancedPawn,promotion,rookEndgame
+SeR32|8/8/7P/1p4K1/p7/1k6/8/8 b - -|a4a3 h6h7 b5b4 h7h8q b3a2 h8h2|1050|advancedPawn,pawnEndgame,promotion
+bSuRm|8/3n2p1/P2P4/1K2n3/6kp/8/8/8 b - -|d7b6 b5b6 h4h3 a6a7 h3h2 a7a8q|1052|advancedPawn,hangingPiece,knightEndgame,promotion
+qvrMv|4Q3/4P1bk/p4r2/7p/3P4/2P4P/Pr6/6K1 b - -|f6g6 e8g6 h7g6 e7e8q|1053|advancedPawn,attraction,promotion
+1cq89|5K2/pp2PR2/3k4/5q2/3p4/8/P7/8 b - -|f5c8 e7e8q c8e8 f8e8|1055|advancedPawn,defensiveMove,promotion
+uytx3|4r2k/pp2PQpp/2p2p2/3n2q1/8/8/5P2/4RK2 b - -|g5g6 f7f8 e8f8 e7f8q|1056|advancedPawn,mateIn2,promotion
+lFvXs|2r3k1/1qP2ppp/2R5/3Q4/3b4/4P3/P5PP/R5K1 b - -|d4a1 d5d8 c8d8 c7d8q|1058|advancedPawn,backRankMate,mateIn2,promotion
+LLmkI|bk6/p4ppp/2P5/8/1P2N3/3p4/P3r1PP/2R3K1 b - -|d3d2 c6c7 b8c8 e4d6 c8d7 c7c8q|1059|advancedPawn,promotion
+rukiZ|8/6PK/3k1q1P/8/8/8/8/8 b - -|d6e7 g7g8n e7f7 g8f6 f7f6 h7g8|1059|advancedPawn,fork,promotion,underPromotion
+6L0qN|8/8/3k4/3P3K/5r1P/5p2/3R4/8 w - -|h5g5 f3f2 g5f4 f2f1q|1061|advancedPawn,promotion,rookEndgame
+UkEUY|8/8/8/7p/4K1k1/4P1P1/8/8 w - -|e4d5 g4g3 e3e4 h5h4 e4e5 h4h3 e5e6 h3h2 e6e7 h2h1q|1061|advancedPawn,pawnEndgame,promotion,quietMove
+IMzut|2b5/2r1kp2/4p1P1/pp1pNp1p/3P3P/2P1R1K1/PP6/8 b - -|f7f6 g6g7 f6e5 g7g8q|1065|advancedPawn,promotion
+HQNXj|8/3PK2p/bbk3p1/8/P7/8/8/8 b - -|b6d8 e7d8 c6d6 d8e8 a6c4 d7d8q|1065|advancedPawn,bishopEndgame,clearance,hangingPiece,promotion
+bnJAa|8/3R4/8/P2p4/3k1P2/P3p1K1/6PP/5r2 w - -|a5a6 e3e2 d7e7 e2e1q e7e1 f1e1|1065|advancedPawn,promotion,rookEndgame
+NblX3|4r1k1/1p2rp1p/1p3qP1/2p5/6R1/2PB1n1P/P1PQ1P2/6RK b - -|f3d2 g6h7 g8h8 g4g8 e8g8 h7g8q|1070|advancedPawn,discoveredCheck,doubleCheck,kingsideAttack,mateIn3,promotion
+LuLXi|3r3k/1P4p1/5p1p/p2B4/1q1P4/5NPP/6P1/4R1K1 b - -|d8d5 e1e8 h8h7 b7b8q b4b8 e8b8|1076|advancedPawn,promotion
+KYarA|2r3k1/3P1p1p/qp4p1/4Q1P1/P1P4K/3B4/8/8 b - -|c8d8 e5e8 d8e8 d7e8q|1077|advancedPawn,promotion
+djsNm|5R2/P7/1K2k3/8/7p/8/5p1P/r7 b - -|f2f1q f8f1 a1f1 a7a8q|1078|advancedPawn,promotion
+F23eY|5k2/7R/6rP/8/1P1P4/4p3/KP6/8 w - -|h7h8 g6g8 h8h7 e3e2 h7c7 e2e1q|1078|advancedPawn,defensiveMove,promotion,rookEndgame
+GvDNX|8/4k1pp/2K5/8/8/2Pn1N1P/P3p1P1/8 w - -|a2a4 d3e5 f3e5 e2e1q|1078|advancedPawn,deflection,knightEndgame,promotion
+8g3Bp|k3r3/p1P4r/3Q4/8/4b3/6P1/P5P1/6K1 b - -|e8h8 d6d8 h8d8 c7d8q|1079|advancedPawn,promotion
+LCHTy|6k1/6p1/7p/P2R4/2P5/5P1P/2rp2P1/6K1 w - -|a5a6 c2c1 g1f2 d2d1q d5d1 c1d1|1079|advancedPawn,promotion,rookEndgame
+ZAyir|8/2P5/4p1r1/1R6/1nk5/8/8/4K3 b - -|g6g8 b5b8 g8b8 c7b8q|1080|advancedPawn,promotion
+DWXdj|8/8/R3pp2/3k3P/3P2P1/4PK2/p7/r7 w - -|h5h6 a1f1 f3e2 a2a1q a6a1 f1a1|1083|advancedPawn,clearance,promotion,rookEndgame
+xoH96|8/r1p2ppk/p6p/np6/3R1P2/2P1q2P/PP2p2K/2Q2R2 w - -|c1e3 e2f1n h2g2 f1e3|1083|advancedPawn,fork,hangingPiece,promotion,underPromotion
+uHO77|3r2k1/1B3ppp/4p3/8/4p3/4P3/1Q1pqPPP/3R2K1 w - -|b2c2 e2e1 d1e1 d2e1q|1084|advancedPawn,mateIn2,promotion
+nh2iF|r2Qk2r/p3Ppbp/2p3p1/5bB1/2B3n1/2N5/PqP2PPP/R4RK1 b kq -|a8d8 e7d8q|1084|advancedPawn,mateIn1,promotion
+K5Crh|8/3k4/4PK1p/2p4P/2P5/p5P1/1pB5/r7 b - -|d7e8 c2g6 e8d8 e6e7 d8c7 e7e8q|1084|advancedPawn,deflection,exposedKing,promotion
+XdFRp|8/4k3/1R5P/8/7K/p1n2N2/1p6/8 b - -|b2b1q b6b1 c3b1 h6h7 a3a2 h7h8q|1084|advancedPawn,promotion
+VVrWM|6R1/8/8/8/6p1/4Kp1k/8/8 w - -|e3f4 f3f2 g8h8 h3g2 h8d8 f2f1q|1085|advancedPawn,promotion,rookEndgame
+pKVfI|4k3/1p4Qp/p1b3p1/4Pp2/5q2/P4P2/1pP3PP/1R5K w - -|e5e6 f4c1 b1c1 b2c1q|1088|advancedPawn,backRankMate,mateIn2,promotion
+3NqI7|8/p1Q4p/1p4pk/2p2p2/2P5/1P6/P2pq1PP/R6K w - -|c7d6 e2e1 a1e1 d2e1q|1090|advancedPawn,backRankMate,mateIn2,promotion
+i6Jfu|5rk1/r4Pp1/3p3p/3Bq3/p3P3/3P4/4KPQ1/7R b - -|g8h8 h1h6 g7h6 g2g8 f8g8 f7g8q|1091|advancedPawn,mateIn3,promotion,sacrifice
+DxFt5|2r4r/1P6/4k3/8/p1R1PB2/P6p/1K4p1/8 w - -|b7c8q h8c8 c4c8 g2g1q|1092|advancedPawn,promotion
+CRMw5|8/8/6p1/1R5p/PPn5/3pk1P1/7P/3K4 w - -|b5c5 c4b2 d1c1 d3d2 c1b2 d2d1q|1094|advancedPawn,deflection,exposedKing,promotion
+VlVgi|8/pkp5/1p1pQ1P1/3P4/3P4/2P5/PK5p/6r1 w - -|e6h3 h2h1q h3h1 g1h1|1097|advancedPawn,promotion
+397aY|r7/P2R4/8/3p4/2kPp3/4K3/8/8 b - -|a8c8 d7c7 c8c7 a7a8q|1098|advancedPawn,deflection,promotion,rookEndgame
+VmdmC|8/1p6/1K6/8/7p/P4Pk1/6P1/8 w - -|b6b7 g3g2 a3a4 h4h3 a4a5 h3h2 a5a6 h2h1q|1099|advancedPawn,pawnEndgame,promotion
+IgHbz|3rkn1Q/3ppp1P/p7/1p2Pbp1/8/q1P3B1/2P2PP1/1K5R b - -|a3c3 h8f8 e8f8 h7h8q|1099|advancedPawn,attraction,mateIn2,promotion
+hrtgB|2q4k/4P1pp/1p1Q4/p4p2/5P2/1r2PK2/6PP/8 b - -|h7h6 d6d8 c8d8 e7d8q|1100|advancedPawn,promotion
+P0Jaj|r3kb1r/p1Pq1ppp/2B5/1p2p1B1/8/6P1/PP3P1P/nN1Q1RK1 b kq -|d7c6 d1d8 a8d8 c7d8q|1100|advancedPawn,mateIn2,promotion
+TAiNQ|3r1r1k/3PQ1pp/5p2/4p3/p7/2q3P1/5PBP/3R2K1 b - -|a4a3 e7f8 d8f8 d7d8q|1100|advancedPawn,promotion
+kEhDl|R7/7k/4N3/8/1p5P/8/pr3PP1/6K1 w - -|e6c5 b2b1 g1h2 a2a1q a8a1 b1a1|1101|advancedPawn,promotion
+3zmxq|6k1/2P3b1/3Nr1pp/8/5R2/8/1P1p1KPP/8 b - -|d2d1q c7c8q g8h7 c8e6|1101|advancedPawn,fork,promotion
+1AKEK|4r2k/R5p1/5r2/1BP3p1/1Q1P1p2/5P2/4pqPP/4R2K w - -|b5e8 f2f1 e1f1 e2f1q|1102|advancedPawn,mateIn2,promotion
+n4QxD|r1b1k2r/ppp1Pppp/2n5/6B1/2N5/5N2/Pq2PKPP/3R1B1R b kq -|b2c2 d1d8 c6d8 e7d8q|1102|advancedPawn,mateIn2,promotion
+nuYrK|8/5pk1/5p1p/1Q6/P7/5PKP/2pr2P1/8 w - -|b5f1 d2d1 f1c4 c2c1q|1103|advancedPawn,promotion,queenRookEndgame
+rRzlS|6Q1/p6p/5P2/7k/5P2/2bp2B1/P1P5/4K2b w - -|e1d1 h1f3 d1c1 d3d2 c1b1 d2d1q|1103|advancedPawn,deflection,mateIn3,promotion
+Zn7ch|8/P7/4r1k1/6pp/8/1KR4P/8/8 b - -|e6a6 c3c6 a6c6 a7a8q|1103|advancedPawn,deflection,promotion,rookEndgame
+32vxP|8/8/1p4p1/2k3p1/P5P1/1K3P2/8/8 b - -|c5d4 b3b4 d4e3 b4b5 e3f3 b5b6 f3g4 a4a5 g4h3 a5a6 g5g4 a6a7 g4g3 a7a8q|1104|advancedPawn,pawnEndgame,promotion,quietMove
+6QLbV|8/1p6/k4p2/P2K1P2/3P2pp/1P6/3P3P/8 w - -|d5e6 g4g3 h2g3 h4g3 d4d5 g3g2 d5d6 g2g1q|1105|advancedPawn,pawnEndgame,promotion
+I2CdI|R7/5pk1/5p1p/5P2/4P3/5K2/pr4PP/8 w - -|a8a3 b2b3 a3b3 a2a1q|1105|advancedPawn,deflection,promotion,rookEndgame
+9wGMJ|8/8/k7/6PK/8/2p5/8/2B1b3 b - -|e1d2 g5g6 d2c1 g6g7 a6b5 g7g8q|1105|advancedPawn,bishopEndgame,promotion,sacrifice
+8aLsn|8/2R3pk/7p/8/8/8/2p1qPPP/1R4K1 w - -|b1c1 e2d1 c1d1 c2d1q|1107|advancedPawn,backRankMate,mateIn2,promotion,queenRookEndgame
+Gk4Di|8/b4p2/P1R1n3/2P1pk1p/7P/8/8/5K2 b - -|a7c5 c6c5 e6c5 a6a7 c5e6 a7a8q|1107|advancedPawn,promotion,sacrifice
+yAD59|1k3r2/pP4p1/3Np2p/2QnP2P/8/6P1/3B1PK1/3q4 b - -|d1d2 c5c8 f8c8 b7c8q|1107|advancedPawn,mateIn2,promotion
+5AmYa|r6k/pp1P1Qpp/1b6/5p2/8/3R4/PP1q3P/K6R b - -|d2d3 f7e8 a8e8 d7e8q|1108|advancedPawn,backRankMate,mateIn2,promotion
+ea8nh|8/5K1P/8/6P1/8/p7/P1k5/b7 b - -|a1d4 g5g6 c2b2 g6g7 d4g7 f7g7 b2a2 h7h8q|1108|advancedPawn,bishopEndgame,promotion
+EDx25|8/8/3R2B1/2p5/2k5/P6P/1P1p1PP1/1Rr3K1 w - -|b1c1 d2c1q g1h2 c1f4 g2g3 f4d6|1108|advancedPawn,fork,promotion
+J6lGP|4r3/8/KP1p4/7R/4kp2/8/8/8 b - -|e8e5 h5e5 d6e5 b6b7 f4f3 b7b8q|1108|advancedPawn,promotion,rookEndgame
+QvidZ|8/6k1/2p3pn/6R1/1P2q3/P2p1NP1/5PK1/7Q w - -|h1e1 e4e1 f3e1 d3d2 e1d3 d2d1q|1110|advancedPawn,promotion
+qBtkP|r5k1/P4pp1/1Q2p2p/3p4/8/2q3P1/6PP/3R2K1 b - -|c3a3 b6b8 a8b8 a7b8q|1110|advancedPawn,promotion
+E03cb|R6B/pp1kp3/2pp4/8/2P5/1P1PbBq1/P1QN3p/5R1K w - -|d2e4 g3g1 f1g1 h2g1q|1111|advancedPawn,kingsideAttack,mateIn2,promotion
+8yw05|8/8/8/2K2k2/PR1P4/r5p1/8/8 w - -|c5b5 g3g2 b4b1 a3b3 b1b3 g2g1q|1112|advancedPawn,deflection,promotion,rookEndgame
+Mpf8x|8/8/1p5p/8/6PK/P2k4/8/8 b - -|d3c3 h4h5 b6b5 h5h6 c3b2 g4g5 b2a3 g5g6 b5b4 g6g7 b4b3 g7g8q|1112|advancedPawn,pawnEndgame,promotion,quietMove
+qBc1g|8/1p2n1PK/p7/8/7B/1k6/4p1P1/8 b - -|b7b5 h4e7 e2e1q g7g8q|1112|advancedPawn,hangingPiece,promotion
+z4umY|8/8/4N3/6P1/2k5/3p2K1/2n5/8 w - -|g5g6 d3d2 g6g7 d2d1q g7g8q d1g1 g3f4 g1g8|1113|advancedPawn,exposedKing,knightEndgame,promotion,skewer
+wW76y|8/6k1/1p6/1P1p3P/3PpK2/8/p1N5/8 w - -|f4e5 e4e3 c2e3 a2a1q|1114|advancedPawn,deflection,knightEndgame,promotion
+qBeur|r4rk1/1p2ppbp/p5p1/3PP3/1P3P1N/P2qp1PP/Q6K/R4R2 w - -|a1d1 e3e2 d1d3 e2f1q|1114|advancedPawn,fork,promotion
+a2dAb|8/5p2/4pk2/R7/4b1P1/5pK1/8/8 w - -|g3f4 f3f2 f4e4 f2f1q|1114|advancedPawn,promotion
+FTYEB|8/8/R7/1P1k2P1/P1b5/4pK2/3b4/8 w - -|a6a8 e3e2 a8e8 e2e1q e8e1 d2e1|1115|advancedPawn,promotion
+eefjY|8/N7/b7/3k2p1/8/P2pR2P/2r1pKP1/4R3 w - -|a3a4 d3d2 e1e2 d2d1q|1115|advancedPawn,promotion
+fzdoD|2b5/8/1P4k1/p1P2p2/7P/3P2K1/8/8 b - -|a5a4 c5c6 a4a3 b6b7 c8b7 c6b7 a3a2 b7b8q|1115|advancedPawn,bishopEndgame,promotion
+37pD1|3Rq2k/2P4r/p7/7p/8/7P/6P1/7K b - -|h7e7 c7c8q e7e1 h1h2 e8d8 c8d8|1115|advancedPawn,pin,promotion
+jGxgP|6Qk/p3P1pp/3B2n1/8/4q3/P7/6PP/5R1K b - -|h8g8 f1f8 g6f8 e7f8q|1116|advancedPawn,mateIn2,promotion
+EWeSr|8/5k2/2P2P2/1p6/1P6/p2K1R2/8/2r5 w - -|d3d2 a3a2 d2c1 a2a1q|1116|advancedPawn,promotion,rookEndgame
+Pi6mj|r1BR2k1/2P2p1p/4pbpB/8/p7/P6P/2b2PP1/6K1 b - -|f6d8 c7d8q|1117|advancedPawn,mateIn1,promotion
+UByK9|2r3k1/3P1pp1/7p/1p2Q2P/2q5/2N1K3/3P4/8 b - -|c8d8 e5e8 d8e8 d7e8q|1117|advancedPawn,promotion
+UVblK|4Qrk1/1p4p1/8/p3Pp2/P4P2/2N4R/1P1p1qPP/R6K w - -|e8h5 f2e1 a1e1 d2e1q|1117|advancedPawn,backRankMate,mateIn2,promotion
+M4yNQ|4Q3/pp4kp/6p1/2P1bp1P/1P5q/P4R2/3p2P1/3R3K w - -|f3h3 h4e1 d1e1 d2e1q|1117|advancedPawn,mateIn2,promotion
+movI8|5r1k/ppp4P/2np4/4pN1q/4P3/2P5/B1KB1r2/6Q1 b - -|f2f5 g1g8 f8g8 h7g8q|1117|advancedPawn,mateIn2,promotion
+r8GT6|1r2r2k/4N1pB/p2P3b/6q1/8/6P1/PpQ5/1K1R3R w - -|h7g6 g5c1 d1c1 b2c1q|1117|advancedPawn,discoveredCheck,doubleCheck,mateIn2,promotion
+sWhI5|5k2/pp1KPBp1/7p/3p4/2p4P/1r2p3/8/8 b - -|f8f7 e7e8q f7f6 e8e6|1118|advancedPawn,mateIn2,promotion
+QgTJM|7k/5K1P/2p3P1/3p4/3P4/8/p7/8 b - -|a2a1q g6g7 h8h7 g7g8q h7h6 g8g6|1119|advancedPawn,exposedKing,mateIn3,promotion,queenEndgame
+1ST8u|3R4/1r1P1kp1/7p/1P3p2/8/2n5/6PP/6K1 b - -|c3b5 d8f8 f7f8 d7d8q|1119|advancedPawn,attraction,promotion
+ldRsb|8/p7/4B3/1P4p1/P5P1/2ppk3/8/2K5 w - -|a4a5 d3d2 c1c2 e3e2 c2c3 d2d1q|1119|advancedPawn,bishopEndgame,promotion
+f6r38|8/8/b7/P7/5k2/1R4p1/5p2/5K2 w - -|f1g2 f2f1q|1120|advancedPawn,mateIn1,promotion
+cWOMM|8/P7/2KR4/8/8/2k2p2/3q4/8 b - -|d2e3 a7a8q e3e4 d6d5|1121|advancedPawn,defensiveMove,promotion
+gEx9z|8/8/2P2K2/3kP3/8/5p2/8/8 w - -|e5e6 f3f2 e6e7 f2f1q|1121|advancedPawn,pawnEndgame,promotion
+vOPTb|3r2k1/1R3p1p/Pn1p2p1/2p1p3/1b6/6P1/5PKP/8 b - -|b6a4 a6a7 g8g7 b7b8 d8b8 a7b8q|1122|advancedPawn,promotion
+SUrxn|4R3/8/3P4/2p4p/2P5/1P1k3P/4p1K1/5r2 b - -|e2e1q e8e1 f1e1 d6d7 d3c3 d7d8q|1122|advancedPawn,promotion
+zXyEh|k7/5R1P/5P2/8/3b2P1/p7/5r2/4K3 b - -|f2f6 h7h8q|1123|advancedPawn,mateIn1,promotion
+kznqL|4r2k/3p1Q2/p4pPp/1p6/8/6P1/4q2P/6K1 b - -|e2e7 g6g7 h8h7 g7g8q|1123|advancedPawn,discoveredCheck,doubleCheck,mateIn2,promotion
+amaE6|8/4K3/3p1p2/2p1k3/P1R1P3/4r3/8/8 b - -|e3e4 c4e4 e5e4 a4a5 c5c4 a5a6 c4c3 a6a7 c3c2 a7a8q|1124|advancedPawn,promotion,quietMove,rookEndgame
+Sr7bH|8/5P2/4N2p/8/8/1p5P/p1k2PP1/K7 w - -|f7f8q b3b2 a1a2 b2b1q a2a3 b1b3|1125|advancedPawn,exposedKing,mateIn3,promotion
+MCXUd|8/8/2K3k1/6Pp/3P3P/1N6/p3n3/8 w - -|d4d5 e2d4 b3d4 a2a1q|1126|advancedPawn,deflection,knightEndgame,promotion
+1ECAR|8/8/4pp2/K3P1pp/1pk4P/4PP2/P7/8 b - -|f6e5 h4g5 h5h4 g5g6 h4h3 g6g7 h3h2 g7g8q|1127|advancedPawn,pawnEndgame,promotion
+iGlTg|rnb2rk1/pp2bppp/1q1p1P2/8/8/3Bp3/PPPN2PP/RN1Q1RK1 w - -|f6e7 e3e2 g1h1 e2d1q|1129|advancedPawn,discoveredAttack,discoveredCheck,promotion
+ZP8l9|3b3k/3P2p1/3Qnr1p/p7/8/7P/6PK/8 b - -|d8c7 d6c7 e6c7 d7d8q|1129|advancedPawn,deflection,promotion
+qHqnn|5r2/4R2P/8/4k3/3pp3/8/4KP2/8 b - -|e5f4 e7f7 f8f7 h7h8q|1129|advancedPawn,deflection,promotion,rookEndgame
+dNNyU|8/5p2/8/3KP1P1/8/5k1p/8/8 w - -|e5e6 f7e6 d5e6 h3h2 g5g6 h2h1q|1129|advancedPawn,pawnEndgame,promotion
+zUKWe|8/1R3P2/5r2/8/6K1/2k5/1p6/8 w - -|g4g5 f6f7 b7f7 b2b1q|1129|advancedPawn,deflection,promotion,rookEndgame
+x95VK|8/2k4b/4p3/6PP/1p6/5P2/p1pK4/2N5 w - -|c1a2 b4b3 a2b4 b3b2 b4c2 b2b1q|1131|advancedPawn,promotion
+ZlQUv|8/2p1R3/1k3P1p/8/2r5/1p4P1/3K2P1/8 b - -|c4c6 f6f7 c6f6 e7e6 f6e6 f7f8q|1131|advancedPawn,deflection,exposedKing,promotion,rookEndgame
+XtVjj|5qk1/1b4p1/7p/p7/2P5/1PQ5/P2rp1PP/1B2R2K w - -|c3d2 f8f1 e1f1 e2f1q|1131|advancedPawn,mateIn2,promotion
+NYd0K|5rR1/2KbkP2/4p3/4P2B/1P6/p1P5/8/8 w - -|g8f8 e7f8 c7d7 a3a2 d7e6 a2a1q|1132|advancedPawn,promotion
+pRdos|8/8/8/K7/8/p1k5/P1P5/8 w - -|a5a4 c3b2 c2c4 b2a2 a4b4 a2b2 c4c5 a3a2 c5c6 a2a1q|1132|advancedPawn,pawnEndgame,promotion
+IaQcb|8/8/6K1/2k2p2/1p4nP/1P4P1/2N1p3/8 w - -|g6f5 g4e3 c2e3 e2e1q|1132|advancedPawn,deflection,knightEndgame,promotion
+Feoln|r2Q1k2/pp3Pp1/8/6N1/8/1qP1n2P/4r1P1/3R2K1 b - -|a8d8 d1d8 f8e7 f7f8q|1132|advancedPawn,mateIn2,promotion,triangleMate
+fehxK|8/pp6/5p1P/2P5/1P6/Pbk2P2/3p2P1/3Q1K2 w - -|d1b3 c3b3 f1e2 b3c2 h6h7 d2d1q|1132|advancedPawn,hangingPiece,promotion
+qI23N|8/8/1k4K1/4R3/6P1/r3p3/8/8 w - -|g6f5 a3a5 e5a5 b6a5 g4g5 e3e2 g5g6 e2e1q|1133|advancedPawn,pin,promotion,rookEndgame
+Jr0zL|r2k3r/2pp1Pp1/np6/p3P3/n1PP3p/B2B1R1P/P1Pq2P1/5RK1 b - -|c7c6 f7f8q h8f8 f3f8 d8c7 f8a8|1133|advancedPawn,promotion,skewer
+XRhR8|7R/4P2k/5Kbp/1p6/7p/4p3/6P1/8 b - -|h7h8 f6g6 e3e2 e7e8q|1133|advancedPawn,capturingDefender,hangingPiece,mateIn2,promotion
+ucqJk|6k1/1P1R2p1/7p/3P4/pr6/7P/8/7K b - -|a4a3 d7d8 g8f7 b7b8q b4b8 d8b8|1133|advancedPawn,promotion,rookEndgame
+rLyT9|8/5Bp1/p2k1P1p/1p4P1/5P2/r6P/6K1/8 b - -|g7f6 g5h6 d6e7 h6h7 e7f7 h7h8q|1133|advancedPawn,promotion
+XcqsM|8/1pr5/5p2/1Rp3k1/2K3P1/8/P1P5/8 w - -|b5c5 c7c5 c4c5 g5g4 c5b6 f6f5 b6b7 f5f4 c2c4 f4f3 c4c5 f3f2 c5c6 f2f1q|1133|advancedPawn,promotion,quietMove,rookEndgame
+pWJdE|8/1pQ2pk1/3p4/6P1/P2b2r1/8/1P1Br1Bp/1R5K w - -|g2f3 g4g1 b1g1 h2g1q|1134|advancedPawn,mateIn2,promotion
+ayPXU|7k/P5p1/7p/5P2/3Q4/1q4PP/4rP1K/8 b - -|b3a2 d4d8 h8h7 a7a8q a2a8 d8a8|1134|advancedPawn,promotion
+QD4eP|8/4b3/2k5/2P1KPp1/p7/B7/8/8 b - -|e7c5 a3c5 c6c5 f5f6 a4a3 f6f7 a3a2 f7f8q|1134|advancedPawn,bishopEndgame,promotion
+ngecL|8/pp1k4/4PP2/3p4/2n2NK1/8/3r4/8 b - -|d7e8 f6f7 e8e7 f4g6 e7e6 f7f8q|1134|advancedPawn,deflection,exposedKing,promotion
+AwNkN|2r5/4P3/4k2R/1pB1p1p1/p1pn1p2/5P2/6P1/1K6 b - -|e6d5 h6d6 d5c5 d6d8 c8d8 e7d8q|1135|advancedPawn,promotion,sacrifice
+OuLUi|2k2r2/2p2pPR/4p3/3pP3/3P2P1/p7/1qPK1Q2/8 b - -|f8d8 h7h8 d8h8 g7h8q|1136|advancedPawn,promotion
+q1hpq|8/1K6/p7/P6p/2P4k/8/8/8 b - -|h4g4 c4c5 h5h4 c5c6 h4h3 c6c7 h3h2 c7c8q|1136|advancedPawn,pawnEndgame,promotion,quietMove
+3CFDW|8/8/7R/P6p/1K3k2/8/6r1/8 b - -|f4g4 h6g6 g4f3 g6g2 f3g2 a5a6 h5h4 a6a7 g2g1 a7a8q|1137|advancedPawn,promotion,rookEndgame
+biH5h|r4k1r/pppP1pp1/5qnp/1B1P4/8/2NQ1b2/PP1B1b2/R3RK2 b - -|f2c5 e1e8 a8e8 d7e8q|1137|advancedPawn,mateIn2,promotion
+EyiVG|8/6b1/2K3P1/2Pp4/N2P4/Pk2p3/8/8 w - -|c6d5 e3e2 c5c6 e2e1q|1137|advancedPawn,promotion
+Kqgc2|8/3P1pk1/1q4p1/6bp/8/2N1R1P1/PPKR3P/8 b - -|g5e3 d7d8q b6d8 d2d8|1137|advancedPawn,promotion
+chhUH|8/5p2/p6p/1p1P1k1P/3R4/P4r2/1PK5/8 b - -|f5e5 d5d6 e5d4 d6d7 d4e5 d7d8q|1137|advancedPawn,promotion,rookEndgame,sacrifice
+facYs|3r2k1/r2P2p1/1p2QpB1/2p1b3/2P5/p3B1qP/6P1/3R3K b - -|g8h8 e6e8 d8e8 d7e8q|1138|advancedPawn,mateIn2,promotion
+n8Py6|r6r/p2pqpkP/1p2pN2/4P3/2n5/2Pp1b2/PPP2P1R/2K3R1 b - -|g7f8 g1g8 h8g8 h7g8q|1138|advancedPawn,mateIn2,promotion
+FCGW2|7R/7P/4k1q1/8/6PK/8/8/8 b - -|g6g7 h8e8 e6d7 h7h8q|1138|advancedPawn,clearance,promotion,queenRookEndgame
+OjLw6|8/6p1/p5rk/7p/5q2/2P1R2P/PPQ2Pp1/6K1 w - -|c2e2 f4h2 g1h2 g2g1q|1138|advancedPawn,attraction,mateIn2,promotion
+sfjaT|8/8/p3k2P/8/P7/1PBp1K2/4r3/8 b - -|e6f7 h6h7 e2h2 h7h8q h2h8 c3h8 d3d2 f3e2 d2d1q e2d1|1139|advancedPawn,promotion
+UIrni|3r2k1/b2P2p1/p3p1Bp/1p2q3/8/8/P5PP/R4Q1K b - -|a7b8 f1f7 g8h8 f7e8 d8e8 d7e8q|1139|advancedPawn,mateIn3,promotion
+1QIgE|8/8/3k1KP1/5B2/1p1n4/8/8/8 b - -|b4b3 g6g7 d4f5 g7g8q|1140|advancedPawn,promotion
+E2dGE|8/1P2R3/1r2p2p/3p3k/5Kp1/2P5/8/8 b - -|h5g6 e7e6 b6e6 b7b8q|1140|advancedPawn,deflection,promotion,rookEndgame
+FPQqG|r4rk1/5q2/b1p1p1p1/p1p1b1Pp/P2p3P/1P1P1NQ1/1BP1p1KR/4R3 w - -|f3e5 f7f1 e1f1 e2f1q|1142|advancedPawn,mateIn2,promotion
+uhcqR|8/5R1P/1pkr4/5p2/p5p1/6P1/5PK1/8 b - -|d6h6 f7f6 h6f6 h7h8q|1143|advancedPawn,deflection,promotion,rookEndgame
+YhlQ8|4R3/6pk/7p/4N3/4PP2/7P/p3b1PK/r7 w - -|f4f5 a1h1 h2h1 a2a1q|1143|advancedPawn,attraction,promotion
+3TENj|8/8/5P2/7R/3k2PK/4pr1P/8/8 w - -|h5f5 f3f5 g4f5 e3e2 f6f7 e2e1q|1143|advancedPawn,promotion,rookEndgame
+SlRVl|2qr2k1/3PQ1pp/p4p2/Pp2p3/8/1pP4P/3R2P1/7K b - -|c8c7 e7e8 d8e8 d7e8q|1143|advancedPawn,mateIn2,promotion
+xFsKm|1k1r4/1pp5/p2p4/3Pp2p/4Q2P/1PN3p1/P1P4q/1KR5 w - -|c1h1 g3g2 h1h2 g2g1q b1b2 g1h2|1143|advancedPawn,fork,promotion
+8TLbn|4K3/R4pk1/4P1p1/8/5r1p/p7/8/8 b - -|h4h3 a7f7 f4f7 e6f7 g7f6 f7f8q|1144|advancedPawn,promotion,rookEndgame
+yUme8|8/pb6/6P1/2P1p3/PPk5/5p2/5K2/8 b - -|c4b4 g6g7 b7d5 c5c6 d5c6 g7g8q|1144|advancedPawn,bishopEndgame,deflection,promotion
+07lMV|2R5/5kpp/2K5/8/1P6/p1p4P/8/8 w - -|c6b5 a3a2 c8c3 a2a1q|1145|advancedPawn,promotion,rookEndgame
+7GZOK|8/PR6/4kp2/5p1p/6p1/r7/6P1/6K1 b - -|a3a6 b7b6 a6b6 a7a8q|1145|advancedPawn,deflection,promotion,rookEndgame
+ylKIK|2k5/pp5R/5P2/8/7B/2pbb3/6P1/3K4 w - -|f6f7 c3c2 d1e1 c2c1q|1145|advancedPawn,deflection,mateIn2,promotion
+NOtow|B3rk2/5p1R/p3p1p1/1p2P3/8/6P1/PPqp2P1/K6Q w - -|a8f3 c2c1 h1c1 d2c1q|1145|advancedPawn,mateIn2,promotion
+uzsDC|8/RP6/4kp2/5p2/2p2Pp1/1r4P1/2K5/8 b - -|b3b6 a7a6 b6a6 b7b8q|1146|advancedPawn,deflection,pin,promotion,rookEndgame
+eR4je|8/8/8/pKP5/Pp6/1k6/8/8 b - -|b3c3 c5c6 b4b3 c6c7 b3b2 c7c8q|1146|advancedPawn,pawnEndgame,promotion
+EhI5I|8/1P2R3/6p1/P4pr1/5b2/8/5k1p/1R5K w - -|b7b8q g5g1 b1g1 h2g1q|1147|advancedPawn,mateIn2,promotion
+bhy2Y|8/5k2/1p1p1p1P/4p3/2P1P3/3P1K2/pr6/7R b - -|f7g6 h6h7 b2h2 h1h2 a2a1q h7h8q|1147|advancedPawn,promotion,rookEndgame
+RRPKK|8/1q3p1k/1P3Qp1/3p3p/2r5/6P1/5P2/1R4K1 b - -|c4c6 f6c6 b7c6 b6b7 c6d6 b7b8q d6b8 b1b8|1147|advancedPawn,promotion,sacrifice
+37OHS|r1RrRk2/1p1P1ppp/3P4/8/1p6/5P2/6PP/5K2 b - -|d8e8 d7e8q|1147|advancedPawn,mateIn1,promotion
+jwU6D|8/1pQP1rk1/pN5p/4p1q1/4P3/P6K/6P1/8 b - -|h6h5 d7d8q g5g4 h3h2 f7c7 d8c7|1148|advancedPawn,promotion
+2X3Jy|8/8/P2P1p1k/8/1pr5/7P/6PK/8 b - -|c4c6 d6d7 c6d6 a6a7 d6d7 a7a8q|1148|advancedPawn,promotion,rookEndgame
+dHSY7|8/7p/P7/2k5/8/6PP/3prP2/1R4K1 w - -|a6a7 e2e1 g1g2 e1b1 a7a8q d2d1q|1149|advancedPawn,promotion,rookEndgame
+iMDDG|1k1Nr3/ppp3pp/5b2/8/8/5BQ1/PP1p1PPP/3q1RK1 w - -|f1d1 e8e1 d1e1 d2e1q|1149|advancedPawn,mateIn2,promotion
+vM6Ny|8/PK3R2/8/8/8/8/4kp1P/r7 b - -|f2f1q f7f1 a1f1 a7a8q|1150|advancedPawn,promotion
+3cT82|6k1/5p2/1R6/6Pp/5P2/5KP1/1pr5/8 w - -|b6b3 c2c3 b3c3 b2b1q|1150|advancedPawn,deflection,promotion,rookEndgame
+OuM4Z|8/PRn5/2pkbn1p/8/3P4/7P/7K/8 b - -|e6c8 b7c7 d6c7 a7a8q|1150|advancedPawn,promotion
+YTNUU|3R2r1/4P3/8/2p5/5p2/2k5/3p1K2/8 b - -|g8e8 d8e8 d2d1q e8d8 d1c2 f2f3 c2c1 e7e8q|1150|advancedPawn,promotion,rookEndgame
+STXXC|6k1/3PR3/8/8/8/2K5/r6p/8 b - -|a2a8 e7e8 g8f7 e8a8 h2h1q d7d8q|1150|advancedPawn,promotion,rookEndgame
+IGZdR|3k3r/p1pP1B2/1p3p1p/8/8/2P2b2/PP3PrP/3RRK2 b - -|g2h2 e1e8 h8e8 d7e8q|1150|advancedPawn,discoveredCheck,doubleCheck,mateIn2,promotion
+HIib0|8/5p2/6k1/P2p3p/2p4P/R4KP1/8/3r4 b - -|d5d4 a5a6 c4c3 a6a7 c3c2 a7a8q|1151|advancedPawn,promotion,rookEndgame
+udXf8|8/2R5/P1p3p1/8/3n4/3kp1K1/1P4PP/8 w - -|c7e7 d4f5 g3g4 f5e7 a6a7 e3e2 a7a8q e2e1q|1151|advancedPawn,fork,promotion
+rtvxu|8/8/K5k1/P5np/7P/8/8/8 w - -|h4g5 h5h4 a6b7 h4h3 a5a6 h3h2 b7b8 h2h1q|1151|advancedPawn,pawnEndgame,promotion,quietMove
+Klm3R|8/6k1/2R5/pBprPp2/P2p1P2/1b1K4/7P/8 w - -|b5c4 b3c4 d3c4 d4d3 c4d5 d3d2 d5c5 d2d1q|1151|advancedPawn,promotion,sacrifice
+oHhnM|5qk1/4Q2p/4pPpP/4P1N1/6P1/6K1/2p5/8 b - -|f8e7 f6e7 c2c1q e7e8q|1151|advancedPawn,mateIn2,promotion
+XAST3|r6k/4PQpp/p7/1p1p4/8/1P4K1/PP2r1PP/8 b - -|d5d4 f7f8 a8f8 e7f8q|1152|advancedPawn,mateIn2,promotion,queenRookEndgame
+RdSqR|8/P7/1Q2pp2/3b1k2/8/6K1/r7/8 b - -|f5g6 b6b1 g6g7 b1a2 d5a2 a7a8q|1152|advancedPawn,promotion
+pPGk8|7k/8/3R3p/1N1Pp1b1/2P1P1P1/Pp1K4/1r6/8 w - -|d6e6 b2d2 d3c3 b3b2 e6b6 b2b1q|1153|advancedPawn,promotion
+7TsXO|8/8/2r1p3/PP3kb1/4R2p/2P5/2K5/8 b - -|f5e4 b5c6 g5f4 a5a6 f4c7 a6a7 h4h3 a7a8q|1153|advancedPawn,hangingPiece,promotion
+L0Kb7|8/6pk/8/2R3p1/1p4K1/1P4PP/P1pr4/8 w - -|g4g5 d2d5 c5d5 c2c1q|1153|advancedPawn,deflection,promotion,rookEndgame
+KzDBB|5r2/8/3p1P2/2p2RP1/2k5/3p3P/8/6K1 w - -|g5g6 d3d2 f5f1 f8f6 f1f6 d2d1q|1153|advancedPawn,deflection,promotion,rookEndgame
+6LFcZ|3r2k1/2pNP1pp/6b1/3p4/p2pp3/8/PPP3PP/5RK1 b - -|d8e8 f1f8 e8f8 e7f8q|1153|advancedPawn,mateIn2,promotion
+KyaWQ|8/5kp1/8/7p/8/2B3KP/p2NrPP1/8 w - -|g3f3 e2d2 c3d2 a2a1q|1153|advancedPawn,deflection,promotion
+phSyP|8/8/p1P1pk2/4rpp1/1b6/8/2R5/3K4 b - -|e5c5 c2c5 b4c5 c6c7 c5d6 c7c8q|1153|advancedPawn,promotion
+LY0AM|8/p2k4/8/P1PP2K1/4B3/6pp/8/8 w - -|g5g4 g3g2 g4h3 g2g1q|1154|advancedPawn,bishopEndgame,promotion
+vlFd3|8/5rk1/R2p4/3Pp3/4P1p1/1q1B2P1/3Q1p1P/6K1 w - -|g1g2 f2f1q d3f1 b3f3 g2g1 f3f1|1154|advancedPawn,mateIn3,promotion
+O4aPS|6k1/RR3p2/2r3p1/4n2p/5P1P/2p1P1P1/P5K1/8 w - -|b7c7 c3c2 f4e5 c2c1q c7c6 c1c6|1154|advancedPawn,promotion
+Yop0g|8/kp6/2pR1p2/P4Nb1/1P1P1PK1/2r4p/8/8 w - -|f4g5 h3h2 f5g3 c3g3 g4g3 h2h1q|1154|advancedPawn,promotion
+PMcLY|8/8/P4k1p/6p1/8/1PK5/4rp2/5R2 b - -|g5g4 a6a7 e2a2 f1f2 a2f2 a7a8q|1154|advancedPawn,deflection,exposedKing,promotion,rookEndgame
+Tzfvy|8/R3Kpk1/2P1p1p1/4P3/5PP1/8/p1r5/8 w - -|c6c7 c2c7 a7c7 a2a1q|1154|advancedPawn,deflection,promotion,rookEndgame
+icsdR|8/8/5R1P/pp1ppb2/3k4/bP6/P7/K7 b - -|d4e4 f6f5 e4f5 h6h7 a3e7 h7h8q|1155|advancedPawn,promotion,sacrifice
+JaD6j|1R6/8/2q3kp/n3P3/3Q4/2PP2P1/p1K5/8 w - -|d4e4 c6e4 d3e4 a2a1q|1155|advancedPawn,promotion
+StPzp|1k1r4/1p6/2p1RP2/p7/P2p1p2/3PnP2/1Pr4P/1K2R3 b - -|c2d2 f6f7 d2h2 e6e8 d8e8 f7e8q|1155|advancedPawn,promotion
+HYxNL|6k1/2p1p3/3pN1p1/3P4/2P1K1P1/p7/n4B2/8 w - -|e6c7 a2c3 e4d3 a3a2 f2d4 a2a1q|1155|advancedPawn,promotion
+PsnS4|4r1k1/5p1p/p2P1bp1/2P5/8/5K2/2R4P/8 b - -|e8d8 c5c6 g8g7 c6c7 d8d6 c7c8q|1155|advancedPawn,promotion
+lJFH6|r7/pp4kP/3pp3/6q1/2PnP3/P5pR/1P4P1/5QK1 b - -|a8f8 f1f8 g7f8 h7h8q|1155|advancedPawn,attraction,promotion
+5352F|8/1b6/1P6/8/7p/4K1k1/5N2/8 b - -|b7f3 f2e4 f3e4 e3e4 h4h3 b6b7 h3h2 b7b8q|1155|advancedPawn,promotion
+v3Uyd|7k/4PRbp/p7/2p5/2p3K1/6P1/P6P/1r6 b - -|b1e1 f7f8 g7f8 e7f8q|1155|advancedPawn,mateIn2,promotion
+B3VsW|7k/1B3p2/7p/p7/1P3P2/1R6/P1p2KPP/2r5 w - -|b7e4 c1f1 f2f1 c2c1q|1156|advancedPawn,attraction,promotion
+6fYGQ|8/2PR4/2r3k1/7p/8/5p2/5P1K/8 b - -|h5h4 d7d6 c6d6 c7c8q|1156|advancedPawn,deflection,promotion,rookEndgame
+WsVs5|1k2q3/pbp3RP/1p6/2b1p3/8/2P5/P1P1RpP1/5K2 b - -|e8h5 g7g8 b7c8 h7h8q h5h8 g8h8|1156|advancedPawn,promotion
+jyrNI|8/8/4p3/4k1K1/8/8/7P/8 b - -|e5e4 h2h4 e6e5 h4h5 e4d3 h5h6 e5e4 h6h7 e4e3 h7h8q|1156|advancedPawn,pawnEndgame,promotion,quietMove
+OdpgH|6r1/1k2P3/1N4Rp/5p2/2Pb1B2/8/2r3PP/5K2 b - -|g8g6 e7e8q c2f2 f1e1|1156|advancedPawn,promotion
+7358b|6k1/3N4/6PK/5r2/P2n4/8/8/8 b - -|f5a5 d7f6 g8f8 g6g7 f8e7 g7g8q|1157|advancedPawn,deflection,exposedKing,promotion
+dhksU|8/3K4/2p5/1pPp4/pP1k4/P7/8/8 b - -|d4e5 d7c6 d5d4 c6b5 d4d3 c5c6 d3d2 c6c7 d2d1q c7c8q|1157|advancedPawn,pawnEndgame,promotion
+LIlwp|8/8/4P3/1P1nk1p1/3N2Pp/5K2/8/8 b - -|e5d4 b5b6 d5b6 e6e7 b6d7 e7e8q|1158|advancedPawn,knightEndgame,promotion
+ICLe4|8/PR6/4kp2/6p1/5p1p/5P1P/6PK/r7 b - -|a1a6 b7b6 a6b6 a7a8q|1158|advancedPawn,deflection,promotion,rookEndgame
+dmRqo|8/3r4/3P4/2KR4/8/8/7p/6k1 w - -|c5c6 h2h1q c6d7 h1d5|1159|advancedPawn,promotion
+nqR0U|8/1R1P4/1p6/3r2kp/8/8/6K1/8 b - -|b6b5 b7b5 d5b5 d7d8q|1159|advancedPawn,deflection,pin,promotion,rookEndgame
+dJvJj|2k3nr/ppp4p/1n2Pb2/5Qp1/3r1p1q/8/PPPNB1PP/R1BK3R b - -|d4d5 e6e7 d5f5 e7e8q f6d8 e8e6|1159|advancedPawn,discoveredAttack,discoveredCheck,promotion,queensideAttack
+doBds|8/1p6/2p5/k7/P4RPK/8/r7/8 b - -|a2a4 f4a4 a5a4 g4g5 b7b5 g5g6 b5b4 g6g7 b4b3 g7g8q|1159|advancedPawn,promotion,quietMove,rookEndgame
+zmyFw|5R2/ppk2P2/8/8/2b5/6P1/r4PKP/8 b - -|c7d7 f8d8 d7d8 f7f8q|1159|advancedPawn,attraction,promotion
+TvtHQ|r6k/3P1Qpp/7b/1p2Pp2/5P2/4B3/6PK/4q3 b - -|e1e3 f7e8 a8e8 d7e8q|1159|advancedPawn,backRankMate,mateIn2,promotion
+ecPfw|r5k1/1b1p2p1/1P2p2p/3pPp2/3N4/q6P/2Q2PPK/2R5 b - -|a8c8 c2c8 b7c8 c1c8 g8h7 b6b7 a3a7 b7b8q|1159|advancedPawn,promotion
+VH514|4rr2/2PR1p2/p4p2/3P1k1p/1P3P2/5K2/P6P/8 b - -|e8e4 d7d8 f8d8 c7d8q|1160|advancedPawn,promotion,rookEndgame
+eL0FD|6k1/r4p1p/4p1p1/1q1p4/3P4/Q3P3/2p2PPP/R5K1 w - -|a3a7 b5b1 a1b1 c2b1q|1160|advancedPawn,backRankMate,mateIn2,promotion
+oEjrh|8/ppp3kp/3b2p1/4q3/8/1Q6/PP1p2PP/3R3K w - -|b3h3 e5e1 d1e1 d2e1q|1160|advancedPawn,mateIn2,promotion
+hmO4G|8/8/6k1/K2R4/PpB4p/1Pr4P/5p2/8 w - -|a5b4 c3c4 b3c4 f2f1q|1160|advancedPawn,promotion
+voCid|6R1/kp2rB2/6K1/1p4P1/8/p7/8/8 w - -|g6f6 e7f7 f6f7 a3a2 g5g6 a2a1q|1160|advancedPawn,promotion,sacrifice
+lTcF0|5k2/1pN5/8/2P1P1pp/1pbPK3/6P1/7P/8 w - -|d4d5 b4b3 e4d4 b3b2 d4c4 b2b1q|1160|advancedPawn,promotion
+9dULK|8/8/8/8/8/4kpp1/8/5K1R w - -|h1h3 g3g2 f1g1 e3e2 h3g3 f3f2 g1h2 f2f1q|1160|advancedPawn,deflection,exposedKing,promotion,rookEndgame
+wunEw|6k1/p5p1/2N4p/1p6/8/P1n3P1/4pP1P/R2rK3 w - -|a1d1 e2d1q|1161|advancedPawn,mateIn1,promotion
+dfKA0|N1b4r/ppB2ppp/3p1k2/2q5/4Q1P1/4b3/Pp5P/1K1R1BNR w - -|c7d6 c5c1 d1c1 b2c1q|1161|advancedPawn,mateIn2,promotion,queensideAttack
+6OAwj|6bk/2P3p1/3Q1p1p/8/4q1P1/7P/5K2/8 b - -|e4e8 d6d8 e8a4 c7c8q|1162|advancedPawn,promotion
+XQmte|3Q4/pp3kp1/2p5/7P/1PP5/P7/3p1PK1/2r5 w - -|g2f3 d2d1q d8d1 c1d1|1162|advancedPawn,promotion
+NwcMU|8/5kp1/1p5p/1B1p4/PP6/8/5n1K/8 b - -|f7f6 a4a5 b6a5 b4a5 f2e4 a5a6 e4d6 a6a7 d6b5 a7a8q|1162|advancedPawn,promotion
+asrh1|6k1/6p1/p6p/3p4/P3P2q/Q7/1P1B1rKp/5R2 w - -|f1f2 h2h1q|1163|advancedPawn,mateIn1,promotion
+3zS1Z|8/3P1p2/R2K2p1/b6p/k7/6P1/2r4P/8 b - -|a4b5 a6a5 b5a5 d7d8q|1163|advancedPawn,attraction,promotion
+ii1ae|2r3k1/5ppp/8/8/3qPP2/1R1PnR1P/2p3P1/2Q4K w - -|b3b2 d4b2 c1b2 c2c1q b2c1 c8c1|1163|advancedPawn,promotion
+I3Wkl|r3r1k1/6P1/p6Q/2p4p/P1Pp2bP/1B4R1/2P3PK/4q3 b - -|e1e5 h6h8 g8f7 g7g8q e8g8 h8e5|1163|advancedPawn,deflection,discoveredAttack,exposedKing,promotion
+yaDxC|7k/1RP4p/8/4n3/8/2K5/6r1/8 b - -|g2g8 b7b8 e5g6 b8g8 h8g8 c7c8q|1163|advancedPawn,attraction,promotion
+zrWrM|8/3r2PK/7P/8/5k2/8/8/8 b - -|f4f5 h7h8 f5f6 g7g8q|1163|advancedPawn,promotion,rookEndgame
+WaLgj|R5rk/4P2p/1p1B4/1q1p2P1/3b4/5QK1/7P/8 b - -|g8a8 f3f8 a8f8 e7f8q|1163|advancedPawn,mateIn2,promotion
+x7Kov|8/p2Pk1pp/1b2Pp2/5P2/1N6/p4K2/7P/8 b - -|b6c5 b4c6 e7d6 d7d8q|1163|advancedPawn,deflection,promotion
+ViJJP|8/8/6K1/1k5P/6P1/p7/8/8 w - -|h5h6 a3a2 g6h7 a2a1q g4g5 a1a7|1164|advancedPawn,pawnEndgame,promotion
+4ZHDa|4r1k1/1p1b2pp/1p3p2/8/3N4/2P3B1/1pQ2PPP/rR4K1 w - -|h2h3 e8e1 b1e1 a1e1 g1h2 b2b1q c2b1 e1b1|1164|advancedPawn,promotion,xRayAttack
+aPniy|R4bk1/P7/6p1/1rn5/8/6P1/5PKP/8 b - -|b5b7 a8f8 g8f8 a7a8q|1164|advancedPawn,attraction,promotion
+FGxZ7|3B2k1/2Pb4/p5PP/8/8/3r1p2/8/6K1 b - -|d7c8 h6h7 g8g7 d8f6 g7g6 h7h8q|1164|advancedPawn,deflection,exposedKing,promotion
+vSKuS|r5k1/P4ppp/3Qp1n1/3p4/3P3P/2P5/r4PP1/6K1 b - -|g6h4 d6b8 a8b8 a7b8q|1164|advancedPawn,backRankMate,mateIn2,promotion
+O3xs7|2r3k1/3PQppp/q7/p7/8/4P2P/5PPK/3r4 b - -|c8a8 e7e8 a8e8 d7e8q|1164|advancedPawn,mateIn2,promotion
+1l5t1|6k1/p4p1b/8/8/6P1/8/PPrp4/K2R3R w - -|h1h7 c2c1 d1c1 d2c1q|1165|advancedPawn,mateIn2,promotion,rookEndgame
+TmWU9|5rk1/pp3rB1/4Q2p/3p4/2P2R2/PP1q2P1/5pKP/8 w - -|g7f8 f2f1q f4f1 d3f1|1166|advancedPawn,mateIn2,promotion
+RfwEi|8/1kp2Rp1/1p5p/5p2/5P1P/4r1PK/1P3p2/R7 w - -|f7g7 e3e1 a1e1 f2e1q|1166|advancedPawn,promotion,rookEndgame
+iLDbo|4q1k1/4np1p/p5p1/3pN1P1/P1pP1QB1/1pn5/1P3PP1/6K1 w - -|b2c3 b3b2 g1h2 b2b1q|1166|advancedPawn,promotion
+5SQH4|7k/P5b1/7r/8/4Q3/1P2n3/2P4p/3K4 w - -|d1c1 h2h1q e4h1 h6h1|1167|advancedPawn,promotion
+1AAxP|8/7r/3RK3/4P3/2p5/4k3/8/8 w - -|d6c6 h7h6 e6d7 h6c6 d7c6 c4c3 e5e6 c3c2 c6d7 c2c1q|1167|advancedPawn,promotion,rookEndgame
+wkcgi|r4Qk1/pp1qP2p/8/8/2p5/P7/6PP/5R1K b - -|a8f8 e7f8q|1167|advancedPawn,mateIn1,promotion
+ldh4m|6r1/2Pk4/1K6/4Bp2/p1P5/6P1/P7/8 b - -|g8e8 b6b7 e8e5 c7c8q|1167|advancedPawn,promotion
+qEMqR|6rk/8/2P5/3r4/4N3/3p1R1P/5P1K/8 w - -|e4f6 d3d2 f6g8 d2d1q|1167|advancedPawn,promotion
+vUnOE|7k/6bP/2p2PP1/1p4K1/8/p7/8/8 b - -|g7f6 g5f6 a3a2 g6g7 h8h7 f6f7 h7h6 g7g8q|1168|advancedPawn,exposedKing,hangingPiece,promotion
+PpSty|8/R4p2/1P4k1/7p/8/8/pr3B1K/8 w - -|h2g1 b2b1 g1h2 a2a1q a7a1 b1a1|1168|advancedPawn,promotion
+n44UW|8/8/8/1K3R2/7p/5Nk1/P5p1/8 w - -|f5h5 g3f3 h5h4 g2g1q|1168|advancedPawn,hangingPiece,promotion
+Yi6MH|6k1/p2npp2/2b1P1p1/2p4p/P1Bb1B1P/1P1K1P2/6P1/8 b - -|d7f6 e6f7 g8g7 f4h6 g7h6 f7f8q|1168|advancedPawn,attraction,deflection,promotion
+TdwcF|8/P7/3R3k/r7/3p4/8/1p6/1K6 b - -|h6g5 d6d5 a5d5 a7a8q|1168|advancedPawn,deflection,promotion,rookEndgame
+IEPke|6B1/R2b1P1p/3k4/3p4/3b2P1/1r6/6K1/8 b - -|d6e7 a7d7 e7d7 f7f8q|1169|advancedPawn,deflection,promotion
+tto6E|8/bPB5/6p1/5pP1/2p2P2/1k1p4/3K4/8 w - -|b7b8q a7b8 c7b8 c4c3 d2d3 c3c2 b8d6 c2c1q|1169|advancedPawn,exposedKing,promotion
+WlwUS|8/1R6/5P2/4K1k1/8/p2P4/8/4r3 w - -|e5d4 a3a2 b7a7 a2a1q a7a1 e1a1|1169|advancedPawn,promotion,rookEndgame
+Cd6vF|5k2/5p1R/8/1p4P1/5r2/3N4/PP1p4/1K2r2R w - -|d3e1 d2d1q|1169|advancedPawn,mateIn1,promotion
+EwEJA|3k4/3P4/p1P5/6p1/8/1PBK4/r6p/8 b - -|h2h1q c3f6 d8c7 d7d8q|1169|advancedPawn,promotion
+ROrkM|4k3/8/5P2/5K2/1p6/8/p7/5R2 w - -|f5e4 b4b3 e4d3 b3b2 d3c2 a2a1q|1169|advancedPawn,promotion,rookEndgame
+SB6wt|8/p1K2P1p/2N4P/1P6/4q3/1k6/5p2/8 b - -|e4f5 c6d4 b3a2 d4f5 f2f1q f7f8q|1169|advancedPawn,fork,promotion
+ax5t4|8/1kp4N/1p2P3/3P4/8/r7/1p3PPP/5RK1 w - -|g2g3 a3a1 h7f6 a1f1 g1f1 b2b1q|1169|advancedPawn,attraction,promotion
+jmJAq|8/N4pkp/6p1/1P6/4P3/1PK5/6rP/8 b - -|g2h2 b5b6 h2a2 b6b7 a2a7 b7b8q|1169|advancedPawn,promotion
+Z9WMP|1r4k1/5pp1/1P5p/8/8/4P3/2prNPPP/R1R3K1 w - -|a1a2 d2d1 c1d1 c2d1q|1170|advancedPawn,backRankMate,mateIn2,promotion
+qOSox|2k5/8/6P1/R7/8/1p5P/p4PK1/1r6 b - -|a2a1q a5a1 b1a1 g6g7 c8d7 g7g8q|1170|advancedPawn,promotion
+isZt8|8/8/8/6pp/5P2/6PP/p4k2/K7 b - -|g5g4 h3g4 h5g4 f4f5 f2g3 f5f6 g3h2 f6f7 g4g3 f7f8q|1170|advancedPawn,pawnEndgame,promotion,quietMove
+B4Woy|4r2k/p3PQpp/1p5q/8/8/7P/P4PP1/b3R1K1 b - -|h6g6 f7f8 e8f8 e7f8q|1170|advancedPawn,mateIn2,promotion
+HrPxF|6k1/7r/4KP1P/6P1/8/8/8/8 b - -|g8f8 g5g6 h7h6 g6g7 f8g8 e6e7 h6g6 f6f7 g8h7 f7f8q|1170|advancedPawn,deflection,exposedKing,promotion,rookEndgame
+K8tVT|3r3k/p4Ppp/1p2Q3/3Bp3/4p3/4P3/PP1K1P2/7q b - -|h1b1 e6e8 d8e8 f7e8q|1170|advancedPawn,backRankMate,mateIn2,promotion
+Vj5tm|3r2k1/p3QpPp/4b2B/8/1p6/2q2P2/P2r2PP/5R1K b - -|d2d3 e7f8 d8f8 g7f8q|1171|advancedPawn,mateIn2,promotion
+eUq1o|8/8/8/p3k3/P1Qp4/5K2/4p3/8 w - -|c4d3 e2e1n f3e2 e1d3 e2d3 e5d5|1171|advancedPawn,defensiveMove,fork,promotion,underPromotion
+FYtyp|8/1pR5/p7/P7/5p2/8/4p1K1/3k4 w - -|c7e7 e2e1q e7e1 d1e1|1171|advancedPawn,promotion
+l78M1|2k5/ppp2pp1/2p1P2p/5n1P/5q2/2N2r2/PP2QP1R/4K3 b - -|f5d4 e6e7 b7b6 e7e8q|1171|advancedPawn,promotion
+eqmcE|8/1p3P2/1kp1K3/7p/7P/R7/p7/5r2 b - -|a2a1q a3a1 f1a1 f7f8q|1171|advancedPawn,promotion
+xT8Uk|8/2P5/2Knk3/p5pp/p4P1P/5P2/1P6/8 b - -|g5h4 f4f5 e6e7 f5f6 e7e6 f6f7 d6f7 c7c8q|1172|advancedPawn,deflection,exposedKing,knightEndgame,promotion
+P4wvt|1R6/r5p1/k6p/b6P/5PP1/R7/3p4/5K2 w - -|f1e2 a7e7 a3e3 e7e3 e2e3 d2d1q|1172|advancedPawn,exposedKing,promotion
+Ijpxb|8/5pk1/6pp/8/4P3/p3qP2/Qp4PP/1R4K1 w - -|g1h1 e3c1 b1c1 b2c1q|1172|advancedPawn,backRankMate,mateIn2,promotion
+AbLtp|4q1k1/r3P2r/2p2pN1/1pPp2Q1/1P6/8/1B3RKP/8 b - -|f6g5 f2f8 e8f8 e7f8q|1172|advancedPawn,fork,mateIn2,promotion
+f4Ozp|8/1p3k2/p1p2PpP/7r/6KP/P1B1r3/1PP5/3R4 b - -|h5h6 d1d7 f7e8 f6f7 e8d7 f7f8q|1173|advancedPawn,deflection,promotion
+Q0Kom|2k5/2p5/6P1/8/5P2/1p2PK2/pr6/R7 b - -|b2b1 g6g7 c8b7 g7g8q|1173|advancedPawn,promotion,rookEndgame
+ykrj0|4r2k/4b1pp/p1rp4/Q2R4/2P2q2/1P6/PB2p1PP/4R2K w - -|a5d2 f4f1 e1f1 e2f1q|1173|advancedPawn,kingsideAttack,mateIn2,promotion
+fTksG|8/P7/8/1R1p1kPb/r7/4P3/6PK/8 b - -|f5e4 b5b4 a4b4 a7a8q|1173|advancedPawn,deflection,promotion
+m0JJ5|6k1/P1b5/1n6/1P6/1N6/6p1/7p/7K b - -|g8f7 b4d5 b6d5 a7a8q|1173|advancedPawn,deflection,promotion
+dbdUQ|8/5ppk/4p2p/1Q2P3/2p5/6P1/2p1qP1P/2R3K1 w - -|c1a1 e2d1 a1d1 c2d1q|1173|advancedPawn,promotion
+10R8B|8/2k3K1/2p2R1P/6r1/3P4/1p6/8/8 w - -|g7f7 b3b2 f6f1 g5f5 f1f5 b2b1q|1174|advancedPawn,deflection,promotion,rookEndgame
+ypqPK|3Q4/5pp1/p5kp/8/2b2q2/P4P2/3p2PP/4R1K1 w - -|e1d1 f4e3 g1h1 e3e1 d1e1 d2e1q|1174|advancedPawn,backRankMate,mateIn3,promotion
+IMUFV|1q3b2/1P5k/B1P3pp/3pp3/4Pp2/1R3P1P/6PK/8 b - -|d5e4 c6c7 b8c7 b7b8q c7b8 b3b8|1174|advancedPawn,promotion
+uWPga|4B3/2B3pk/2P2p1p/4p3/8/7P/3p1P2/2r2RK1 w - -|c7a5 c1f1 g1f1 d2d1q|1175|advancedPawn,attraction,promotion
+bp6Z9|8/5p2/4p3/5p1p/5P2/1krN2P1/2pK4/2R5 w - -|c1a1 c3d3 d2d3 b3b2 a1a7 c2c1q|1175|advancedPawn,promotion,sacrifice
+yY6XD|8/p1Q1nrkp/8/1pN5/3p4/3P2P1/PPP1p1KP/4Rq2 w - -|e1f1 e2f1q|1175|advancedPawn,mateIn1,promotion
+hERrh|6R1/2p3P1/3kp3/8/1p2KP2/8/8/6r1 b - -|b4b3 g8d8 d6c5 g7g8q g1g8 d8g8|1175|advancedPawn,clearance,promotion,rookEndgame
+EmPrh|7Q/p4kp1/5p1p/3P4/1b2P3/8/P2p1qPP/1N1R3K w - -|h8c8 f2e1 d1e1 d2e1q|1176|advancedPawn,backRankMate,mateIn2,promotion
+pZySK|8/5pk1/3P4/5K2/1R6/2b5/1p6/8 w - -|d6d7 c3b4 d7d8q b2b1q|1176|advancedPawn,hangingPiece,promotion
+Xzn1S|8/8/P2Rb3/5pk1/5n1p/1P6/1K6/8 b - -|h4h3 a6a7 e6d5 d6d5 f4d5 a7a8q|1176|advancedPawn,promotion
+khsI7|8/5N1k/2pPB1pp/1p2P3/3q4/7P/6P1/7K b - -|c6c5 d6d7 h7g7 d7d8q d4d8 f7d8|1176|advancedPawn,promotion
+PyC9b|6Br/k6P/5p2/3PP3/p4P2/1p2K2P/8/8 w - -|e5e6 b3b2 e6e7 b2b1q|1177|advancedPawn,promotion
+Tp2xw|5k2/6pp/5p2/3P4/2P4P/R5P1/pr1K1P2/8 w - -|d2e3 b2b3 a3b3 a2a1q|1177|advancedPawn,deflection,promotion,rookEndgame
+koH7Z|r3B2k/7P/4p3/p2p3Q/5P2/3P1K2/3R2r1/2q4R b - -|c1d2 h5e5 g2g7 e5g7 h8g7 h7h8q|1177|advancedPawn,attraction,exposedKing,mateIn3,promotion
+gTKNu|6k1/2RP3p/6p1/3P4/6P1/3pp2P/5r2/6K1 b - -|f2f8 c7c8 d3d2 c8f8 g8f8 d7d8q|1177|advancedPawn,attraction,promotion,rookEndgame
+Q8BAe|2k5/2p5/8/1p2p3/1N2P1n1/2P3pp/PP2K1P1/5N2 w - -|f1g3 h3g2 e2f3 g2g1q|1178|advancedPawn,knightEndgame,promotion
+MSuhF|6k1/8/4N1K1/6P1/7p/5n2/8/8 w - -|g6h5 h4h3 h5g4 h3h2 g4f3 h2h1q|1178|advancedPawn,knightEndgame,promotion
+cDygI|8/6pk/R4p2/1P5p/2b5/5P2/4pKP1/2Rr4 w - -|a6a1 e2e1q|1178|advancedPawn,mateIn1,promotion
+7Q5ZN|2r3k1/2P1Q1p1/5p1p/8/2q5/6RP/6PK/8 b - -|c4f7 e7d8 c8d8 c7d8q|1178|advancedPawn,promotion
+Ifim9|6k1/7r/PP2pP2/8/8/2R5/2P4p/2K5 w - -|b6b7 h2h1q c1b2 h7b7 a6b7 h1b7|1178|advancedPawn,promotion
+9juEA|8/5PR1/3kp2p/3p4/r2Pr3/5PK1/7P/8 b - -|a4a8 g7g8 a8g8 f7g8q|1178|advancedPawn,promotion,rookEndgame
+h3KKu|8/8/k7/P5N1/1P5p/6p1/5pK1/8 w - -|g5f3 h4h3 g2h3 f2f1q|1178|advancedPawn,attraction,deflection,knightEndgame,promotion
+iWZpu|1q5k/5R1p/p3P3/P1p3P1/2B5/4n3/1P5P/R5K1 b - -|e3c4 e6e7 b8e5 f7f8 h8g7 e7e8q e5e8 f8e8|1179|advancedPawn,promotion
+0TcUR|8/2kP4/5KR1/5b2/8/8/8/8 b - -|f5g6 f6e7 c7c6 d7d8q|1179|advancedPawn,bishopEndgame,promotion
+Yktn6|5r1k/7P/p3Qp2/6p1/1pBqp3/1P6/P1P5/1K5b b - -|f8d8 e6g8 d8g8 h7g8q|1179|advancedPawn,mateIn2,promotion
+482Si|8/6pk/8/3Pp3/P3P2p/5P2/8/1K6 w - -|a4a5 h4h3 a5a6 h3h2 b1b2 h2h1q a6a7 h1g2|1179|advancedPawn,pawnEndgame,promotion
+Nr6wv|6R1/2k4P/p7/2p5/P1PnP3/1p1PK3/7r/8 b - -|d4e6 h7h8q h2h8 g8h8|1179|advancedPawn,promotion
+digim|6r1/4P3/2k3p1/2N3R1/1P3p2/8/2n2K2/8 b - -|c2b4 g5g6 g8g6 e7e8q c6c5 e8g6|1179|advancedPawn,attraction,deflection,exposedKing,fork,promotion
+dstg9|5rk1/qPQ2pp1/7p/8/4B3/4PN1P/1q3PPK/8 b - -|f8b8 c7c8 b8c8 b7c8q|1179|advancedPawn,mateIn2,promotion
+AN1NJ|8/1r6/8/4P3/3p4/2p3R1/3k1PPP/2R3K1 w - -|c1a1 c3c2 h2h4 b7b1 a1b1 c2b1q|1179|advancedPawn,promotion,rookEndgame
+YeVyQ|8/8/1P2p1kp/5p2/1Kp3pP/2B3r1/8/8 b - -|g3c3 b4c3 g4g3 b6b7 g6h5 b7b8q|1180|advancedPawn,hangingPiece,promotion
+8izWY|8/6pp/5k2/8/P7/1pK5/1P6/8 b - -|h7h5 a4a5 h5h4 a5a6 h4h3 a6a7 h3h2 a7a8q|1180|advancedPawn,pawnEndgame,promotion,quietMove
+gLr0K|1R6/5pk1/rp4p1/7p/1p1N4/4P1P1/5PKP/8 w - -|d4c6 b4b3 c6b4 b3b2 b4a6 b2b1q|1180|advancedPawn,promotion
+YqczH|1k1r4/1p3pp1/pPr1p2p/3q4/3P4/6Q1/5PPP/RR4K1 b - -|b8a8 a1a6 b7a6 b6b7 a8a7 b7b8q d8b8 g3b8|1181|advancedPawn,mateIn4,promotion,queensideAttack,sacrifice
+Vnfr1|8/8/8/P7/1K3p2/R3rP2/5k2/8 b - -|e3f3 a3f3 f2f3 a5a6 f3f2 a6a7 f4f3 a7a8q|1181|advancedPawn,promotion,rookEndgame
+yp4nG|8/5ppk/4p2p/3p4/8/3P4/Qpq2PPP/5RK1 w - -|f1b1 c2c1 b1c1 b2c1q|1181|advancedPawn,backRankMate,mateIn2,promotion
+zJruZ|7k/2R4p/8/6p1/8/2np1r1P/6PK/8 w - -|g2f3 d3d2 c7c3 d2d1q c3c8 h8g7|1182|advancedPawn,promotion
+74zFm|8/R7/3pb2R/4p3/4k1PK/P3P2p/4r3/8 w - -|h6e6 h3h2 h4g5 h2h1q|1182|advancedPawn,promotion,rookEndgame
+rNnTq|6k1/pp3pP1/4r2p/2pr4/5p1R/2P4q/PPQ1BPRP/7K b - -|h3h4 c2h7 g8h7 g7g8q|1183|advancedPawn,attraction,kingsideAttack,mateIn2,promotion
+vYE9p|2r5/7P/1p3k2/p5NR/5p2/PP2bBp1/2Kp2P1/8 w - -|c2d1 c8c1 d1e2 d2d1q|1183|advancedPawn,mateIn2,promotion
+aJKQ8|5r1k/p3Q1pp/2p5/2P5/3P4/3b2P1/P3p1BP/6qK w - -|h1g1 f8f1 g2f1 e2f1q|1183|advancedPawn,mateIn2,promotion
+wRpGY|8/p4p1K/6p1/8/1P6/k6P/5PP1/8 w - -|h7g7 a3b4 g7f7 a7a5 f7g6 a5a4 f2f4 a4a3 f4f5 a3a2 f5f6 a2a1q|1183|advancedPawn,pawnEndgame,promotion,quietMove
+BVWBR|8/8/5kp1/1P3p2/3NnP1P/1KP5/6p1/8 w - -|d4f3 e4d2 f3d2 g2g1q|1183|advancedPawn,deflection,knightEndgame,promotion
+0JUbQ|8/4RPp1/5r1k/7p/8/6K1/8/8 b - -|g7g5 e7e6 f6e6 f7f8q|1184|advancedPawn,deflection,pin,promotion,rookEndgame
+xtd0G|8/R1P2p1p/4k1p1/8/8/3K4/2r5/8 b - -|c2c6 a7a6 c6a6 c7c8q e6e5 c8a6|1184|advancedPawn,attraction,deflection,exposedKing,fork,pin,promotion,rookEndgame
+k0gsd|8/p7/8/3K1k2/5P1p/P5p1/8/2R5 w - -|c1h1 g3g2 h1h4 g2g1q|1184|advancedPawn,promotion,rookEndgame
+kjRSa|5R2/7p/4P1k1/1p1P4/8/2P4p/PP2r3/2K5 w - -|c1d1 h3h2 d1e2 h2h1q|1184|advancedPawn,promotion,rookEndgame
+YVIz8|8/6p1/4K3/5Pp1/8/7k/5P2/8 b - -|g5g4 e6f7 h3g2 f7g7 g2f2 f5f6 g4g3 f6f7 f2e1 f7f8q|1185|advancedPawn,pawnEndgame,promotion
+BU4Qc|k2r4/p1RP4/Bpp5/7p/6pK/8/PP3r1P/8 b - -|f2d2 c7c8 d8c8 d7c8q|1185|advancedPawn,mateIn2,promotion
+iAlGb|8/8/8/7P/2k5/1Rb1P3/1p2K3/8 w - -|b3b7 c3b4 h5h6 b2b1q|1185|advancedPawn,promotion,quietMove
+LsBga|6R1/7K/5P2/p5r1/5kp1/8/8/8 b - -|g5g8 h7g8 g4g3 f6f7 g3g2 f7f8q|1185|advancedPawn,promotion
+m7hVY|4r2k/2p3pp/8/8/Np1p4/1PqB3P/PKP2p2/5R2 w - -|a4c3 d4c3 b2a1 e8e1 f1e1 f2e1q|1185|advancedPawn,mateIn3,promotion
+sMOV8|8/8/8/1K2p3/1pP1k3/8/1P6/8 b - -|e4d3 c4c5 e5e4 c5c6 e4e3 c6c7 e3e2 c7c8q|1185|advancedPawn,pawnEndgame,promotion,quietMove
+6WEO7|6k1/p2P3p/6p1/2pb1p2/1p6/3B4/PB3q2/RK6 b - -|f2g1 b2c1 g8f7 d7d8q|1185|advancedPawn,defensiveMove,promotion
+VPOTH|8/7p/8/3p2p1/1Kpk4/P7/P1P3PP/8 w - -|c2c3 d4d3 a3a4 d5d4 a4a5 d4c3 a5a6 c3c2 a6a7 c2c1q|1186|advancedPawn,defensiveMove,pawnEndgame,promotion
+inURF|2r3k1/p2q1pp1/1p1Pr2p/2pQ4/P7/1P1R1P1P/6P1/3R2K1 b - -|c8c6 d5c6 d7c6 d6d7 g8h7 d7d8q|1186|advancedPawn,promotion,sacrifice
+J8mbg|1b2r1k1/p4pp1/7p/5Q2/8/P6P/1Ppp1PPB/2R3K1 w - -|f5c2 e8e1 c1e1 d2e1q|1186|advancedPawn,mateIn2,promotion
+WHl4O|6k1/1b5p/p5p1/1p2P3/3q4/PP2pQ2/2P3PP/2R3K1 w - -|f3b7 e3e2 g1h1 d4d1 c1d1 e2d1q|1186|advancedPawn,backRankMate,discoveredAttack,discoveredCheck,mateIn3,promotion
+CwIN7|r4rk1/pbp1bpp1/2B4p/2P5/1P2Q3/P3P2P/2p1NPPB/R2q1K1R w - -|a1d1 c2d1q|1187|advancedPawn,mateIn1,promotion
+Zpsy0|8/5p2/2kPbK2/5P2/8/8/8/8 b - -|e6b3 f6e7 b3c2 d6d7 c2f5 d7d8q|1187|advancedPawn,bishopEndgame,promotion
+y4yA7|8/8/8/1p3p2/1k2p2P/6P1/4K3/8 b - -|b4c3 h4h5 b5b4 h5h6 b4b3 h6h7 b3b2 h7h8q|1187|advancedPawn,pawnEndgame,promotion,quietMove
+kjD3u|r4k2/bpq3pp/p1n1P3/3Qp3/8/8/PPP3PP/5R1K b - -|f8g8 e6e7 g8h8 f1f8 a8f8 e7f8q|1187|advancedPawn,discoveredAttack,discoveredCheck,mateIn3,promotion
+DsVv0|8/p5K1/1kp3RP/1p6/2r5/8/2P5/8 b - -|c4c2 h6h7 c2h2 g6h6 h2d2 h7h8q|1187|advancedPawn,clearance,promotion,rookEndgame
+kMaHK|8/8/5B2/5Kp1/3p2P1/2k5/2P5/2b5 w - -|f6g5 c1g5 f5g5 c3c2 g5h6 d4d3 g4g5 d3d2 g5g6 d2d1q|1187|advancedPawn,bishopEndgame,promotion
+doKru|1R6/8/7P/3r4/2k3K1/1p6/8/8 b - -|d5b5 b8b5 c4b5 h6h7 b5a4 h7h8q|1188|advancedPawn,promotion,rookEndgame
+qHcTC|1r6/P6p/1P4p1/1K6/6P1/4p2P/3pk3/R7 b - -|d2d1q a1d1 b8b6 b5b6 e2d1 a7a8q|1188|advancedPawn,promotion
+Nyrg4|2r4r/2q3k1/3p1pp1/3B4/3BP3/p7/Pp2Q3/1K4RR w - -|h1h8 c7c1 g1c1 b2c1q|1188|advancedPawn,mateIn2,promotion
+bvjmo|5r1k/6p1/p7/1p1Q1bq1/5R1p/P6P/1Pp3P1/5R1K w - -|f4f5 f8f5 d5f5 g5f5 f1f5 c2c1q|1189|advancedPawn,promotion
+K51O6|8/8/6R1/4B2p/7k/1p2K3/8/4r3 w - -|e3d4 b3b2 e5g3 h4h3 g3e1 b2b1q|1189|advancedPawn,promotion
+zEDQD|8/5B2/3k1p1P/3n1p2/3p1P2/p5K1/6P1/8 w - -|f7d5 d6d5 h6h7 a3a2 h7h8q a2a1q|1189|advancedPawn,promotion
+8RvWe|r2r3k/6pp/1R3p2/8/p2Bq3/Q1P5/3p1PPP/3R2K1 w - -|f2f3 e4e1 d1e1 d2e1q|1189|advancedPawn,mateIn2,promotion
+ebeHt|8/6R1/2p4P/1p1bk3/1P6/4pp2/2P5/4K3 w - -|h6h7 f3f2 e1e2 d5c4 e2e3 f2f1q|1189|advancedPawn,deflection,exposedKing,promotion
+HPyXO|4r1k1/P7/6p1/1K6/8/P4p2/5R2/8 b - -|e8f8 f2f3 f8f3 a7a8q|1189|advancedPawn,deflection,promotion,rookEndgame
+bkBMf|8/kp6/6B1/3p3P/n7/4pR2/2P2bP1/3K4 w - -|h5h6 a4c3 d1c1 e3e2 f3f2 e2e1q|1189|advancedPawn,promotion
+PCgHC|3r3k/pp2PQpp/2p5/q7/5P2/7P/PPP1p1PK/8 b - -|e2e1q f7f8 d8f8 e7f8q|1190|advancedPawn,mateIn2,promotion
+PZW47|8/7p/8/1B2n3/P4p2/7P/2K2k2/8 b - -|f4f3 a4a5 f2e1 a5a6 f3f2 a6a7 e5c6 a7a8q|1190|advancedPawn,promotion,quietMove
+NWUqw|4R2R/p1kB2r1/1p6/8/3P3P/P1P2pp1/1P3b2/5K2 w - -|h8g8 g3g2 f1f2 g2g1q|1190|advancedPawn,promotion
+2BDJ4|8/1R6/8/2p4P/2k3P1/p5K1/8/7r w - -|g3g2 a3a2 g2h1 a2a1q|1190|advancedPawn,promotion,rookEndgame
+O5sC7|8/2p1K3/3p4/pPpk4/P7/8/8/8 b - -|c7c6 b5b6 c5c4 b6b7 c4c3 b7b8q|1190|advancedPawn,pawnEndgame,promotion
+bHFIc|4R3/1P1k1pp1/7p/8/1r2Pp2/5P2/p5KP/8 w - -|b7b8q b4b8 e8b8 a2a1q|1190|advancedPawn,promotion
+Pwh2W|6k1/1p3p1p/5rp1/4N3/8/P3q3/1PQp2PP/3R3K w - -|e5c4 e3e1 d1e1 d2e1q|1190|advancedPawn,backRankMate,mateIn2,promotion
+edOW5|4r1k1/ppP2pp1/8/6q1/1P6/P1Q1Pn2/7p/5R1K w - -|c7c8q g5g1 f1g1 h2g1q|1191|advancedPawn,mateIn2,promotion
+KXfDK|8/6r1/6P1/k7/6RK/8/p7/8 w - -|g4g1 g7g6 g1g6 a2a1q|1191|advancedPawn,deflection,promotion,rookEndgame
+dzUlg|3Rrqk1/8/8/1p5Q/2P5/1P3pP1/P5bP/6K1 w - -|d8e8 f3f2 g1g2 f2f1q|1191|advancedPawn,mateIn2,promotion
+7yMzC|5Qk1/3K1p1p/4PBp1/3P4/8/7P/q5P1/8 b - -|g8f8 e6e7 f8g8 e7e8q|1191|advancedPawn,deflection,mateIn2,promotion
+1pGWU|3Rr1k1/4P1bp/p6q/2p5/1pP3p1/1P3pP1/P4P2/4RNK1 b - -|h6h3 d8e8 g8f7 e8f8 g7f8 e7e8q|1192|advancedPawn,clearance,hangingPiece,kingsideAttack,promotion
+SQTVO|r5k1/2PR1ppp/b4b2/4N3/8/8/P4PPP/6K1 b - -|a6c8 d7d8 f6d8 c7d8q|1192|advancedPawn,mateIn2,promotion
+bYa2T|5r1k/4p2P/3p4/2p5/2B1p2P/3P2Q1/1qP3P1/6K1 b - -|e4d3 g3g8 f8g8 h7g8q|1192|advancedPawn,mateIn2,promotion
+Jo7iI|1r5k/4PQpp/8/q2p4/2p5/5K1P/1PP2PP1/4r3 b - -|a5b5 f7f8 b8f8 e7f8q|1192|advancedPawn,mateIn2,promotion
+Llw0M|3R4/8/8/4Kp2/8/1p2P3/7p/7k w - -|d8b8 h1g2 b8b3 h2h1q|1192|advancedPawn,clearance,promotion,rookEndgame
+UfJgu|5r1k/pp6/4Np1p/7P/2Q5/8/PPP1p3/1KR2q2 w - -|e6f8 f1c1 b1c1 e2e1q|1193|advancedPawn,attraction,mateIn2,promotion
+4Uiuw|6k1/1R3p2/p2r1pbp/8/2B5/3p4/PP3PPP/5K2 w - -|f1e1 d3d2 e1d1 g6c2 d1c2 d2d1q|1193|advancedPawn,attraction,promotion
+34icP|2R5/5p2/8/7P/1kb5/1p2P1P1/5P2/6K1 w - -|h5h6 b3b2 g1h2 b2b1q c8b8 c4b5|1193|advancedPawn,defensiveMove,promotion
+jHWVm|3qr2k/1p1r1P1p/6p1/p1nBQ1Pb/8/2N5/PPP4R/2K2R2 b - -|e8e5 f7f8q d8f8 f1f8 h8g7 f8g8|1193|advancedPawn,fork,mateIn3,operaMate,promotion
+TDanv|4r1rk/6Qp/4NPp1/p7/1P3R2/7P/q5PK/8 b - -|g8g7 f6g7 h8g8 f4f8 e8f8 g7f8q|1194|advancedPawn,mateIn3,promotion
+OzVBC|7R/6P1/5k1P/4b1r1/4p3/8/5K2/8 b - -|f6f7 h8f8 f7e7 g7g8q g5g8 f8g8|1194|advancedPawn,deflection,promotion
+v2lpl|3q4/PK6/8/1Np5/8/P7/8/7k b - -|d8d7 b5c7 d7d3 a7a8q|1194|advancedPawn,defensiveMove,promotion
+TZHJN|4r1k1/pp4Pp/3B4/1b3Q2/8/1q4P1/5P1P/5RK1 b - -|b5f1 f5f8 e8f8 g7f8q|1194|advancedPawn,mateIn2,promotion
+5IIR8|8/RP6/1r2k1pp/8/5K2/8/5P2/8 b - -|e6d6 a7a6 b6a6 b7b8q|1195|advancedPawn,deflection,pin,promotion,rookEndgame
+pIXyW|Q7/5ppk/1P2p2p/3p4/3P4/7P/P1rq1PP1/5RK1 b - -|c2a2 b6b7 a2a8 b7a8q|1195|advancedPawn,promotion
+N11Kn|5k2/5p1p/1P2r1p1/P7/8/2n3P1/4R1PP/5K2 b - -|c3e2 b6b7 e6e8 a5a6 e2d4 a6a7 d4c6 a7a8q|1195|advancedPawn,promotion
+9TRHP|8/8/p6k/Kp5P/2p3P1/2P5/P7/8 w - -|a5a6 b5b4 c3b4 c4c3 b4b5 c3c2 b5b6 c2c1q|1195|advancedPawn,pawnEndgame,promotion
+XATHu|8/8/8/1p4K1/8/3b4/1kp5/4Q3 w - -|e1e5 b2b1 g5f6 c2c1q|1195|advancedPawn,defensiveMove,promotion
+NoljU|3R1rk1/p3P1b1/1p6/2p2b2/2P5/1P4P1/P2p2KP/8 w - -|d8f8 g7f8 e7e8q d2d1q|1196|advancedPawn,promotion
+NfwQI|2R5/1R3pk1/5pp1/1P6/8/6rp/P7/1K6 w - -|c8c1 h3h2 b7e7 g3g1 e7e1 h2h1q|1196|advancedPawn,promotion,rookEndgame
+xsbbs|r5k1/7p/4PPp1/1p6/8/8/5RK1/q7 b - -|a8a2 f6f7 g8f8 e6e7 f8e7 f7f8q e7d7 f8f7|1196|advancedPawn,attraction,promotion,queenRookEndgame
+5pE41|1k6/5R2/1r3p2/p4K2/6P1/5PP1/8/8 w - -|f7f6 b6f6 f5f6 a5a4 g4g5 a4a3 g5g6 a3a2 g6g7 a2a1q|1196|advancedPawn,promotion,quietMove,rookEndgame
+e4oFO|8/1R3p1p/P2r1kp1/8/8/1b3P1P/6PK/8 b - -|b3c4 a6a7 d6a6 b7b6 a6b6 a7a8q|1197|advancedPawn,deflection,promotion
+igYyr|8/8/8/8/p2P1k2/Pp2Np2/1K6/8 w - -|d4d5 f4e3 d5d6 f3f2 d6d7 f2f1q|1197|advancedPawn,hangingPiece,promotion
+k8lj0|8/1p6/6p1/K1k4P/P4P2/6p1/8/8 w - -|h5h6 g3g2 h6h7 g2g1q h7h8q g1e1 h8c3 e1c3|1197|advancedPawn,mateIn4,pawnEndgame,promotion
+EP67e|5R2/r7/5kpP/p4p2/5Kn1/P7/8/8 b - -|f6e7 h6h7 e7f8 h7h8q f8f7 h8h7 f7f6 h7a7|1198|advancedPawn,exposedKing,promotion,skewer
+kFBem|6k1/5p2/3P1Qp1/6Pp/1P6/pb2PB2/1q3PPK/8 b - -|b2f6 g5f6 a3a2 d6d7 a2a1q d7d8q|1198|advancedPawn,promotion
+VJ53e|1R6/1P2rppk/7p/3p4/8/7P/5PPK/8 b - -|d5d4 b8h8 h7h8 b7b8q|1198|advancedPawn,attraction,promotion,rookEndgame
+Pvpp0|8/8/2p5/1p6/7P/8/1k4K1/8 b - -|b2c3 h4h5 c3c2 h5h6 b5b4 h6h7 b4b3 h7h8q b3b2 h8h7|1198|advancedPawn,pawnEndgame,promotion,quietMove
+TLklz|8/3B4/K5p1/1P3n2/8/7k/8/8 b - -|h3h2 d7f5 g6f5 b5b6 f5f4 b6b7 f4f3 b7b8q|1198|advancedPawn,promotion
+yd0Xt|8/7p/1R1PK1p1/5r2/1P5P/4p3/5k2/8 w - -|d6d7 e3e2 d7d8q e2e1q|1198|advancedPawn,promotion,rookEndgame
+OcMzi|8/8/8/5R2/1k3P2/r1p1B1KP/8/8 w - -|h3h4 c3c2 g3f2 a3e3 f2e3 c2c1q|1199|advancedPawn,attraction,discoveredAttack,pin,promotion
+Gqp6o|3r2k1/1P3ppp/4p3/2b1B3/5P2/6K1/3p2PP/R7 b - -|d2d1q a1d1 d8d1 b7b8q|1199|advancedPawn,promotion

@@ -186,11 +186,26 @@ function gamePage(m, id) {
 // ---- rated puzzles. Your level goes up and down like on Lichess (Elo).
 let PZ; const puzzles = () => PZ ||= fetch('data/puzzles.json').then(r => r.json()).then(({ th, p }) => ({ th, p: p.map(l => { const [id, f, m, r, t] = l.split('|'); return { id, fen: f + ' 0 1', m: m.split(' '), r: +r, t: t.split(' ').map(i => th[i]) } }) })).catch(e => { PZ = null; throw e });
 Object.assign(TH, { smotheredMate: 'a smothered mate', queenEndgame: 'a queen ending', bishopEndgame: 'a bishop ending', knightEndgame: 'a knight ending', intermezzo: 'a move in between', quietMove: 'a quiet move', zugzwang: 'zugzwang', xRayAttack: 'an x-ray attack', interference: 'interference', clearance: 'clearing a line' });
-const ratedStep = th => ui => {
-  let clean; ui.html('<div class="skel"></div>');
-  puzzles().then(({ p }) => {
-    if (!ui.live()) return; const seen = new Set(LS.get('pzs') || []), pool = p.filter(x => !seen.has(x.id) && (!th || x.t.includes(th))), r = S.pz.r, near = pool.sort((a, b) => Math.abs(a.r - r) - Math.abs(b.r - r)).slice(0, 25), x = near[Math.floor(Math.random() * near.length)]; if (!x) { ui.html('<h2>You did all of these puzzles.</h2>'); return ui.info() }
-    const q = { ...x, th: th || x.t[0] }; clean = puzzle(q, `Your level ${r}`, ok => { LS.set('pzs', [...seen, x.id].slice(-1500)); const k = S.pz.n < 20 ? 40 : 20, d = Math.round(k * ((ok ? 1 : 0) - 1 / (1 + 10 ** ((x.r - r) / 400)))); S.pz = { r: Math.max(400, r + d), n: S.pz.n + 1, t: Date.now(), h: [...(S.pz.h || []), r + d].slice(-60) }; save(); return ` It was ${TH[x.t[0]] || 'a tactic'}. Your level is now <strong>${S.pz.r}</strong> (${d > 0 ? '+' : ''}${d}).` })(ui);
+// One puzzle near your level. th: theme, 'op:Name' or null for mixed. hide: do not name the theme. add: harder or easier. fix: a fixed level.
+const COMMON = ['hangingPiece', 'fork', 'pin', 'skewer', 'mateIn1', 'mateIn2', 'discoveredAttack', 'backRankMate', 'trappedPiece', 'deflection', 'attraction', 'capturingDefender', 'kingsideAttack', 'defensiveMove', 'advancedPawn', 'pawnEndgame', 'rookEndgame', 'mateIn3', 'opening', 'sacrifice', 'quietMove', 'intermezzo', 'exposedKing', 'knightEndgame'];
+async function getPuzzle(th, r) {
+  const seen = new Set(LS.get('pzs') || []), near = p => { const l = p.filter(x => !seen.has(x.id)).sort((a, b) => Math.abs(a.r - r) - Math.abs(b.r - r)).slice(0, 25); return l[Math.floor(Math.random() * l.length)] };
+  try {
+    const name = th || COMMON[Math.floor(Math.random() * COMMON.length)]; let f;
+    if (name.startsWith('op:')) f = ['op_' + name.slice(3)];
+    else { const { ix } = await J('chess'), bs = ix.th[name] || [2], want = Math.max(0, ix.bands.findIndex(([a, b]) => r < b)), d = r >= 2100 ? 6 : want; f = [`${name}-${bs.reduce((a, b) => Math.abs(b - d) < Math.abs(a - d) ? b : a)}`] }
+    const p = (await txt(`pz/${f[0]}.txt`)).trim().split('\n').map(l => { const [id, fn, m, q, t] = l.split('|'); return { id, fen: fn + ' 0 1', m: m.split(' '), r: +q, t: t.split(',') } }), x = near(p); if (x) return { ...x, th: name.startsWith('op:') ? x.t[0] : name };
+  } catch (e) { if (navigator.onLine) console.warn(e) }
+  // Offline, or everything seen: the small set that is always on the device.
+  const { p } = await puzzles(), x = near(p.filter(x => !th || x.t.includes(th))) || near(p); return x && { ...x, th: th && x.t.includes(th) ? th : x.t[0] };
+}
+const lvOf = th => S.pz.k?.[th] ?? S.pz.r;
+const rateAs = (x, ok, th) => { LS.set('pzs', [...(LS.get('pzs') || []), x.id].slice(-4000)); const r = S.pz.r, el = (a, k) => Math.max(400, Math.round(a + k * ((ok ? 1 : 0) - 1 / (1 + 10 ** ((x.r - a) / 400))))), n = el(r, S.pz.n < 20 ? 40 : 20); S.pz = { ...S.pz, r: n, n: S.pz.n + 1, t: Date.now(), h: [...(S.pz.h || []), n].slice(-60), k: { ...S.pz.k, ...(th && !th.startsWith('op:') ? { [th]: el(lvOf(th), 36) } : {}) } }; save(); return n - r };
+const ratedStep = (th, { hide, add = 0, fix } = {}) => ui => {
+  let clean; ui.html('<div class="skel"></div>'); const r = fix || Math.max(400, lvOf(th) + add);
+  getPuzzle(th, r).then(x => {
+    if (!ui.live()) return; if (!x) { ui.html('<h2>You did all of these puzzles.</h2>'); return ui.info() }
+    clean = card('p:' + x.id, puzzle(x, hide ? 'What is the best move?' : th && !th.startsWith('op:') ? '' : `Your level ${S.pz.r}`, ok => { const d = rateAs(x, ok, th); return ` ${hide || !th ? `It was ${TH[x.th] || 'a tactic'}. ` : ''}Your level is now <strong>${S.pz.r}</strong> (${d > 0 ? '+' : ''}${d}).${ok ? '' : ' This puzzle comes back in a few days.'}` }), { only: true, pay: [x.fen, x.m.join(' '), x.r, x.th] })(ui);
   }).catch(() => { if (ui.live()) { ui.html('<h2>The puzzles did not load.</h2><p>Check your internet and try again.</p>'); ui.foot([{ t: 'Close', fn: () => leave() }]) } }); return () => clean?.();
 };
 const ratedPuzzles = (th, el) => play({ k: 'chess', title: 'Puzzles', steps: Array.from({ length: 10 }, () => ratedStep(th)), from: el });

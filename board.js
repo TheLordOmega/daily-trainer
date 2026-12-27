@@ -51,10 +51,14 @@ class Board {
     if (this.sel && this.sel != s && this.go(this.sel, s)) return;
     this.sel = p && p.color == g.turn() && this.sel != s ? s : null; this.draw();
   }
+  // The pawn reaches the last row: which piece?
+  ask(a, b, c) {
+    this.sel = null; this.draw(); this.host.insertAdjacentHTML('beforeend', `<div class="prom" role="dialog" aria-label="Which piece?">${['q', 'n', 'r', 'b'].map(p => `<button data-p="${p}" aria-label="${NAMES[p]}"><span class="pc p-${c}${p}"></span></button>`).join('')}</div>`);
+    const d = $('.prom', this.host); d.onclick = e => { e.stopPropagation(); const p = e.target.closest('[data-p]')?.dataset.p; if (p) this.go(a, b, false, p); else this.draw() }; $('button', d).focus({ preventScroll: true }); return true;
+  }
   slideOf(m) { const l = [[m.from, m.to]], r = m.from[1]; if (m.flags.includes('k')) l.push(['h' + r, 'f' + r]); if (m.flags.includes('q')) l.push(['a' + r, 'd' + r]); return l }
-  go(a, b, drag) {
-    // shortcut: always promotes to a queen, add a picker if a puzzle ever needs another piece
-    const m = this.g.moves({ square: a, verbose: true }).find(m => m.to == b && (!m.promotion || m.promotion == 'q')); if (!m) return false;
+  go(a, b, drag, pr) {
+    const ms = this.g.moves({ square: a, verbose: true }).filter(m => m.to == b), m = ms.find(m => (m.promotion || '') == (pr || '')); if (!ms.length) return false; if (!m) return this.ask(a, b, ms[0].color);
     const before = this.g.fen(); this.g.move(m); sfx(m.captured ? 'take' : 'move'); this.set(this.g, [a, b], drag ? this.slideOf(m).slice(1) : this.slideOf(m)); this.onMove?.(uci(m), m, before); return true;
   }
   down(e) {
@@ -81,7 +85,7 @@ const puzzle = (p, check, end) => ui => {
   const b = new Board(host, { flip: me == 'b', onMove: async (u, m, before) => {
     b.lock = true;
     if (u == p.m[i] || g.isCheckmate()) {
-      i++; if (i >= p.m.length || g.isCheckmate()) { const x = end?.(!miss) || ''; ui.done(!miss, `${esc(m.san)} is right.${x}${miss && !end ? ' You will see this puzzle again later.' : ''}`, { title: miss && 'You found it', again: !end }); return }
+      i++; if (i >= p.m.length || g.isCheckmate()) { const x = end?.(!miss) || ''; ui.done(!miss, `${esc(m.san)} is right.${x}${miss && !end ? ' It comes back in a few days.' : ''}`, { title: miss && 'You found it', again: !end }); return }
       await wait(450); if (!ui.live()) return; b.uci(p.m[i++]); b.lock = false; ui.foot([hint()], '<b>Good, keep going</b>There is one more move to find.', 'good'); return;
     }
     const quick = think(t0) < 6; miss = true; ui.count(false); ui.foot([], '<b>Stockfish is looking…</b>', 'bad');
@@ -125,6 +129,7 @@ const playStep = (p, lv = 4) => ui => {
   const finish = (ok, t) => { over = true; b.lock = true; if (p.goal == 'free') { ui.count(ok); return ui.foot([{ t: 'Review it', ghost: 1, fn: () => { const id = addOwnGame(log, side, ok, LV[lv][0]); leave(); location.hash = 'game=' + id } }, { t: 'Finish', fn: () => ui.next() }], `<b>${ok ? 'You win' : 'Game over'}</b>${esc(t)}`, ok ? 'good' : 'bad') } if (ok) return ui.done(!help, esc(t) + (help ? ` You used ${plural(help, 'hint')}.` : ''), { again: false, title: 'You beat Stockfish' }); ui.foot([{ t: 'Skip', ghost: 1, fn: () => { ui.count(false); ui.next() } }, { t: 'Start again', fn: restart }], `<b>Not this time</b>${esc(t)}`, 'bad') };
   const ended = () => {
     if (g.isCheckmate()) return finish(g.turn() != side, g.turn() != side ? 'Checkmate.' : 'Stockfish gave checkmate.'), true;
+    if (g.isStalemate() && p.goal == 'hold') return finish(true, 'Stalemate. That is a draw, and a draw was your goal.'), true;
     if (g.isStalemate()) return finish(false, 'Stalemate. The king had no legal move, so the game is a draw. Before you move, check that a lone king still has a square.'), true;
     if (g.isDraw() || g.isThreefoldRepetition()) return finish(p.goal == 'hold', 'The game is a draw.'), true;
   };
@@ -138,8 +143,8 @@ const playStep = (p, lv = 4) => ui => {
     if (p.goal == 'promote' && g.board().flat().some(x => x?.type == 'q' && x.color == side) && s > 500) return finish(true, 'Your pawn became a queen.');
     if (p.goal == 'win' && n >= 8 && s >= 900) return finish(true, 'Stockfish gives up. You kept the win.');
     if (p.goal == 'win' && s < 60) return finish(false, 'The win is gone. Trade pieces and keep your king safe this time.');
-    if (p.goal == 'hold') { if (s < -400) return finish(false, 'Stockfish is winning now. Remember: Nc6, g6, Nf6.'); if (n >= 10) return finish(true, 'You are safe after the queen attack.') }
-    if (p.goal == 'promote' && s < 60) return finish(false, 'Now it is a draw. Bring your king in front of the pawn first.');
+    if (p.goal == 'hold') { if (s < -400) return finish(false, 'Stockfish is winning now. Press Start again and look for the safe squares.'); if (n >= 10) return finish(true, 'You held for 10 moves.') }
+    if (p.goal == 'promote' && s < 60) return finish(false, 'Now it is a draw. Start again and count the king moves first.');
   };
   const b = new Board(host, { flip: side == 'b', onMove: u => { n++; log.push(u); hist.push(g.fen()); ui.foot([]); reply() } });
   const load = () => { over = false; g.load(hist.at(-1)); b.set(g); b.lock = false; ui.foot([]) };

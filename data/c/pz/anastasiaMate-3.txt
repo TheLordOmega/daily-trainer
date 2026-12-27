@@ -1,0 +1,420 @@
+M1fi7|rnb2r1k/pp2NppQ/5p2/8/1P1P4/q3P3/P4PPb/R3KBNR b KQ -|h8h7 h1h2 c8h3 h2h3|1200|anastasiaMate,hangingPiece,mateIn2
+3zpXk|r4r1k/1p2Nppp/p2pb3/2b5/4R2R/1P6/1P3PPP/2B3K1 b - -|d6d5 h4h7 h8h7 e4h4|1200|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+5nhkf|1k3r2/p1p5/2p5/8/3P4/1P4n1/P5P1/R1B3K1 w - -|c1a3 g3e2 g1h2 f8h8|1201|anastasiaMate,mateIn2
+FhERj|r4rk1/pp2N1pp/3p4/2p5/3npP2/3P4/q4PK1/1R5Q b - -|g8h8 h1h7 h8h7 b1h1|1202|anastasiaMate,attraction,mateIn2,sacrifice
+dERSn|1r4k1/p3Npp1/6b1/8/6P1/3r1BK1/PP1R4/8 b - -|g8h7 d2h2 g6h5 h2h5|1203|anastasiaMate,mateIn2
+0emW8|r1b2rk1/1p3ppp/p7/3Np3/6P1/4P3/PPP3P1/2KR3R b - -|c8g4 d5e7 g8h8 h1h7 h8h7 d1h1 g4h5 h1h5|1203|anastasiaMate,attraction,mateIn4,sacrifice
+C5J3m|r7/4Nppk/4pn2/3p2Q1/2p5/1p6/1P2KP1P/1R5q b - -|h1b1 g5h4 f6h5 h4h5|1203|anastasiaMate,mateIn2
+ASzDv|r4r1k/ppp1Nppp/3p4/8/2PbP3/R6R/5PPP/6K1 b - -|c7c6 h3h7 h8h7 a3h3|1204|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+IWvBB|r4r1k/2p1NppR/8/p3q3/1p6/5Q2/P4PPP/5RK1 b - -|h8h7 f3h3 e5h5 h3h5|1205|anastasiaMate,mateIn2
+VjmzB|1rb2rk1/2p2ppp/p7/1p1N4/5PP1/P3P3/1P3KP1/3R3R b - -|c8g4 d5e7 g8h8 h1h7 h8h7 d1h1 g4h3 h1h3|1209|anastasiaMate,attraction,mateIn4,sacrifice
+kSuGn|r4rk1/3p1pp1/1qb4p/2p1PNR1/p1P5/1N6/PP4PP/R2Q3K b - -|h6g5 f5e7 g8h7 d1h5|1210|anastasiaMate,kingsideAttack,mateIn2
+tC1JH|r1b2r1k/pp2Nppp/4p3/3p4/8/2qP3R/P3QKP1/R7 b - -|c3a1 h3h7 h8h7 e2h5|1211|anastasiaMate,attraction,mateIn2,sacrifice
+sMyn0|1r4k1/2p1Nppp/8/p1p1P3/P1P5/K2n2q1/8/5R1R b - -|g8h8 h1h7 h8h7 f1h1 g3h2 h1h2|1211|anastasiaMate,attraction,mateIn3,sacrifice
+HC9sl|3r3k/5Qp1/8/8/8/3Pq3/4nRR1/1r3BK1 w - -|g1h2 e3h6 f7h5 h6h5|1213|anastasiaMate,mateIn2
+ra7X8|R1b5/5pkp/6p1/1pQ5/4r2q/8/1P2nPPP/5R1K w - -|a8c8 h4h2 h1h2 e4h4|1213|anastasiaMate,attraction,mateIn2,sacrifice
+zYM90|r4r1k/p1pbNppp/p3p3/3p1P1Q/q2P4/PR6/2P2PPP/5RK1 b - -|a4d4 h5h7 h8h7 b3h3 d4h4 h3h4|1213|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+VeSbq|5r1k/pp2Nppp/8/8/3bQP2/P5K1/2P3R1/3q4 b - -|d4f6 e4h7 h8h7 g2h2 f6h4 h2h4 d1h5 h4h5|1214|anastasiaMate,attraction,mateIn4,sacrifice
+KRGiN|r4rk1/1bqn1pp1/pp6/2pn1NP1/3p4/P2P3N/BPP2K1b/R1BQ1R2 b - -|d5e3 f5e7 g8h7 d1h5|1214|anastasiaMate,kingsideAttack,mateIn2
+ZbwMH|5rk1/R4pp1/8/4RN1p/4nrPK/7P/8/8 b - -|h5g4 f5e7 g8h7 e5h5|1214|anastasiaMate,mateIn2
+BncVx|5k2/5r2/3P4/1p4Q1/1P2Pn2/2P5/6P1/6K1 w - -|d6d7 f4e2 g1h2 f7h7 g5h4 h7h4|1215|anastasiaMate,mateIn3
+yOPwT|r1b2rk1/1p2N1pp/8/5p2/p2Pn2R/8/PPP5/2K1R3 b - -|g8h8 h4h7 h8h7 e1h1|1215|anastasiaMate,attraction,mateIn2,sacrifice
+IejX9|3r1rk1/pp1b1ppp/8/2pN4/1q2PP2/5KP1/PPP1B3/3R3R b - -|b4b2 d5e7 g8h8 h1h7 h8h7 d1h1 d7h3 h1h3|1215|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+5QNDN|r4r1k/pp2Nppp/4p3/2P1R2Q/8/3P2qP/PPn3B1/R5K1 b - -|c2a1 h5h7 h8h7 e5h5|1216|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+nS40L|8/8/2N1p3/3p1kp1/4n3/5R2/6KP/r7 b - -|f5g4 c6e5 g4h5 f3h3|1216|anastasiaMate,mateIn2
+1yWyR|2r5/8/1R6/7p/1P2N1k1/P1K2n2/5r1P/7R w - -|c3b3 f3d4 b3a4 c8a8 b6a6 a8a6|1216|anastasiaMate,mateIn3
+GPyth|r3k2r/1p1q4/p2p1Rp1/2pNp1Q1/4P3/3P4/PP2n1PP/1R4K1 w kq -|g1h1 h8h2 h1h2 d7h7 g5h6 h7h6|1216|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+eDKR4|1r3rk1/pp3ppp/3pb1n1/3N4/4P3/3BK3/PPP3PR/5R2 b - -|g6e5 d5e7 g8h8 h2h7 h8h7 f1h1 e6h3 h1h3|1217|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+TAOxY|8/2Q4k/4Nbp1/8/8/8/5PK1/q7 b - -|h7h6 c7h2 f6h4 h2h4|1217|anastasiaMate,mateIn2
+8F3LR|5krr/ppp2p2/1b1p4/4p3/1PB1P1b1/P1PP4/3QnPPP/R4R1K w - -|d3d4 h8h2 h1h2 g8h8 d2h6 h8h6|1218|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+GYBjI|r5k1/4r1p1/6P1/7R/1N2pp2/7P/PPPn4/K1R5 w - -|b4d5 a8a2 a1a2 e7a7|1220|anastasiaMate,attraction,mateIn2,sacrifice
+qsuv1|r3r2k/p3Nppp/3p4/8/4Q3/8/PPPn4/2K3RR b - -|d2e4 h1h7 h8h7 g1h1|1222|anastasiaMate,attraction,mateIn2,sacrifice
+91slC|8/p2r1r1p/4N1nk/1pR5/2pP4/P3P1N1/1P2K3/8 b - -|a7a6 c5h5|1222|anastasiaMate,mateIn1
+dD5Ns|4r1k1/pQ3ppp/3qr3/2p5/P2p1n2/3P2N1/1PP2PPP/R4RK1 w - -|g3e4 f4e2 g1h1 d6h2 h1h2 e6h6|1225|anastasiaMate,attraction,discoveredAttack,kingsideAttack,mateIn3,sacrifice
+5HXBP|2kr4/ppp2p2/6p1/5R2/3PN3/1P2n1Pq/PB5K/R7 w - -|h2h3 d8h8 f5h5 h8h5|1225|anastasiaMate,mateIn2
+IVm7n|r1b2rk1/pp3pp1/3p4/2pNp2p/2B1P3/3P1P2/PP1BK2n/7R b - -|h2f3 d5e7 g8h7 h1h5|1228|anastasiaMate,kingsideAttack,mateIn2
+SoxzD|r1bq4/ppp2k2/3p1N2/7N/4r1pP/8/PPP1n1P1/R2Q1RK1 w - -|g1h2 g4g3 h5g3 e4h4|1228|anastasiaMate,discoveredAttack,mateIn2
+J0B9u|r4r2/1bq1Nppk/p4Rp1/4b3/2B1p1Q1/1Pp1B3/P1P4P/R3K3 b Q -|e5f6 g4h3 f6h4 h3h4|1229|anastasiaMate,mateIn2
+vvLAx|r4rk1/1b3ppp/p7/1p1NPR2/4P2q/7R/P5PP/3Q2K1 b - -|h4e4 d5e7 g8h8 h3h7 h8h7 d1h5|1229|anastasiaMate,attraction,mateIn3,sacrifice
+IQV3q|8/p3N1pk/3q1p2/3b4/6P1/1Pr2P2/P4Q2/4R1K1 b - -|c3f3 f2h4|1230|anastasiaMate,mateIn1
+fPKTD|r4rk1/1pp2ppp/2B1b3/p2N4/1P2P3/P4NP1/2P2bP1/2KR3R b - -|b7c6 d5e7 g8h8 h1h7 h8h7 d1h1 e6h3 h1h3|1230|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+aL3e5|r2q1r1k/pp2Nppp/8/7Q/B2nR3/2p4P/PbP2PP1/1R4K1 b - -|d4e6 h5h7 h8h7 e4h4|1230|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+BeoZE|r4rk1/pppb1ppp/3p1q2/3N1P2/4P2R/3P4/PPP1KQ2/8 b - -|f6b2 d5e7 g8h8 h4h7 h8h7 f2h4|1231|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+srXxF|r4r1k/pq1nNppp/1p1P4/2p4R/8/6P1/PP3P1P/R2Q2K1 b - -|a8d8 h5h7 h8h7 d1h5|1232|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+HkpaW|3q4/4kpp1/2pNpb2/2P5/P2P3r/2n1PQ2/1r3PPP/R4RK1 w - -|f3c6 c3e2 g1h1 h4h2 h1h2 d8h8|1232|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+6d7zB|6k1/5p2/p6p/Np1r3r/8/2P5/PP2nPPP/R4R1K w - -|f1e1 h5h2 h1h2 d5h5|1234|anastasiaMate,attraction,mateIn2,sacrifice
+WWl5T|r4r1k/p3Nppp/8/4Pp2/q2Pb3/2Q4R/P5PP/R5K1 b - -|a4d7 h3h7 h8h7 c3h3|1235|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+XAHqi|8/1p6/2pkp1Q1/p7/3q4/1P2n1P1/P4RKP/8 w - -|g2h3 d4h8 g6h5 h8h5|1236|anastasiaMate,mateIn2
+8zlCU|r2q1r1k/ppp1Nppp/8/2P5/7R/4R2P/Pb1p1PP1/3Q2K1 b - -|b2c1 h4h7 h8h7 d1h5|1236|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+GIvQN|r3nrk1/ppp1Nppp/8/4pP2/8/8/PPP2P2/2KR3R b - -|g8h8 h1h7 h8h7 d1h1|1237|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+isUUu|r6r/pp3pk1/6p1/3Q2q1/1b6/8/PP2nPPP/R1B2R1K w - -|c1g5 h8h2 h1h2 a8h8 g5h6 h8h6 d5h5 h6h5|1238|anastasiaMate,attraction,mateIn4,sacrifice
+79sHE|r1r4k/1p2Nppp/8/3Pp3/PB2n3/3B1q2/1K6/R6R b - -|f3d3 h1h7 h8h7 a1h1 d3h3 h1h3|1239|anastasiaMate,attraction,mateIn3,sacrifice
+p17bC|r4rk1/p4ppp/2Nn4/3pp3/8/1PP2PP1/P3K3/R6R b - -|e5e4 c6e7 g8h8 h1h7 h8h7 a1h1|1239|anastasiaMate,attraction,mateIn3,sacrifice
+6L6eG|5r1k/pp2N1pp/3p4/4p3/2r1P2R/8/PP6/1K4R1 b - -|f8f2 h4h7 h8h7 g1h1 f2h2 h1h2|1239|anastasiaMate,attraction,mateIn3,sacrifice
+whiEc|r1b2r1k/4Nppp/p3p3/3p4/2q5/2b1P1P1/P4PP1/R2Q2KR b - -|c3a1 h1h7 h8h7 d1h5|1239|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+rqmug|6k1/pp3pp1/7p/3p3q/4r3/P7/1P2nPPP/R2R1Q1K w - -|b2b4 h5h2 h1h2 e4h4|1242|anastasiaMate,attraction,mateIn2,sacrifice
+DOK8R|r2r3k/1b2N1pp/p4p2/1pp1p3/8/4R2R/PPP4P/2K5 b - -|d8d7 h3h7 h8h7 e3h3|1242|anastasiaMate,attraction,mateIn2,sacrifice
+SJvQz|7k/R6B/8/3p1Np1/3P4/1P4n1/4nPP1/2r4K w - -|h1h2 c1h1|1242|anastasiaMate,mateIn1
+Sa1Ao|r4r1k/1p2Nppp/2p1p3/p7/1nPP4/4P1P1/1P2KPP1/2R4R b - -|f8e8 h1h7 h8h7 c1h1|1242|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+O0YLu|r7/1pR1R1pr/p4pk1/6p1/4N3/P7/1PP1nPPP/6K1 w - -|g1h1 h7h2 h1h2 a8h8|1243|anastasiaMate,attraction,mateIn2,sacrifice
+BSviz|4r1k1/4Npp1/p2Q2b1/2p5/P1q1p1P1/8/5PK1/8 b - -|g8h7 d6h2 g6h5 h2h5|1243|anastasiaMate,mateIn2
+gZeDy|r2q3k/1pp2p2/p2p2Q1/8/3n3r/1B6/PP3PPP/R4RK1 w - -|b3f7 d4e2 g1h1 h4h2 h1h2 d8h4|1244|anastasiaMate,attraction,mateIn3,sacrifice
+e9MZp|r6r/pp1k4/3p1b2/4pN2/3nP3/8/PP3PPP/RN2K2R w KQ -|e1g1 d4e2 g1h1 h8h2 h1h2 a8h8 f5h4 h8h4|1245|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+n5djn|r4rk1/1pqn1pp1/2p5/p1nppNQ1/P3P3/3P3P/RPP2PP1/4R1K1 b - -|c5e6 f5e7 g8h7 g5h4|1245|anastasiaMate,kingsideAttack,mateIn2
+QDyKL|2rq3r/4kp2/Q2p4/3Pp3/1PP1N3/8/P3n1PP/3R1RK1 w - -|g1h1 h8h2 h1h2 d8h8|1246|anastasiaMate,attraction,mateIn2,sacrifice
+feSh8|r1b2rk1/ppp1Nppp/3p4/4pP1R/1Pn1P3/3P2q1/P1P3P1/R2Q3K b - -|g8h8 h5h7 h8h7 d1h5|1246|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+B4VO4|r4r1k/pp2Nppp/4p3/2np4/Q2K4/P3P1q1/1P2B1P1/1R5R b - -|c5a4 h1h7 h8h7 b1h1 g3h2 h1h2|1246|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+fueb0|2r2rk1/1p3pp1/p2p4/2pNq3/2P1P3/1P3QPp/P6P/5R1K b - -|e5b2 d5e7 g8h7 f3h5|1247|anastasiaMate,fork,mateIn2
+kZFnI|r3r2k/2p1Nppp/pb1q4/1p6/4QB2/P2P2K1/NPP3P1/R7 b - -|d6c5 e4h7 h8h7 a1h1 c5h5 h1h5|1248|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+4h34t|2r2rk1/1pq2pp1/p2p4/4nN2/2B1n3/4B2P/P1P1Q1P1/R4R1K b - -|c7c4 f5e7 g8h7 e2h5|1249|anastasiaMate,fork,mateIn2
+BPSxW|5rk1/b1p1N1pp/pp1p4/3P4/2P2Pq1/1P1r2P1/PB4K1/R6R b - -|g8h8 h1h7 h8h7 a1h1 g4h5 h1h5|1249|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+euALy|r4r1k/bp2Nppb/3p4/1Pq1p1n1/2P1P1P1/1B1P1Q2/3B1PK1/R6R b - -|g5f3 h1h7 h8h7 a1h1 f3h4 h1h4|1250|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+m2mcl|1r3r2/bp6/p1pk4/P3N3/3PBnp1/8/1P1N1PP1/R4RK1 w - -|e5g4 f4e2 g1h1 f8h8 g4h2 h8h2 h1h2 b8h8 e4h7 h8h7|1250|anastasiaMate,attraction,sacrifice
+TW0xx|r4rk1/ppp2ppp/3p4/3Np3/2BnP1q1/3P4/PPP3P1/1K1R3R b - -|c7c6 d5e7 g8h8 h1h7 h8h7 d1h1 g4h5 h1h5|1250|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+f9wKg|r4r1k/pbp1Nppp/1p1n4/3P4/2B2P2/q1PR3Q/P5PP/R5K1 b - -|d6c4 h3h7 h8h7 d3h3|1250|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+lpJcG|1r5r/pN1R1p2/5bk1/4pNp1/2P1Pnp1/1P6/P4PPP/5RK1 w - -|f5d6 f4e2 g1h1 h8h2 h1h2 b8h8|1252|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+pPWaQ|5rk1/5ppp/2N1p3/Pq1p4/3P4/1nR4R/1P2PPB1/4K3 b - -|b3a5 c6e7 g8h8 h3h7 h8h7 c3h3|1252|anastasiaMate,attraction,mateIn3,sacrifice
+vHJI0|2k4r/1b1r4/2pB1Q2/1p2P3/p1pP4/2P5/4n1PP/R5K1 w - -|g1h1 h8h2 h1h2 d7h7 f6h6 h7h6|1252|anastasiaMate,attraction,mateIn3,sacrifice
+MoraT|7r/1b2q1k1/p3N1p1/3p2b1/1p2pQB1/n7/P1P3P1/2K2R2 b - -|g7h6 f1h1|1255|anastasiaMate,mateIn1
+m633e|r4r1k/2p1Nppp/8/8/1p1PR2R/1b5P/P4PP1/6K1 b - -|b3c2 h4h7 h8h7 e4h4|1255|anastasiaMate,attraction,mateIn2,sacrifice
+Fw8KU|Q7/5Rpk/1p2p2p/8/6n1/BP4P1/P4nKP/3q4 w - -|f7f2 g4e3 g2h3 d1h5|1256|anastasiaMate,mateIn2
+hsMYl|1r3rk1/4Nppp/p2pb3/8/2pnP2R/3B4/Pq4PP/R2Q3K b - -|g8h8 h4h7 h8h7 d1h5|1257|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+DYdr5|r4r1k/pp2Nppp/2pp4/8/P1B1P3/1P1P1K2/7q/R6R b - -|h2b2 h1h7 h8h7 a1h1 b2h2 h1h2|1260|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+3Cc26|8/1pp5/2n1k3/1K4B1/1p2P2P/P7/2r5/4R3 w - -|a3b4 c6d4 b5a4 c2a2|1261|anastasiaMate,mateIn2
+1AHnd|r1b2rk1/ppp2pp1/3p4/2bNp1qn/3nP3/1B1Q4/PPPP1PP1/R1B1K2R b KQ -|g5g2 d5e7 g8h7 h1h5|1261|anastasiaMate,kingsideAttack,mateIn2
+cHGvc|8/5R2/8/8/2K1N1pk/8/1r4rp/8 b - -|g2f2 f7h7|1261|anastasiaMate,mateIn1
+CSinT|5rk1/1p2N1p1/p7/4R1p1/1P1R3b/P6K/5r1P/8 b - -|g8h7 d4h4 g5h4 e5h5|1262|anastasiaMate,mateIn2,sacrifice
+h0DOt|r4rk1/pp1b1ppp/8/2pNN3/3p2n1/6P1/PPPB1PP1/2K2R1R b - -|g4e5 d5e7 g8h8 h1h7 h8h7 f1h1 d7h3 h1h3|1262|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+Ee7Gf|2R1Rbk1/5p1p/6p1/8/1P1P4/P4N2/4nPP1/2q2NK1 w - -|g1h2 c1h6 f3h4 h6h4|1263|anastasiaMate,mateIn2
+JHymz|5r2/pp1rN1pk/5p2/2q1p3/b4n2/P2B2Q1/5PPP/R3R1K1 b - -|d7d3 g3h4 f4h5 h4h5|1265|anastasiaMate,mateIn2
+lRngn|r3r2k/4N1pp/5p2/pq1p1P1Q/3P4/2n1R3/7P/5RK1 b - -|c3e4 h5h7 h8h7 e3h3|1266|anastasiaMate,attraction,mateIn2,sacrifice
+m8lGJ|1k4rr/ppp1b3/4Q3/8/4q3/P1P5/1P2nPPN/R4R1K w - -|e6e4 h8h2 h1h2 g8h8 e4h4 h8h4|1266|anastasiaMate,attraction,mateIn3,sacrifice
+AGJtg|1n3rk1/r4ppp/3p4/pp1BpN2/4P1P1/3q4/PP3K2/4R2R b - -|b8d7 f5e7 g8h8 h1h7 h8h7 e1h1 d3h3 h1h3|1266|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+R6Fxt|4rr1k/pB2Nppp/3p4/1bnP4/8/4R2R/P4PPP/6K1 b - -|c5b7 h3h7 h8h7 e3h3|1266|anastasiaMate,attraction,mateIn2,sacrifice
+9A49R|r4r1k/4Nppp/1qp1bn2/1p2R3/1Pp2B2/P4K1P/2Q3P1/3R4 b - -|f6d5 c2h7 h8h7 e5h5|1267|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+Jsiaa|r4rk1/p1p2ppp/1pN1pn2/8/2PP4/6P1/PP3PP1/2KR3R b - -|f6e4 c6e7 g8h8 h1h7 h8h7 d1h1|1267|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+LcijS|4rr1k/1b2Nppp/p7/1p6/8/4R2Q/Pq3PPP/4R1K1 b - -|e8d8 h3h7 h8h7 e3h3|1268|anastasiaMate,attraction,mateIn2,sacrifice
+2aVer|r1b2rk1/ppp2ppp/3p4/3Np3/2P5/4P3/PPP2KP1/R6R b - -|c7c6 d5e7 g8h8 h1h7 h8h7 a1h1 c8h3 h1h3|1268|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+Nw0ZG|r3r2k/p3NqpQ/5pb1/3p4/8/2P1R2R/PP3PPP/6K1 b - -|g6h7 h3h7 h8h7 e3h3 f7h5 h3h5|1269|anastasiaMate,attraction,mateIn3,sacrifice
+lmcRD|r4r1k/p1qbN1pp/1p2p3/1P1p4/7Q/P1bR4/2P2PPP/5RK1 b - -|c3f6 h4h7 h8h7 d3h3 f6h4 h3h4|1269|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+jRvRE|r4r1k/ppqnNppp/2p2b2/8/N1P1QP2/P4R2/1P4P1/R6K b - -|a8e8 e4h7 h8h7 f3h3 f6h4 h3h4|1269|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+otwe8|4r2r/pp1k2p1/2pp2p1/4p3/1PP1Pn1B/P2P1P2/3N2PP/R3NRK1 w - -|h4f2 f4e2 g1h1 h8h2 h1h2 e8h8 f2h4 h8h4|1270|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+FiVTg|4r3/3k1pQ1/p3r2p/4P2P/3p2R1/1p3q2/1B2nP1K/1B1R4 w - -|g4g2 f3h5|1270|anastasiaMate,mateIn1
+PXyvo|r4r2/pp2Nppk/2pp4/8/4P1b1/3B1NP1/PqPK1PP1/7R b - -|g4h5 h1h5|1271|anastasiaMate,hangingPiece,mateIn1
+To63b|r4rk1/pp2Npp1/8/2p1p1p1/4P1Q1/2Pq4/PP4P1/R5K1 b - -|g8h7 g4h5|1271|anastasiaMate,mateIn1
+Wg0lE|r6r/1pp2kN1/1p1p4/4p3/4P3/3P4/PPP1nPPP/R4R1K w - -|g7f5 h8h2 h1h2 a8h8 f5h4 h8h4|1271|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+RVirc|6k1/pp2q1pp/4P3/5rQ1/3pN2r/3P4/PP2nPPP/R4R1K w - -|g5e7 h4h2 h1h2 f5h5 e7h4 h5h4|1272|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+GyHe3|r5k1/ppp2ppp/4r3/2PN4/1P5q/P7/1Q2nPPP/3R1R1K w - -|d5e3 h4h2 h1h2 e6h6|1273|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+R8ugM|1k1r2r1/pppN4/4p2p/3p1pp1/Q2R4/1KP2P2/PP3qPP/8 b - -|b8a8 a4a7 a8a7 d4a4|1273|anastasiaMate,attraction,mateIn2,queensideAttack,sacrifice
+8AUcY|2k3rr/pp3Q2/1q2p3/4P1N1/P2pb3/1P6/2P1nPPP/R4R1K w - -|g5e4 h8h2 h1h2 g8h8 f7h7 h8h7|1274|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+hgeg5|5rk1/p4ppp/1p6/3pPN2/qP6/P3R2R/r6P/4N1K1 b - -|d5d4 f5e7 g8h8 h3h7 h8h7 e3h3|1274|anastasiaMate,attraction,mateIn3,sacrifice
+CuJIN|r5k1/5ppp/4q3/1pR5/3P1P2/4n1PK/3R3P/4Q3 w - -|f4f5 e6h6|1274|anastasiaMate,mateIn1
+gSqlE|r4rk1/1p2Nppp/p2pb3/2q1n2Q/4PR2/3B3P/PPP3P1/R6K b - -|g8h8 h5h7 h8h7 f4h4|1275|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+x1YVi|8/p6p/3pN1pk/3Q4/4p3/6q1/P7/5K2 b - -|e4e3 d5h1 g3h2 h1h2|1275|anastasiaMate,mateIn2
+3m9C5|7r/5Rp1/1k4p1/1p1r4/3np3/3B4/1PP2PPP/5RK1 w - -|d3e4 d4e2 g1h1 h8h2 h1h2 d5h5|1275|anastasiaMate,attraction,mateIn3,sacrifice
+Gab2s|rn3rk1/pp3ppp/8/2pNp3/8/5q2/PPP1BP2/1K1R3R b - -|f3f2 d5e7 g8h8 h1h7 h8h7 d1h1 f2h2 h1h2|1275|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+9hJCT|6r1/8/4R3/2kp4/4nRpK/8/8/8 w - -|f4g4 g8h8 e6h6 h8h6|1275|anastasiaMate,mateIn2
+54ZXN|r2r3k/pp2Nppp/1b1qb3/8/4R2Q/6PP/P5BK/5R2 b - -|d8d7 h4h7 h8h7 e4h4|1275|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+CDjE9|r4rk1/4Nppp/p2p4/1pp5/4PPq1/P2P4/1PPK4/R6Q b - -|g8h8 h1h7 h8h7 a1h1 g4h5 h1h5|1276|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+UPEjN|r4r1k/p1p1Nppp/1p2p3/8/5qQ1/2P5/PP3P2/1K1R3R b - -|f4g4 h1h7 h8h7 d1h1 g4h3 h1h3|1277|anastasiaMate,attraction,mateIn3,sacrifice
+Dnuog|5rk1/3b1ppp/1q6/p2pPN2/1pr3P1/3Q4/PPP5/1K1R2R1 b - -|d7e6 f5e7 g8h8 d3h7 h8h7 g1h1|1278|anastasiaMate,attraction,discoveredAttack,kingsideAttack,mateIn3,sacrifice
+h7qYX|r4rk1/pppn1ppp/3p4/5N2/q3P3/P2Q3R/2P2PPP/R6K b - -|d7e5 f5e7 g8h8 h3h7 h8h7 d3h3|1279|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+jjjjE|1r3r1k/pp2Nppp/3pb3/8/3PP3/4P3/PP6/2KR3R b - -|f8e8 h1h7 h8h7 d1h1 e6h3 h1h3|1280|anastasiaMate,attraction,mateIn3,sacrifice
+FgOo3|r1b2rk1/ppp2ppp/3p4/2bNp2R/2B1P3/3PP1q1/PPP3P1/R2Q1K2 b - -|c7c6 d5e7 g8h8 h5h7 h8h7 d1h5|1280|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+UFAeE|8/p5r1/5r1k/1p2Nbpp/1P1P1p2/P1P2P2/1K5R/6R1 b - -|f6e6 h2h5 h6h5 g1h1 f5h3 h1h3|1282|anastasiaMate,attraction,mateIn3,sacrifice
+qRYeG|3r1rk1/pp4pp/1b1p2b1/3Np3/1P6/2P2PP1/P3K1P1/3R3R b - -|g6f7 d5e7 g8h8 h1h7 h8h7 d1h1 f7h5 h1h5|1282|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+BOV3p|5rk1/4N1pp/2pq1P2/1p3R2/p2Pr3/2P1P2R/P6P/6K1 b - -|g8h8 h3h7 h8h7 f5h5|1283|anastasiaMate,attraction,mateIn2,sacrifice
+4cX6i|5k2/7p/2P2p2/3Q2p1/3n1r2/6K1/P4PP1/8 w - -|c6c7 d4e2 g3h2 f4h4|1283|anastasiaMate,mateIn2
+TFZAp|2kr4/Bp3ppp/3pr3/Q1P1q3/8/5P2/P3n1PP/R4R1K w - -|a7b6 e5h2 h1h2 e6h6|1283|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+wHy0k|2rr3k/p3Nppp/8/1p5R/2PpP3/1Pb5/P3K1P1/2R5 b - -|c8c7 h5h7 h8h7 c1h1|1284|anastasiaMate,attraction,mateIn2,sacrifice
+m2GYj|1r6/1b1Q4/pk2p3/2p1q3/P1P5/1B3P2/2P1n1PP/3R1RK1 w - -|g1h1 e5h2 h1h2 b8h8 d7h7 h8h7|1284|anastasiaMate,attraction,mateIn3,sacrifice
+fN2Qo|4r3/p4k2/1p6/2p2pp1/2Pn4/1P2N1K1/P4PP1/5R2 w - -|e3d5 d4e2 g3h2 e8h8|1284|anastasiaMate,mateIn2
+Bpvnk|4r2r/2pk4/p2p2p1/1p2p1B1/3nP3/3P4/PPP2PPP/RN3RK1 w - -|b1a3 d4e2 g1h1 h8h2 h1h2 e8h8 g5h4 h8h4|1285|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+A4rel|5r1k/1Q2Nppp/p7/4p3/P2q2P1/1r6/6K1/5R1R b - -|b3b7 h1h7 h8h7 f1h1|1285|anastasiaMate,attraction,mateIn2,sacrifice
+XnKGM|2r3k1/pQ4pp/4br2/7q/3nB3/1P2N3/P4PPP/R4RK1 w - -|e4d5 d4e2 g1h1 h5h2 h1h2 f6h6|1285|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+PlWYq|5r1r/pppk2p1/1b4p1/4p3/4N3/3PB3/PP2nPPP/1R3R1K w - -|b1e1 h8h2 h1h2 f8h8 e3h6 h8h6|1286|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+A6elA|r3nr1k/pQ2N1pR/5p2/4P3/1p1p1B2/1P4P1/1PP1q3/2K5 b - -|h8h7 b7h1 e2h5 h1h5|1287|anastasiaMate,fork,mateIn2
+8n90V|r3r2k/pp2Nbpp/3B1p2/8/7R/3R4/1bP2PPP/6K1 b - -|b2e5 h4h7 h8h7 d3h3 f7h5 h3h5|1287|anastasiaMate,attraction,mateIn3,sacrifice
+FcRoy|5rk1/pQ3ppp/4r3/8/3PBq2/8/PP2nPPP/3R1R1K w - -|e4f3 f4h2 h1h2 e6h6 f3h5 h6h5|1288|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+3Dgtw|r4rk1/5ppp/2N1p3/3pR2R/8/p1P2NK1/q5PP/8 b - -|a2c4 c6e7 g8h8 h5h7 h8h7 e5h5|1288|anastasiaMate,attraction,mateIn3,sacrifice
+baHkd|r2q1rk1/pp2Nppp/3p1p2/8/P4P2/1P2R3/2Q3PP/3b2K1 b - -|g8h8 c2h7 h8h7 e3h3 d1h5 h3h5|1289|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+av51S|5q1k/1Q5p/2N1p1p1/1p1nP3/p5B1/6P1/PP4KP/8 w - -|c6d4 d5e3 g2h3 f8h6 g4h5 h6h5|1290|anastasiaMate,fork,mateIn3
+W6ypj|1r5k/4Nppp/2n5/8/3qp3/3b4/PP5Q/K2R4 b - -|b8a8 h2h7 h8h7 d1h1|1290|anastasiaMate,attraction,mateIn2,sacrifice
+BYd9L|rn3rk1/ppp2ppp/8/3N4/3bP1b1/3P2P1/PPP1B1P1/2KR3R b - -|g4e2 d5e7 g8h8 h1h7 h8h7 d1h1 e2h5 h1h5|1290|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+cABzk|8/4p2p/6p1/P1N3k1/5R2/2b3P1/r4P2/6K1 b - -|c3a5 c5e6 g5h6 f4h4|1290|anastasiaMate,mateIn2
+TBimh|8/5R1p/4N1pk/6N1/5P2/p7/6Kn/r3b3 b - -|a1a2 g2h3 h2f1 f7h7|1291|anastasiaMate,defensiveMove,mateIn2
+GEzVD|r4rk1/2p2ppp/1pN1p1q1/p3P3/8/3PpNP1/P1P3K1/R6R b - -|g6g4 c6e7 g8h8 h1h7 h8h7 a1h1 g4h5 h1h5|1291|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+93Xwx|4r2k/6Rp/p7/3p1N2/3bn1PK/5Q1P/3q4/1R6 w - -|f5d4 d2h6|1292|anastasiaMate,mateIn1
+VrSKF|r6r/3k4/1pR5/3Pp3/1PP5/5P2/1P2n1PP/3R3K w - -|c6b6 h8h2 h1h2 a8h8 b6h6 h8h6|1293|anastasiaMate,attraction,mateIn3,sacrifice
+Pyi9n|6k1/5pb1/4p1p1/2p1P1Pp/K1Bn1P1P/1P3q2/R2Q4/8 w - -|b3b4 f3a8 c4a6 a8a6|1293|anastasiaMate,mateIn2
+LRLoU|4r3/1p3pk1/1p1q2p1/3b2B1/8/8/PP2nPPP/R2Q1R1K w - -|g5e3 d6h2 h1h2 e8h8 e3h6 h8h6|1293|anastasiaMate,attraction,mateIn3,sacrifice
+SQHFX|3q1r1k/3bNppp/3p4/r3n3/1p1pPR1Q/1P1P2PP/2PR2BK/8 b - -|f7f6 h4h7 h8h7 f4h4|1294|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+yzHRG|5r1k/p3Nppp/4b3/8/1R2Q3/7P/q2r1PP1/4R1K1 b - -|d2f2 e4h7 h8h7 b4h4|1294|anastasiaMate,attraction,mateIn2,sacrifice
+96PvW|3rr2k/pp2Nppp/3n4/bP1PR3/7R/P4NP1/6KP/8 b - -|f7f6 h4h7 h8h7 e5h5|1294|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+Mbj0u|3r1rk1/p1p2pp1/2N5/7p/8/2P2QPb/qP3P1P/3RR1K1 b - -|d8d1 c6e7 g8h7 f3h5|1294|anastasiaMate,mateIn2
+l41VA|r4rk1/ppp2ppp/3p4/3Nn3/4P3/1P2BnP1/P1P5/2KR3R b - -|c7c6 d5e7 g8h8 h1h7 h8h7 d1h1 f3h2 h1h2|1295|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+bJE3A|r4rk1/pp3bpp/1q3p2/4nN2/4Q3/4R3/PP3PPP/R5K1 b - -|b6b2 f5e7 g8h8 e4h7 h8h7 e3h3 f7h5 h3h5|1295|anastasiaMate,attraction,discoveredAttack,kingsideAttack,mateIn4,sacrifice
+2OEVw|r6q/pp1kp3/3p2Q1/8/8/8/PPr1nPPP/3R1R1K w - -|g6c2 h8h2 h1h2 a8h8 c2h7 h8h7|1295|anastasiaMate,attraction,mateIn3,sacrifice
+THpzT|r6r/kpp1B2Q/p2p2p1/8/4P3/8/PP2nPPP/R4R1K w - -|h7g6 h8h2 h1h2 a8h8 g6h7 h8h7 e7h4 h7h4|1295|anastasiaMate,attraction,fork,mateIn4,sacrifice
+Y3wC9|5r2/1Q2N1pk/p2p2r1/Kpq5/8/8/PP6/8 b - -|g6g4 b7h1 g4h4 h1h4 c5h5 h4h5|1295|anastasiaMate,mateIn3
+gdiwl|5k2/6R1/5p1p/1p5N/2r1n3/1K4P1/1P5P/8 w - -|g7h7 e4d2 b3a2 c4a4|1296|anastasiaMate,mateIn2
+qnhCy|r6r/pQ2bkp1/1p2p1p1/3p4/5n2/1PP5/P4PPP/R4RK1 w - -|c3c4 f4e2 g1h1 h8h2 h1h2 a8h8|1296|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+KgQCR|r5k1/3nNppp/p2P4/2p3r1/P1p5/8/1P4P1/2K1R2R b - -|g8h8 h1h7 h8h7 e1h1 g5h5 h1h5|1296|anastasiaMate,attraction,mateIn3,sacrifice
+IFyUV|r3k2r/5ppp/2N5/p7/1ppP2P1/b3P3/4KPP1/1R5R b kq -|e8g8 c6e7 g8h8 h1h7 h8h7 b1h1|1296|anastasiaMate,attraction,mateIn3,sacrifice
+6lCYE|1R6/5p2/1PK2kp1/5p2/4nP2/8/4R2P/2r5 w - -|c6b7 e4d6 b7a6 c1a1 e2a2 a1a2|1296|anastasiaMate,mateIn3
+Nb6Uc|1k1r3r/ppp3p1/1n1b2p1/4p3/3nN3/1B1P4/PPP2PPP/R1B2RK1 w - -|c1e3 d4e2 g1h1 h8h2 h1h2 d8h8 e3h6 h8h6|1296|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+8dm8z|r1b2rk1/p2n1ppp/2N5/3P4/4p3/4P1P1/PP1K4/2R4R b - -|d7b6 c6e7 g8h8 h1h7 h8h7 c1h1 c8h3 h1h3|1297|anastasiaMate,attraction,mateIn4,sacrifice
+4zXsN|1r3r1k/4Nppp/p2p4/2p1pP2/6R1/1P4PQ/P1P2q1P/7K b - -|f2c2 h3h7 h8h7 g4h4|1297|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+Enbbt|4kb1r/1b3p1p/p2p1Q2/q1r2N2/1p1NP1P1/8/PPPn2BP/K1R4R w k -|h1d1 a5a2 a1a2 c5a5|1297|anastasiaMate,attraction,mateIn2,sacrifice
+lVnYX|r4rk1/pp3ppp/2pp4/5Nn1/4P1K1/8/PPP3P1/R6R b - -|g5e4 f5e7 g8h8 h1h7 h8h7 a1h1|1297|anastasiaMate,attraction,mateIn3,sacrifice
+KtOam|r1b2rk1/3n1ppp/ppN1p3/2pp4/8/2P3P1/PP2KPP1/R6R b - -|c8b7 c6e7 g8h8 h1h7 h8h7 a1h1|1297|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+FimfL|r4r1k/1p2N1pp/p4p2/1n6/1P2R3/7R/5PPP/6K1 b - -|f8d8 h3h7 h8h7 e4h4|1299|anastasiaMate,attraction,mateIn2,sacrifice
+KKZ1N|8/kpp3p1/p6p/3Qrr2/5q2/2P2N2/PP2nPPP/R3R2K w - -|f3e5 f4h2 h1h2 f5h5|1300|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+BFrEU|r1b2rk1/5ppp/p1N1p3/1p6/2p5/6P1/PP3PP1/2KR3R b - -|e6e5 c6e7 g8h8 h1h7 h8h7 d1h1 c8h3 h1h3|1300|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+hA9U1|7k/p5b1/1p2p1Qp/1P3n2/4N3/2P3P1/1P2qNKP/8 w - -|g6e6 f5e3 g2h3 e2h5|1300|anastasiaMate,mateIn2
+hzDJN|r4r1k/p3Nppp/8/8/Pq6/1b1QR3/2p3PP/5RK1 b - -|b3a4 d3h7 h8h7 e3h3 b4h4 h3h4|1301|anastasiaMate,attraction,mateIn3,sacrifice
+7oDSj|r5k1/N1R2ppp/4p3/7q/Q2r4/8/4nPPN/5R1K w - -|a4c6 h5h2 h1h2 d4h4|1301|anastasiaMate,attraction,mateIn2,sacrifice
+rKB4J|r4r1k/p3Nppp/8/2pR4/2P1Q3/7P/6PK/4bq2 b - -|e1f2 e4h7 h8h7 d5h5|1301|anastasiaMate,attraction,mateIn2,sacrifice
+PzAPQ|r4r1k/p1p1N1pp/3pP3/3P4/8/P1NnKP1Q/4R3/q7 b - -|d3f4 h3h7 h8h7 e2h2 f4h5 h2h5|1301|anastasiaMate,attraction,mateIn3,sacrifice
+TLzt5|r4rk1/1b3ppp/8/p1q2N2/2B1n3/7R/2P3PP/4QR1K b - -|c5c4 f5e7 g8h8 h3h7 h8h7 e1h4|1305|anastasiaMate,attraction,mateIn3,sacrifice
+UVpIe|r4rk1/5ppp/p1p5/1p3Nn1/5P2/1P6/1PP3K1/4R2R b - -|g5e6 f5e7 g8h8 h1h7 h8h7 e1h1|1306|anastasiaMate,attraction,mateIn3,sacrifice
+BNzIa|8/1Q2R2p/p4rkp/1p3r2/1Ppp1n2/P7/6P1/2R3K1 w - -|e7h7 f4e2 g1h2 f5h5|1306|anastasiaMate,fork,mateIn2
+lk4lR|r2q1rk1/bp3pp1/p1p5/3p1Np1/4n3/3B2PP/PP3P2/R2QR1K1 b - -|d8b6 f5e7 g8h7 d1h5|1306|anastasiaMate,kingsideAttack,mateIn2
+PqcAq|r4rk1/1pp2ppp/1p6/4pN2/1PB5/n2P1PK1/1q6/2R4R b - -|a3c4 f5e7 g8h8 h1h7 h8h7 c1h1 b2h2 h1h2|1309|anastasiaMate,attraction,mateIn4,sacrifice
+ySCNN|1k1r3r/pp3p2/1q2pP2/3p1p2/Q4Pb1/N3B3/PP2n1PP/2R2R1K w - -|e3b6 h8h2 h1h2 d8h8|1309|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+SHq1o|1r3rk1/5ppp/2N1p3/p2p4/1p3Pn1/1P2B1P1/P1P3P1/1K1R3R b - -|g4e3 c6e7 g8h8 h1h7 h8h7 d1h1|1309|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+y8ueA|5rk1/5pp1/8/5N2/rN1bP1P1/pn3Pp1/2R1K1P1/3R4 b - -|a4b4 f5e7 g8h7 d1h1|1311|anastasiaMate,mateIn2
+9blBg|5r1k/2Q4p/1p1p2p1/4p3/1P2rn1q/P3B3/2P2PPP/R4RK1 w - -|c7d6 f4e2 g1h1 h4h2 h1h2 e4h4|1311|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+OZU8E|r4r1k/p2nNppp/1p2p3/8/8/2P3P1/PP2KPP1/3R3R b - -|d7e5 h1h7 h8h7 d1h1|1311|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+3VU2s|r4r1k/1p2N1pp/p1p2p2/2p1nR1Q/4P3/1P1P4/2q3PP/4R1K1 b - -|c2d3 h5h7 h8h7 f5h5|1313|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+qx176|r6r/ppp1n3/4p1k1/1b4N1/3P1P2/4P3/PB2nRPP/4R2K w - -|g5e6 h8h2 h1h2 a8h8|1313|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+uClYz|2r4r/pp1b1Qp1/3kp1B1/8/3nn3/8/P4PPP/R4RK1 w - -|g6e4 d4e2 g1h1 h8h2 h1h2 c8h8 e4h7 h8h7 f7h5 h7h5|1314|anastasiaMate,attraction,sacrifice
+LXhdj|r4r1k/4Nppp/p2p4/1pn2Q2/P2R4/8/1q4PP/3R2K1 b - -|c5a4 f5h7 h8h7 d4h4|1314|anastasiaMate,attraction,mateIn2,sacrifice
+kJQnS|2br1rk1/p4ppp/3q4/4RN2/2p2P2/2P4P/P1QR2P1/7K b - -|d6d2 f5e7 g8h8 c2h7 h8h7 e5h5|1315|anastasiaMate,attraction,discoveredAttack,mateIn3,sacrifice
+afUec|3r1r1k/pp2Nppp/1q3p2/1R3Q2/2p5/P3P3/1n3PPP/R5K1 b - -|b6d6 f5h7 h8h7 b5h5|1315|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+eQHmM|3r1rk1/p1p2ppp/1p6/3N4/1PP1p2n/P3P1P1/4KP2/R6R b - -|h4f3 d5e7 g8h8 h1h7 h8h7 a1h1 f3h4 h1h4|1315|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+sU5yf|r4rk1/4Nppp/pq1b4/1ppP4/8/3QR3/PP3PPP/4R1K1 b - -|g8h8 d3h7 h8h7 e3h3|1316|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+CksBh|8/8/p4Q1k/1p1pNpp1/3P1n2/P4P2/1r4r1/7K b - -|h6h5 f6h8|1316|anastasiaMate,mateIn1
+aCHuI|r4r1k/pp1bNppp/3p4/2p2P2/2P1P3/3KB1q1/PP6/R6R b - -|a8e8 h1h7 h8h7 a1h1 g3h2 h1h2|1317|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+MFLbd|4rk2/p1R5/1p3r2/3R4/6n1/1NN3P1/PPP4P/6K1 w - -|d5d2 e8e1 g1g2 g4e3 g2h3 f6h6|1317|anastasiaMate,mateIn3
+UDHjt|r7/5kbr/3p1p2/2pPpN1N/3nP3/P7/1P3PPP/R4RK1 w - -|h5g7 d4e2 g1h1 h7h2 h1h2 a8h8 g7h5 h8h5 f5h4 h5h4|1317|anastasiaMate,attraction,kingsideAttack,sacrifice
+cWDtn|r1b2rk1/p4ppp/2N1p3/3pq3/8/4P2R/PPP3PP/R2Q2K1 b - -|e5b2 c6e7 g8h8 h3h7 h8h7 d1h5|1320|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+0uUXB|r4rk1/ppp2ppp/3b4/2nNB3/8/P7/8/1K1R3R b - -|d6e5 d5e7 g8h8 h1h7 h8h7 d1h1 e5h2 h1h2|1320|anastasiaMate,attraction,mateIn4,sacrifice
+DnLBj|2r2rk1/1n3pp1/1p1p4/2pNp1n1/P1P1P3/2KP4/4BP1q/1R1Q4 b - -|h2f2 d5e7 g8h8 d1h1 g5h7 h1h7 h8h7 b1h1 f2h2 h1h2|1320|anastasiaMate,attraction,fork,sacrifice
+ap85t|rn3r1k/1bqpNppn/p7/6p1/2N1P3/4R2Q/PP3PPP/R5K1 b - -|c7c4 h3h7 h8h7 e3h3|1321|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+5B1T4|3r1r1k/qp2Nppp/p3p3/1b2P3/1P3P2/7R/P5PP/R3Q2K b - -|f8e8 h3h7 h8h7 e1h4|1322|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+DCF6l|7k/7p/5rpN/3n4/8/5qP1/1Q3n1P/5RK1 w - -|f1f2 f3d1 g1g2 d5e3 g2h3 d1h5|1322|anastasiaMate,mateIn3
+mc6O1|r4r1k/pp2Nbpp/2p2p2/8/3pP2R/3P1R2/PPP3PP/6K1 b - -|a8e8 h4h7 h8h7 f3h3 f7h5 h3h5|1323|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+ODonx|rn3rk1/p4ppp/1pN1bb2/8/1R2Q3/2PP4/2q2PPP/5RK1 b - -|f6c3 c6e7 g8h8 e4h7 h8h7 b4h4|1323|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+F4js3|r4rk1/ppp2ppp/8/3Nb3/8/3P4/PPP1KP2/R6R b - -|e5b2 d5e7 g8h8 h1h7 h8h7 a1h1|1323|anastasiaMate,attraction,mateIn3,sacrifice
+iO8Vk|2r4r/6k1/1q2Q1p1/p2pP3/Rb1n4/8/1P2NPPP/5RK1 w - -|e6b6 d4e2 g1h1 h8h2 h1h2 c8h8|1324|anastasiaMate,attraction,hangingPiece,mateIn3
+c8hGK|r4r1k/1p2Nppp/p3b3/4R3/2R1Q3/6P1/Pq3P1P/6K1 b - -|e6c4 e4h7 h8h7 e5h5|1324|anastasiaMate,attraction,mateIn2,sacrifice
+n1Gy6|r6r/pp1k1pp1/1p1p4/3Pp3/3n4/3P4/PPPN1PPP/R4RK1 w - -|c2c3 d4e2 g1h1 h8h2 h1h2 a8h8|1324|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+4QkQU|2r4r/pp3p2/3p1k2/3n4/4P3/8/PP1NnPPB/R4R1K w - -|e4d5 h8h2 h1h2 c8h8|1326|anastasiaMate,attraction,mateIn2,sacrifice
+DuzcG|r3k3/pBp2pp1/1p1p4/6q1/1PP5/P3n1Pr/4Q2K/R4R2 w q -|h2h3 g5h6 e2h5 h6h5|1327|anastasiaMate,mateIn2
+1gDB4|rn3rk1/pp3ppp/2p5/3ppN2/4P3/3P4/PPPK1PP1/3R3R b - -|b8d7 f5e7 g8h8 h1h7 h8h7 d1h1|1327|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+DQSh9|1k6/p1q2p1p/Pp3p2/3r2r1/1Q6/2Pp1B2/1P2nPPP/3R1R1K w - -|b4e4 c7h2 h1h2 g5h5 f3h5 d5h5 e4h4 h5h4|1328|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+7oXl7|r6r/p2bk1p1/3p2B1/Q1p1p3/3n4/3P4/P4PPP/1R3RK1 w - -|b1b7 d4e2 g1h1 h8h2 h1h2 a8h8 g6h7 h8h7|1328|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+Z2x0V|r1b2rk1/pp2Nppp/3p4/8/1p2P3/7R/q1P2PPP/1R1Q2K1 b - -|g8h8 h3h7 h8h7 d1h5|1328|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+5bFRt|1r5r/p3k1p1/2B1pp2/1p4p1/2pP4/P1P5/1P2nPPP/R4R1K w - -|f1e1 h8h2 h1h2 b8h8|1329|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+RAJls|1k2r3/ppp4r/5Q2/8/2P5/8/PP2nPPP/5R1K w - -|f6g6 h7h2 h1h2 e8h8 g6h5 h8h5|1329|anastasiaMate,attraction,mateIn3,sacrifice
+W9Bt9|r1b2rk1/pp1n1ppp/8/3Np1qR/2B1P3/8/PPP2PP1/R2QK3 b Q -|g5g2 d5e7 g8h8 h5h7 h8h7 d1h5|1329|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+tVMbR|r1b2rk1/pp3ppp/4n3/2P2N2/4p3/2P1P1P1/PP2KPP1/R6R b - -|e6c5 f5e7 g8h8 h1h7 h8h7 a1h1 c8h3 h1h3|1329|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+eBwj6|3r3r/ppp2kN1/7B/4p3/3n4/P1p5/2P2PPP/R4RK1 w - -|h6g5 d4e2 g1h1 h8h2 h1h2 d8h8 g7h5 h8h5 g5h4 h5h4|1330|anastasiaMate,attraction,fork,sacrifice
+5VKfM|2k5/7p/2r5/2N4r/1PR5/5P2/4nPPP/5R1K w - -|c4e4 h5h2 h1h2 c6h6 e4h4 h6h4|1330|anastasiaMate,attraction,mateIn3,sacrifice
+q2T8M|5b2/2pR3p/Q5pk/4p2q/2P1Nr2/5P2/PP2n1PP/5R1K w - -|a6c8 h5h2 h1h2 f4h4|1331|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+q3ubX|3Q4/B1p2kpp/2q4r/3p4/8/P1P2P2/2P1n1PP/5R1K w - -|f1e1 h6h2 h1h2 c6h6 d8h4 h6h4|1331|anastasiaMate,attraction,mateIn3,sacrifice
+fRdVE|5r1k/1p2Nppp/p3pn2/4P3/3r1P2/1P3R1Q/q5PP/2R3K1 b - -|f6e4 h3h7 h8h7 f3h3|1331|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+sp0fJ|r5k1/pp3Np1/1qp3Q1/7P/3n1r2/1P6/P4RP1/R5K1 w - -|h5h6 d4e2 g1h2 f4h4|1332|anastasiaMate,mateIn2,pin
+ZMMFN|r5k1/pp4pp/3qp3/5r2/3BQn2/1PPP4/P4PPP/R4RK1 w - -|e4b7 f4e2 g1h1 d6h2 h1h2 f5h5|1332|anastasiaMate,attraction,discoveredAttack,kingsideAttack,mateIn3,sacrifice
+AzunM|r1br3k/pp2Nppp/2p5/3p4/3R3R/4PP2/P1P2P1P/6K1 b - -|c8e6 h4h7 h8h7 d4h4|1332|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+gc6ym|5r1k/4N1pp/p2p2p1/npp5/4P1P1/P2P4/1PP2r2/2KR3R b - -|f8f7 h1h7 h8h7 d1h1 f2h2 h1h2|1332|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+ISG5w|3r1r1k/4Nppp/p1pq4/np2R3/3P4/1P1Q3P/P4PP1/4R1K1 b - -|d6d4 d3h7 h8h7 e5h5|1334|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+cMemM|r4rk1/pp1n1ppp/8/3N4/3N1q2/8/PPP5/1K1R3R b - -|f4g4 d5e7 g8h8 h1h7 h8h7 d1h1 g4h3 h1h3|1334|anastasiaMate,attraction,mateIn4,sacrifice
+4rQPE|2r4r/5pk1/3p2p1/P3p3/1PP4Q/2n5/3B1PPP/R4RK1 w - -|h4e7 c3e2 g1h1 h8h2 h1h2 c8h8 d2h6 h8h6 e7h4 h6h4|1334|anastasiaMate,attraction,sacrifice
+jn8Pi|5r1k/4Nppp/p2pb3/q7/2pR4/2P1P3/P4PPP/1Q4K1 b - -|d6d5 b1h7 h8h7 d4h4|1334|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+s9Xdh|r4r1k/ppp1Nppp/4b3/1Q6/8/6q1/PKP5/7R b - -|a8e8 h1h7 h8h7 b5h5|1334|anastasiaMate,attraction,mateIn2,sacrifice
+JYnVQ|r2q1rk1/pR3ppp/3p4/3Nb3/4Pp2/7R/P1P3PP/3Q2K1 b - -|d8a5 d5e7 g8h8 h3h7 h8h7 d1h5|1334|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+zYoHU|r6r/ppp3N1/1k5B/2b1N3/2BnP3/3P4/PPP2PPP/R4RK1 w - -|h6e3 d4e2 g1h1 h8h2 h1h2 a8h8 e3h6 h8h6 g7h5 h6h5|1335|anastasiaMate,attraction,kingsideAttack,sacrifice
+ZWYGS|2r2rk1/1pp2pp1/p2pb3/P2Np1q1/1PPbP3/3P2P1/5PB1/2RQ1RK1 b - -|g5g3 d5e7 g8h7 d1h5|1335|anastasiaMate,fork,mateIn2
+ymnao|r4r1k/ppp1N1pp/q4p2/8/7Q/1P4R1/P1P1b1PP/5R1K b - -|e2f1 h4h7 h8h7 g3h3|1336|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+Ob6id|r4rk1/pp3ppp/3p4/q1pN4/4PP2/1PP1R2Q/P5PP/6K1 b - -|a5a2 d5e7 g8h8 h3h7 h8h7 e3h3|1337|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+nBVBG|r4rk1/pb1pNppp/8/1p2P3/2pP1P2/3nB2R/Pq4PP/R2Q3K b - -|g8h8 h3h7 h8h7 d1h5|1337|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+AVUQJ|1r3r1k/pb2Nppp/4n3/1Pp1q3/P3P3/3PB1P1/3K2B1/R6Q b - -|e6d4 h1h7 h8h7 a1h1 e5h5 h1h5|1337|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+CusoJ|4r2k/1b1pN1pp/p1rP1p2/1pR4R/8/P6P/1P3PP1/6K1 b - -|c6d6 h5h7 h8h7 c5h5|1338|anastasiaMate,attraction,mateIn2,sacrifice
+XtJgS|4r2r/pp1Q1pk1/6p1/4p3/2Pn4/P7/1P3PPP/1RB2RK1 w - -|d7b7 d4e2 g1h1 h8h2 h1h2 e8h8 c1h6 h8h6|1338|anastasiaMate,attraction,mateIn4,sacrifice
+h1wyK|r4rk1/2q1Nppp/p2p4/1p6/2nRQ3/2P5/P4PPP/5RK1 b - -|g8h8 e4h7 h8h7 d4h4|1338|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+ktXkn|r4r1k/pp2N1pp/3p1q2/2p1p3/4Q3/3P2R1/PPP2P1P/7K b - -|f6f2 e4h7 h8h7 g3h3 f2h4 h3h4|1339|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+xfHLW|4r1k1/ppp3pp/3qr3/8/6R1/1P1P4/1PPBn1PP/3Q1R1K w - -|d2c3 d6h2 h1h2 e6h6 g4h4 h6h4|1339|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+UHHuZ|2k4N/pp4pp/4p3/2br3q/8/4B3/PP2nQPP/R4RK1 w - -|g1h1 h5h2 h1h2 d5h5 f2h4 h5h4|1340|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+Wxgtf|1r5r/1q1kbpp1/R3p3/1p2P1p1/2pP1n2/2P2B2/1PQN1PPP/5RK1 w - -|f3b7 f4e2 g1h1 h8h2 h1h2 b8h8 c2h7 h8h7|1340|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+8bZxI|4r2k/pp2Nprp/1q1p1Q2/4n2R/2P5/1P6/P1R3PP/7K b - -|e5d7 h5h7 h8h7 f6h4|1341|anastasiaMate,attraction,kingsideAttack,mateIn2,pin,sacrifice
+lavaS|6k1/pp2Npp1/3p2b1/8/3nPpP1/P2Q4/1q4BK/8 b - -|g8h7 d3h3 g6h5 h3h5|1342|anastasiaMate,mateIn2
+Dcakq|2r5/pk1q3Q/1p2p3/8/2NnP3/3P4/5PPP/2R3K1 b - -|d7h7 c4d6 b7a6 c1a1|1342|anastasiaMate,fork,mateIn2
+h6KMJ|r4rk1/2p2ppp/1pN1p3/p2P4/4Q3/1PK1P3/5q2/2R5 b - -|a5a4 c6e7 g8h8 e4h7 h8h7 c1h1 f2h2 h1h2|1343|anastasiaMate,attraction,mateIn4,sacrifice
+rr7qv|r6r/1p2kp2/p2p4/2p1p3/2BnP3/3P4/PPP2PPP/3R1RK1 w - -|c2c3 d4e2 g1h1 h8h2 h1h2 a8h8|1343|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+jaujW|r4r1k/p3Nppp/8/R7/2pP2P1/7Q/2q1RP1P/6K1 b - -|c2e2 h3h7 h8h7 a5h5|1343|anastasiaMate,attraction,mateIn2,sacrifice
+WESbs|r3r2k/1p2Nppb/p3p3/q2p2p1/8/P1NB2P1/1P3PK1/2R2R2 b - -|h7d3 f1h1 d3h7 h1h7 h8h7 c1h1|1343|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+twCy0|r1b4k/pp2N1pp/2pp4/4p1r1/3nP3/2P5/PP1K1PB1/6RR b - -|d4e6 h1h7 h8h7 g1h1 g5h5 h1h5|1343|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+Du0pH|r6r/ppk1b1p1/1n4p1/8/4N3/1B6/PP2nPPP/R1BR3K w - -|c1e3 h8h2 h1h2 a8h8 e3h6 h8h6|1343|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+GxSah|r5k1/2R2p2/6p1/3rBP1p/1p6/8/PPPn2P1/K6R w - -|e5f4 a8a2 a1a2 d5a5|1343|anastasiaMate,attraction,mateIn2,sacrifice
+oxEhQ|5rk1/5ppp/1pN5/1P1p4/4n3/2q1PR2/6PP/1Q4K1 b - -|e4d2 c6e7 g8h8 b1h7 h8h7 f3h3|1344|anastasiaMate,attraction,mateIn3,sacrifice
+FlV1i|r4r1k/p1p1Nppp/4b3/2p1P3/8/5P2/PP4P1/2KR3R b - -|f8e8 h1h7 h8h7 d1h1 e6h3 h1h3|1344|anastasiaMate,attraction,mateIn3,sacrifice
+le0Q3|4r2k/6pp/p7/4qr2/2Q5/8/P2Bn1PP/R3R2K w - -|d2c3 e5h2 h1h2 f5h5 c4h4 h5h4|1344|anastasiaMate,attraction,mateIn3,sacrifice
+siV2g|1k2r2r/pp1N4/4p2p/3p2p1/2nPp3/2P1P1P1/R4PP1/5RK1 b - -|b8a8 a2a7 a8a7 f1a1 c4a3 a1a3|1345|anastasiaMate,attraction,mateIn3,queensideAttack,sacrifice
+IrbE8|3r2k1/pp3ppp/5n2/8/1PP4r/P7/RB1qnPPP/1Q3R1K w - -|b2f6 h4h2 h1h2 d2h6 f6h4 h6h4|1345|anastasiaMate,attraction,fork,mateIn3,sacrifice
+QmJB2|1q2r2k/4Nppp/p3b3/1pQ5/7R/6P1/PPP4P/6K1 b - -|b8d8 h4h7 h8h7 c5h5|1345|anastasiaMate,attraction,mateIn2,sacrifice
+Ia7wl|r1b1r2k/pp1nNppB/2p2n2/3p4/3P4/2N4R/PPP2qP1/R2Q3K b - -|f6h7 h3h7 h8h7 d1h5|1346|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+2Mslw|6k1/5pp1/p4n2/1p3N2/2p4P/4P1P1/q4P2/3Q2K1 b - -|f6e4 f5e7 g8h7 d1h5|1347|anastasiaMate,mateIn2
+t9z4N|6k1/3p1ppp/2p5/8/1P1Pr2q/P2Q4/4nPPP/R1B2R1K w - -|c1e3 h4h2 h1h2 e4h4|1347|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+XEjwW|5rk1/p3Nppp/3pn3/2p1q3/5R2/3QP3/Pr4PP/5RK1 b - -|g8h8 d3h7 h8h7 f4h4 e5h5 h4h5|1347|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+8M6zy|r4rk1/1b3ppp/p2p4/1ppNn2R/3nP2q/P1NP3P/BPP3P1/R2Q2K1 b - -|h4g3 d5e7 g8h8 h5h7 h8h7 d1h5|1347|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+yxdkw|3rr2k/1p2Nppp/p7/2q5/P1P1R2Q/5P2/1Pn2P1P/R5K1 b - -|c2a1 h4h7 h8h7 e4h4 c5h5 h4h5|1349|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+L3a98|7Q/p3kp1p/b3p1pP/8/8/5B2/P1PqnPP1/R5KR w - -|g1h2 d2h6 f3h5 h6h5|1351|anastasiaMate,mateIn2
+vL6EK|7r/pp1k1r2/3p4/2pNp3/4P3/2PP4/PP2nPPP/R4R1K w - -|a1e1 h8h2 h1h2 f7h7|1351|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+nitK6|3r4/7p/p5p1/4P3/2n5/kp1N2P1/4KP1P/3R4 b - -|c4e5 d1a1|1352|anastasiaMate,mateIn1
+t7Y4r|4rr1k/4Nppp/p3p3/1pbp4/3q1R1Q/8/P5PP/4R2K b - -|d4c3 h4h7 h8h7 f4h4|1353|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+MkLoD|3r1rk1/1q1bNppp/p7/1p2p3/8/7R/PPP2PPP/R2Q2K1 b - -|g8h8 h3h7 h8h7 d1h5|1353|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+rFPRi|r4r1k/p3NppR/1p3n2/3p4/1P3P2/1PP1n1q1/2Q3P1/1K1R4 b - -|f6h7 c2h7 h8h7 d1h1 g3h4 h1h4|1353|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+dQlu6|4R3/p2R2bk/4N1p1/1p4p1/8/8/Pr2r1PP/3K4 b - -|e2g2 d7g7 h7h6 e8h8|1353|anastasiaMate,mateIn2
+JgtSH|7r/pbkpq3/1p2p3/5p2/2B1PP2/2BP2Q1/PPP1n1PN/R4R1K w - -|g3g5 h8h2 h1h2 e7h7 g5h4 h7h4|1354|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+t4vOp|r1b2rk1/4Nppn/1p2p3/p2p4/8/3QR3/P4PPP/q4NK1 b - -|g8h8 d3h7 h8h7 e3h3|1354|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+BkHlF|2r2rk1/pp3ppp/3p4/3Np3/4Pqb1/3K4/PPP2P2/R6R b - -|f4f2 d5e7 g8h8 h1h7 h8h7 a1h1 g4h3 h1h3 f2h4 h3h4|1355|anastasiaMate,attraction,fork,sacrifice
+Z6Su5|r1b2rk1/2p2pp1/p1p2n2/3p1N1p/3PP3/2N1B3/PPP2Pqb/R2QKR2 b Q -|f6e4 f5e7 g8h7 d1h5|1355|anastasiaMate,kingsideAttack,mateIn2
+y13qR|1q5r/p5p1/kp1NB3/4nPpP/1n6/5P2/1KP3P1/3R4 b - -|h8d8 d1a1 b4a2 a1a2|1356|anastasiaMate,mateIn2
+yTO6C|2kr3r/pb4p1/1pp5/5N2/1PN1Pnp1/8/1P3PPP/3R1RK1 w - -|f5e3 f4e2 g1h1 h8h2 h1h2 d8h8|1356|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+bFKIO|r4rk1/ppp2ppp/3p4/2bN2qR/2Pp4/8/PPP1QPP1/R3K3 b Q -|g5g2 d5e7 g8h8 h5h7 h8h7 e2h5|1356|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+19nKO|r4r1k/4Nppp/p3p3/2np4/5P2/7R/q1P1Q1PP/5R1K b - -|c5e4 h3h7 h8h7 e2h5|1357|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+jUNpg|r3r2k/p2QNppp/1q2pn2/2pp4/8/2NPP1P1/PP3PP1/2KR3R b - -|f6d7 h1h7 h8h7 d1h1|1357|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+zLqZR|7r/1q6/pr1bNppk/3Qp3/Pp2P1P1/2pR4/1p3P1P/5RK1 b - -|b7d5 d3h3|1357|anastasiaMate,mateIn1
+5ZRS0|3r1r2/1bp2pk1/1b6/p1p1P1p1/P1PpB3/1Nn3B1/1P3PP1/R4RK1 w - -|e4b7 c3e2 g1h1 f8h8 g3h2 h8h2 h1h2 d8h8|1357|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+4D0O2|2k4r/Q4pp1/2q5/6p1/8/P1P2P2/4nBPP/5R1K w - -|c3c4 h8h2 h1h2 c6h6 f2h4 h6h4|1357|anastasiaMate,attraction,mateIn3,sacrifice
+B6BCV|r4r1k/pp2NppB/2p2n2/8/2bR3Q/1q4P1/4PK1P/4R3 b - -|f6h7 h4h7 h8h7 d4h4|1358|anastasiaMate,attraction,mateIn2,sacrifice
+rxufg|r4q1k/p3Nppp/1p3B2/2p5/2P1Q3/3PR3/Pb3PKP/8 b - -|b2f6 e4h7 h8h7 e3h3 f6h4 h3h4|1358|anastasiaMate,attraction,mateIn3,sacrifice
+Jjlj9|5rk1/5pp1/p7/1p1P1NQ1/1q6/5PKp/5P1P/8 b - -|b4c3 f5e7 g8h7 g5h5|1358|anastasiaMate,mateIn2
+LNFbx|r1bq1rk1/ppp1N1p1/2np3p/2b1pp2/2B1P3/2PP1N2/PP3PPP/R2Q1RK1 b - -|g8h7 f3g5 h6g5 d1h5|1358|anastasiaMate,clearance,mateIn2,sacrifice
+Tv6Nx|6k1/ppp2ppp/1b6/3rq3/Q7/4B3/PP2nPPP/2R2R1K w - -|e3b6 e5h2 h1h2 d5h5 a4h4 h5h4|1358|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+uKNRB|2kr3r/1p4p1/1p2p3/6p1/2P5/N1n1P3/5PPP/R4RK1 w - -|a3b5 c3e2 g1h1 h8h2 h1h2 d8h8|1358|anastasiaMate,attraction,mateIn3,sacrifice
+6CVc0|r1b2r1k/4Nppp/pq6/1p2R3/8/2PQ4/P4PPP/R5K1 b - -|c8e6 d3h7 h8h7 e5h5|1358|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+izK4W|4k3/pQ3pp1/8/3bq3/P1r5/2n1PB2/5PPP/R4RK1 w - -|f3d5 c3e2 g1h1 e5h2 h1h2 c4h4|1359|anastasiaMate,attraction,mateIn3,sacrifice
+9wvQm|4rr1k/p3Nppp/8/1pp1R3/4Q3/6P1/q1P2P1P/6K1 b - -|f7f6 e4h7 h8h7 e5h5|1360|anastasiaMate,attraction,mateIn2,sacrifice
+1ZxmP|8/1p1k2N1/2p3p1/3q4/4r3/6Q1/PPPn4/K1R5 w - -|g3g6 d5a2 a1a2 e4a4|1360|anastasiaMate,attraction,mateIn2,sacrifice
+jVwGe|2r2rk1/1p2N1pp/p2p4/8/3n1PP1/P7/1PP2q2/R1KQ3R b - -|g8h8 h1h7 h8h7 d1h1 f2h4 h1h4|1360|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+H4GJN|r4r1k/pQ2Nppp/4p3/8/3P1n2/6P1/PP2qP2/R5KR b - -|f4d3 h1h7 h8h7 b7h1 e2h5 h1h5|1360|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+ba6KL|1R6/p4p1Q/6p1/6k1/4r2r/8/4nPPP/5R1K w - -|h7f7 h4h2 h1h2 e4h4|1361|anastasiaMate,attraction,mateIn2,sacrifice
+aSG1o|r4rk1/5ppp/p5n1/2p1pN2/2PpPQP1/3P2K1/1P3P2/R6R b - -|g6f4 f5e7 g8h8 h1h7 h8h7 a1h1 f4h3 h1h3|1361|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+CYgxy|rn3rk1/pp3pp1/3p2b1/3Nn1PN/4P2P/8/PqP3B1/R2QK2R b KQ -|g6h5 d5e7 g8h7 d1h5|1361|anastasiaMate,intermezzo,kingsideAttack,mateIn2
+hYXox|7k/8/p1p1r3/1p4p1/3P2bq/2PQB3/PP2nPPN/5R1K w - -|d4d5 h4h2 h1h2 e6h6|1361|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+dpIQC|k5r1/RpqN1p2/4p3/1P1pPr1p/3P4/3Q4/7P/7K b - -|a8a7 d3a3 c7a5 a3a5|1362|anastasiaMate,mateIn2
+SbuXU|5rk1/p1b2pp1/8/1pp1pN2/4P3/PPPn1Q1B/KB6/6q1 b - -|g1h2 f5e7 g8h7 f3h5|1363|anastasiaMate,kingsideAttack,mateIn2
+TzJr7|r6r/3kn1b1/p1p2pp1/4p3/2P1N3/8/P1B1nPPP/R1B2RK1 w - -|g1h1 h8h2 h1h2 a8h8 c1h6 h8h6|1363|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+ccksL|r4rk1/1pp2ppp/p2p4/3Np2R/4PqP1/P2P4/1PP1BP2/1K1R4 b - -|f4f2 d5e7 g8h8 h5h7 h8h7 d1h1 f2h2 h1h2|1363|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+w9Rlq|3r1rk1/p1q1Nppp/1p6/1R6/2n4Q/P1P1P2P/6P1/2n2RK1 b - -|g8h8 h4h7 h8h7 b5h5|1364|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+SOHJx|r4rk1/5ppp/p2p4/q1pN1P2/1pn1P1P1/3R1P2/PbP2QB1/3K3R b - -|a5a2 d5e7 g8h8 h1h7 h8h7 f2h4|1364|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+kfUmQ|1k6/ppq2p2/5Q1p/2p3p1/1PPnr3/P7/5PPP/R1B2RK1 w - -|c1e3 d4e2 g1h1 c7h2 h1h2 e4h4|1364|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+22HnD|r1bq1rk1/pp2Nppp/3p4/8/2n2R2/3Q4/PPP3PP/4R1K1 b - -|g8h8 d3h7 h8h7 f4h4|1364|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+kE9sb|r1b3k1/1p6/p3pqp1/3p2Q1/2p2P2/P3B3/P2Rn1Pr/5R1K w - -|h1h2 f6h8 g5h6 h8h6|1365|anastasiaMate,mateIn2
+VWj2z|r5k1/pp1Q1ppp/5q2/8/7r/2n1B3/P4PPP/R4RK1 w - -|d7b7 c3e2 g1h1 h4h2 h1h2 f6h4|1365|anastasiaMate,attraction,mateIn3,sacrifice
+u0B85|4r1k1/p6p/6pB/3rq3/Q7/8/P3nPPP/3R1RK1 w - -|g1h1 e5h2 h1h2 d5h5 a4h4 h5h4|1365|anastasiaMate,attraction,fork,mateIn3,sacrifice
+g44Og|1r1q1r1k/4Nppn/p7/2p5/P1p5/3PR2Q/1PP2P2/6K1 b - -|f8e8 h3h7 h8h7 e3h3|1365|anastasiaMate,attraction,mateIn2,sacrifice
+m098T|r7/1p3kp1/p5p1/1P2qpQ1/P1Pnp3/8/5PPP/R4RK1 w - -|a1d1 d4e2 g1h1 e5h2 h1h2 a8h8 g5h6 h8h6|1366|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+BueeY|2k2r1r/1pp1Q3/p2pp3/4p3/4P3/3P2n1/PPP2PPN/R1B2R1K w - -|h1g1 g3e2 g1h1 h8h2 h1h2 f8h8 c1h6 h8h6 e7h4 h6h4|1366|anastasiaMate,attraction,kingsideAttack,sacrifice
+h4UsU|2r2rk1/p3Nppp/b7/3pK3/3N2q1/8/P1Q2P2/R1R5 b - -|g8h8 c2h7 h8h7 c1h1 g4h3 h1h3|1366|anastasiaMate,attraction,mateIn3,sacrifice
+90x9j|r7/pp1k2p1/1b1Np3/4q3/2QnN1p1/8/PP2nPPP/3R1RK1 w - -|g1h1 e5h2 h1h2 a8h8|1367|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+j3IsV|r4rk1/pp3ppp/8/2nNpR1Q/4P3/8/P1q3PP/3R2K1 b - -|c5e4 d5e7 g8h8 h5h7 h8h7 f5h5|1367|anastasiaMate,attraction,mateIn3,sacrifice
+ZsoQK|4Q3/pp3ppk/2p3p1/5q2/3P1n2/1BP5/PP4P1/6K1 w - -|e8f7 f4e2 g1h2 f5h5|1368|anastasiaMate,mateIn2
+ruVTs|r4r1k/p1p1Nppp/4p3/1p6/1npP3R/5P2/P1qR2PP/4Q1K1 b - -|c2c3 h4h7 h8h7 e1h4|1368|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+knGk6|3q2k1/6pp/R6r/1Q1p4/1P1n4/8/5PPP/5RK1 w - -|b5b7 d4e2 g1h1 h6h2 h1h2 d8h4|1369|anastasiaMate,attraction,mateIn3,sacrifice
+5Z9dS|r1b2rk1/pp1n1ppp/4p3/3N3R/2B4q/8/PP3PPP/R2Q2K1 b - -|h4c4 d5e7 g8h8 h5h7 h8h7 d1h5|1369|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+YliSj|5rk1/pp3ppp/1b6/3N2P1/1P1pP2R/P2P2P1/1r2bPK1/R7 b - -|e2d3 d5e7 g8h8 h4h7 h8h7 a1h1|1369|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+vkhmG|r6k/ppq3pp/4r3/8/8/3N4/PQ2nPPP/R4R1K w - -|f1e1 c7h2 h1h2 e6h6|1370|anastasiaMate,attraction,mateIn2,sacrifice
+8h7pk|3r1r1k/pp2Nppp/8/8/5R2/3p3R/qP4PP/6K1 b - -|d3d2 h3h7 h8h7 f4h4|1370|anastasiaMate,attraction,mateIn2,sacrifice
+HWUFT|4r2k/4Nppn/1q2p3/p2p4/1p5Q/1P1R4/P4PP1/6K1 b - -|b6c7 h4h7 h8h7 d3h3|1371|anastasiaMate,attraction,mateIn2,sacrifice
+VDImr|6k1/6pp/8/3PpNq1/1BP5/5P2/1P2n1Pr/1B3R1K w - -|h1h2 g5h5 f5h4 h5h4|1371|anastasiaMate,mateIn2
+LHiYM|r4rk1/ppp2ppp/3pb1N1/4n1P1/3R4/1N3n2/PPP5/1K3BQR b - -|f3g1 g6e7 g8h8 h1h7 h8h7 d4h4|1372|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+ftomj|2Q4r/1p3kpp/r2q4/p7/3n4/8/PPP2PPP/3R1RK1 w - -|c8h8 d4e2 g1h1 d6h2 h1h2 a6h6|1372|anastasiaMate,attraction,mateIn3,sacrifice
+G90OY|r1bq1r1k/ppp1Nppp/2p5/4R2Q/3n4/8/PPPP1PPP/R1B3K1 b - -|d4c2 h5h7 h8h7 e5h5|1372|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+7IkWW|r5k1/pp4pp/8/3p1r2/3n3q/P7/3B1PPP/RQ3RK1 w - -|b1b7 d4e2 g1h1 h4h2 h1h2 f5h5|1372|anastasiaMate,attraction,mateIn3,sacrifice
+qgiAq|r4r1k/pp2Nppp/8/q2p4/n6Q/P1P1nR2/2P3PP/R5K1 b - -|a5c3 h4h7 h8h7 f3h3|1372|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+rmyFG|2k1r2r/pp4p1/2p5/3pP1p1/3n4/3N4/PPP2PPP/R4RK1 w - -|c2c3 d4e2 g1h1 h8h2 h1h2 e8h8|1372|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+Q9ktm|5r2/8/p5k1/1p5R/4n1P1/P1PQP3/1P3rK1/8 w - -|g2h3 f8f3 h3h4 f2h2|1373|anastasiaMate,mateIn2
+0nBwH|2r5/7k/4N1pQ/2rpP3/q5P1/P7/5PK1/R7 b - -|h7h6 a1h1|1374|anastasiaMate,mateIn1
+uDqay|6k1/1R4pp/4p3/1P1pqr2/8/8/4nPPP/3Q1R1K w - -|b5b6 e5h2 h1h2 f5h5|1374|anastasiaMate,attraction,mateIn2,sacrifice
+mGHqf|r3nrk1/ppp2ppp/3pn3/3N4/3qPb2/5Q1R/P6P/4RB1K b - -|f4e5 d5e7 g8h8 h3h7 h8h7 f3h5|1374|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+Kece6|r4r1k/1p2Nppp/p3b3/5p2/5P2/3R3R/PP4PP/7K b - -|f8d8 h3h7 h8h7 d3h3|1374|anastasiaMate,attraction,mateIn2,sacrifice
+qD9DS|r4rk1/ppp2pp1/3p3p/5N2/3P3q/2P5/PP1K4/5RQ1 b - -|h4g5 g1g5 h6g5 f5e7 g8h7 f1h1|1374|anastasiaMate,mateIn3
+O1NBz|rbb2r1k/pp1nNppR/8/8/2Np4/4P1P1/PP2BPP1/2KR4 b - -|h8h7 d1h1|1374|anastasiaMate,mateIn1
+d7R4s|r4r1k/1pp1N1pp/b4p2/4nR1Q/P1p1P3/2q5/6B1/3R3K b - -|c3b4 h5h7 h8h7 f5h5|1375|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+XclvC|r5k1/pp3ppp/3p4/1N2r3/7q/3Q4/PRP1nPPP/2B2R1K w - -|c1e3 h4h2 h1h2 e5h5|1376|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+p90xR|6k1/1Q3pp1/1p5r/p4P2/4r3/2P5/P1P1n1PP/5RK1 w - -|g1h1 h6h2 h1h2 e4h4|1376|anastasiaMate,attraction,mateIn2,sacrifice
+6OQg1|Q2Q2nk/p5pp/1p4p1/2P1qr2/1P6/P7/3NnPPP/R4RK1 w - -|g1h1 e5h2 h1h2 f5h5 d8h4 h5h4|1376|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+SRans|Qn1kr2r/2q2p2/1pPp4/2p1pNp1/2P1Pnp1/3B4/1P3PPP/R4RK1 w - -|d3c2 f4e2 g1h1 h8h2 h1h2 e8h8 f5h4 h8h4|1377|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+1TGfP|r1b2rk1/5ppp/p2p4/1p1Nn2R/3pP2q/1B1P3P/PPP3P1/R2Q2K1 b - -|h4g3 d5e7 g8h8 h5h7 h8h7 d1h5|1377|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+eGiAS|3qr2k/pp2Nprp/3pNQ2/2n4R/4P3/5P2/PPP1B1P1/2K5 b - -|c5e6 h5h7 h8h7 f6h4|1377|anastasiaMate,attraction,kingsideAttack,mateIn2,pin,sacrifice
+DTkYB|2kr3r/1p3pp1/p2pb1p1/2p1p3/2P1P3/PP1P1P2/3Nn1PP/1RB2R1K w - -|f1e1 h8h2 h1h2 d8h8|1377|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+xKArI|7r/5ppp/4pk2/2Bpq3/QPr5/P7/4nPPP/1R3R1K w - -|a4a7 e5h2 h1h2 c4h4|1377|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+jl8XV|r4rk1/p2Q1ppp/1p6/2pNb3/4P3/7R/PPP1KPP1/q7 b - -|a1b2 d5e7 g8h8 h3h7 h8h7 d7h3|1378|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+UM3cK|5rk1/1B1P1p1p/Q5p1/8/2r4q/p7/P3nPPP/R4R1K w - -|b7d5 h4h2 h1h2 c4h4|1378|anastasiaMate,attraction,mateIn2,sacrifice
+H85EF|3r1r1k/1b2Nppp/pn6/1p5Q/8/1B2R3/Pq3PPP/5RK1 b - -|b6c4 h5h7 h8h7 e3h3|1378|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+SWz6e|2r2r1k/pp2NppR/8/3p2n1/8/3Q4/PPP2q2/2KR4 b - -|g5h7 d3h7 h8h7 d1h1 f2h2 h1h2|1379|anastasiaMate,attraction,mateIn3,sacrifice
+R8FxR|r1b1nrk1/3p1ppp/p7/1ppNP3/2B4R/4R3/PPP2PPP/6K1 b - -|b5c4 d5e7 g8h8 h4h7 h8h7 e3h3|1379|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+mUaYj|2kr3r/ppp5/6p1/7B/1P1p4/P1n5/3N1PPP/R4RK1 w - -|h5g6 c3e2 g1h1 h8h2 h1h2 d8h8 g6h5 h8h5|1380|anastasiaMate,attraction,mateIn4,sacrifice
+x5PPD|r4rk1/3nNppp/2p1n3/pp1pP3/3P4/P1N2R1Q/1q4PP/R5K1 b - -|g8h8 h3h7 h8h7 f3h3|1380|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+ZMLyf|r4rk1/pp3pp1/2p5/4nNPB/5n2/8/PPP2P2/2KR3R b - -|f4h5 f5e7 g8h7 h1h5|1380|anastasiaMate,intermezzo,mateIn2
+3gGz3|3r3r/pk3pb1/1np3p1/3p4/3n4/Q7/P1PP1PPP/1RB2RK1 w - -|c2c3 d4e2 g1h1 h8h2 h1h2 d8h8|1380|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+13D04|r4rk1/5ppp/b2p4/q1pPbN2/6R1/8/P1Q2PPP/2R3K1 b - -|a6b7 f5e7 g8h8 c2h7 h8h7 g4h4|1380|anastasiaMate,attraction,discoveredAttack,kingsideAttack,mateIn3,sacrifice
+a5c3p|r4r1k/ppqnN1pp/2p2p2/6B1/3PQP2/2P2R2/P1P3PP/6K1 b - -|f6g5 e4h7 h8h7 f3h3|1381|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+jO0Qc|1r3rk1/5ppp/p2p1P2/2pNP3/4QP2/2n3q1/P7/K2R3R b - -|c3e4 d5e7 g8h8 h1h7 h8h7 d1h1 g3h4 h1h4|1381|anastasiaMate,attraction,mateIn4,sacrifice
+lrHlF|1r3rk1/5ppp/2pp4/p1b1pNPq/4P3/2PK4/PP4P1/2Q4R b - -|h5g4 f5e7 g8h8 h1h7 h8h7 c1h1 g4h3 h1h3|1381|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+5Sr62|r4r1k/p2bNppR/4p3/2p1P1Q1/8/8/2P1qPPP/5RK1 b - -|h8h7 g5h4 e2h5 h4h5|1381|anastasiaMate,mateIn2
+6LNND|r6r/pppk4/3pp1Q1/2b1p3/8/3P4/PPP1nPPP/RN3R1K w - -|b1c3 h8h2 h1h2 a8h8 g6h5 h8h5|1382|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+XjCgL|r4r1k/ppp1N1pp/1bp1bp2/8/7Q/P1R5/q4PPP/B3R1K1 b - -|e6f7 h4h7 h8h7 c3h3 f7h5 h3h5|1382|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+C24oN|r4r1k/p3Nppp/1p2b3/2p5/P3R2Q/1P4P1/2q2P1P/R5K1 b - -|a8d8 h4h7 h8h7 e4h4|1382|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+4HdOv|4k2r/1p2bpp1/pBr5/3Np3/4P1p1/8/PPP1nPPP/3R1R1K w k -|d1d2 h8h2 h1h2 c6h6|1382|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+J2SqQ|rnb2r1k/1pqpNppQ/p3pb2/6B1/8/1R6/P1P1BPPP/5K1R b - -|h8h7 b3h3|1383|anastasiaMate,mateIn1
+VTiHc|r4rk1/1p3ppp/p2p4/2pNn2R/2P1P2q/P2P3P/1P2Q1P1/R5K1 b - -|h4g3 d5e7 g8h8 h5h7 h8h7 e2h5|1383|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+DUQxK|rn3rk1/pppb1ppp/1q6/3NR3/4Q3/6P1/PPP4P/R6K b - -|b6b2 d5e7 g8h8 e4h7 h8h7 e5h5|1383|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+jrLpZ|4nr1k/p3N1pp/bp1p4/3P4/1qP2P2/3Q1BP1/P4KP1/4R3 b - -|b4c4 d3h7 h8h7 e1h1|1384|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+Oaaod|r4r1k/p3Nppp/1p1pn3/5Q2/8/P4R2/1q3PPP/3R2K1 b - -|e6d4 f5h7 h8h7 f3h3|1385|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+8lvEX|r4rk1/pp3ppp/1bbpn3/3Np2R/1PP1P2q/P2BP2P/4Q1P1/R5K1 b - -|h4g3 d5e7 g8h8 h5h7 h8h7 e2h5|1385|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+iDFu2|r4rk1/p4ppp/4b3/1pp1nN2/3p2P1/1Pq5/P1P1B3/RK1Q3R b - -|c5c4 f5e7 g8h8 h1h7 h8h7 d1h1 c3h3 h1h3|1385|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+0XFtV|r7/pb4k1/1p1Np3/4N3/7r/8/PP2n1PP/3R1RK1 w - -|g1h1 h4h2 h1h2 a8h8|1385|anastasiaMate,attraction,mateIn2,sacrifice
+MYIt3|3r1r1k/pb1pNppp/1pp5/4P3/3R3R/4P3/P1P3PP/6K1 b - -|f8e8 h4h7 h8h7 d4h4|1385|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+9rklp|5r1k/p5bp/1p4p1/4P3/3BQ1q1/2P5/P2NnPP1/R4RK1 w - -|g1h2 g4h5 e4h4 h5h4|1386|anastasiaMate,mateIn2
+tqJC9|r1b2rk1/pp2bppq/4p1N1/4N2Q/3P4/2p5/PP3P2/5RKR b - -|h7h5 g6e7 g8h7 h1h5|1386|anastasiaMate,hangingPiece,intermezzo,kingsideAttack,mateIn2
+GnNSp|r1b2rk1/1p3ppp/p2p4/2pNp3/4P1Q1/1P1P4/PBP2q2/1K1R3R b - -|c8g4 d5e7 g8h8 h1h7 h8h7 d1h1 f2h4 h1h4 g4h5 h4h5|1386|anastasiaMate,attraction,fork,sacrifice
+ggPOw|r1bq4/pp2kpp1/2pNp3/4P1p1/3P1n1r/8/PPBQ1PPP/R4RK1 w - -|d2b4 f4e2 g1h1 h4h2 h1h2 d8h8 c2h7 h8h7|1387|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+XioXw|r4rk1/p2n1ppp/1pN5/3P4/2B2qb1/P1N5/1PP3K1/5R1R b - -|f4c4 c6e7 g8h8 h1h7 h8h7 f1h1 g4h3 h1h3 c4h4 h3h4|1387|anastasiaMate,attraction,kingsideAttack,sacrifice
+SMPFV|r4rk1/3p1ppp/pp6/3N4/2PbPPn1/Pq6/1P2Q3/1RK4R b - -|g4e3 d5e7 g8h8 h1h7 h8h7 e2h5|1387|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+C1O9M|r4rk1/pp3ppp/8/1q1pnN2/4n3/2N1R2Q/1P4PP/R5K1 b - -|b5b2 f5e7 g8h8 h3h7 h8h7 e3h3|1387|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+6cy0Z|r6r/2N1Bp2/p2p2k1/1pb1p3/4P3/1P1P4/1PP1nPPP/R4RK1 w - -|g1h1 h8h2 h1h2 a8h8 e7h4 h8h4|1388|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+qSsDq|r4rk1/pp2bppp/1q3n2/8/N1B2P2/7P/PBPPn1P1/R2Q1RK1 w - -|g1h2 f6g4 h3g4 b6h6|1389|anastasiaMate,clearance,mateIn2,sacrifice
+wXf2q|r4r1k/pp2Nppp/4b3/3pP2Q/5R2/4p3/P1q3PP/4R2K b - -|c2d2 h5h7 h8h7 f4h4|1390|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+ffhkc|2k3rr/ppp1b3/4q3/4P1N1/2P1PP2/3pB3/PP2n1PP/R4R1K w - -|g5e6 h8h2 h1h2 g8h8|1390|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+8gEn5|r2q1rk1/p3Nppp/3p4/1pp2Q2/8/2P1R3/P4PPP/b5K1 b - -|g8h8 f5h7 h8h7 e3h3|1390|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+ty3YK|8/1p1Q2pp/1P6/k1P1qp2/3prn2/P7/5PPP/R4RK1 w - -|a1b1 f4e2 g1h1 e5h2 h1h2 e4h4|1390|anastasiaMate,attraction,discoveredAttack,mateIn3,sacrifice
+LXchd|r1R4r/4N1pk/pp1n1n1p/8/1P6/P3RN2/5PPP/6K1 b - -|a8c8 f3g5 h6g5 e3h3 f6h5 h3h5|1390|anastasiaMate,clearance,mateIn3,sacrifice
+PuZh4|2r2rk1/p4pp1/2N1p1p1/1Pqp4/Q7/P3P2P/4KPP1/2R5 b - -|c5c1 c6e7 g8h7 a4h4|1390|anastasiaMate,fork,mateIn2
+vgGid|r4r1k/p2bNppp/4p3/1p1p4/3P4/P3P1P1/2P1KPP1/R6R b - -|a8e8 h1h7 h8h7 a1h1|1391|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+8hU5X|r4rk1/pQ3ppp/2N5/3p4/2P5/4n1P1/PP1N1q2/2K4R b - -|d5c4 c6e7 g8h8 h1h7 h8h7 b7h1 f2h2 h1h2|1391|anastasiaMate,attraction,mateIn4,sacrifice
+wUDqd|r6r/ppp2p2/3k1N2/3qp1Q1/8/3P4/PPP1nPPP/R4R1K w - -|f6d5 h8h2 h1h2 a8h8 g5h4 h8h4|1392|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+GMt7q|r4rk1/2qb1ppp/p2p4/3Np1P1/3nP3/3PK3/PPPB4/R6R b - -|c7a7 d5e7 g8h8 h1h7 h8h7 a1h1 d7h3 h1h3|1392|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+JbovQ|6k1/3K1pp1/5pp1/3N4/8/R7/2r3P1/8 b - -|c2g2 d5e7 g8h7 a3h3|1392|anastasiaMate,mateIn2
+vsDo9|Q7/2q1p1kp/p5p1/1pp5/1r6/3PN3/PPP1nPPP/R4R1K w - -|e3d5 c7h2 h1h2 b4h4|1392|anastasiaMate,attraction,kingsideAttack,mateIn2,sacrifice
+ayUYv|2b2r1k/4Nppp/8/q1PpR3/3P4/3Q2P1/1r5P/5RK1 b - -|c8a6 d3h7 h8h7 e5h5|1392|anastasiaMate,attraction,mateIn2,sacrifice
+IOFzN|5r2/2pR4/2r2p1k/1p2N1p1/4P2p/1K2P3/1P3N2/2R5 b - -|c6c1 f2g4 h6h5 d7h7|1393|anastasiaMate,mateIn2
+S0lbs|r4rk1/N4pp1/1pq2B1p/3p1Q2/1b5P/4P3/PP1n1PP1/K5RR w - -|a7c6 a8a2 a1a2 f8a8 c6a5 a8a5|1393|anastasiaMate,attraction,mateIn3,sacrifice
+jdfil|6k1/1R5p/3R2p1/4Np2/3Pp2P/4n1P1/3r1P2/r5K1 w - -|g1h2 d2f2 h2h3 a1h1|1393|anastasiaMate,mateIn2
+WX0Ej|r4r1k/p3Nppp/8/8/4R3/8/PPP3Pb/1K5R b - -|h2d6 h1h7 h8h7 e4h4|1394|anastasiaMate,attraction,mateIn2,sacrifice
+QUlS8|r4rk1/2p2ppp/2N1b3/8/3R4/p1PQ4/5PPP/qR4K1 b - -|a1a2 c6e7 g8h8 d3h7 h8h7 d4h4|1395|anastasiaMate,attraction,mateIn3,sacrifice
+pyZ71|1r3rk1/3p1ppp/p7/3NPP2/1p6/qPp5/P1P5/KR5R b - -|b8b5 d5e7 g8h8 h1h7 h8h7 b1h1|1395|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+cWH5A|Q7/1Pb1k2p/3p4/3Pp3/4Pn2/5P2/5BP1/2q2BK1 w - -|b7b8q f4e2 g1h2 c1h6 f2h4 h6h4|1395|anastasiaMate,mateIn3,pin
+v4Le3|3r1rk1/5ppp/p2p4/2qR1N2/1p3p2/7Q/PPP2RPP/7K b - -|c5f2 f5e7 g8h8 h3h7 h8h7 d5h5|1395|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+d1VYT|1r3r1k/3pNppp/8/1p2b1Q1/3q4/1p3PPR/P3K2P/8 b - -|b3a2 h3h7 h8h7 g5h5|1395|anastasiaMate,attraction,mateIn2,sacrifice
+8TPFi|r4rk1/p1pn1ppp/1p1p4/3P1NP1/4PB2/4K3/P5qR/R7 b - -|g2g4 f5e7 g8h8 h2h7 h8h7 a1h1 g4h3 h1h3|1396|anastasiaMate,attraction,kingsideAttack,mateIn4,sacrifice
+AWGx8|7k/pp4p1/3Q4/2PpnrBP/3n4/P7/6P1/6K1 w - -|g5e3 d4e2 g1h2 f5h5|1396|anastasiaMate,mateIn2
+QoPNg|6k1/Q2b1pp1/3qp2p/P2p4/1r6/1Bn5/2P2PPP/R4RK1 w - -|a5a6 c3e2 g1h1 d6h2 h1h2 b4h4|1398|anastasiaMate,attraction,kingsideAttack,mateIn3,sacrifice
+bxReT|r7/ppR2rk1/4R3/6p1/3nN3/6P1/PP4P1/6K1 w - -|e6e7 d4e2 g1h2 a8h8|1398|anastasiaMate,mateIn2
+OFtMn|5rk1/5ppp/p7/1pR2N2/1Pb5/P3P3/2Q2PPK/q7 b - -|a1a3 f5e7 g8h8 c2h7 h8h7 c5h5|1399|anastasiaMate,attraction,discoveredAttack,mateIn3,sacrifice
+8clJl|6r1/p1k2p1q/1p6/3p4/P2PnPPP/5Q2/4R1RK/8 w - -|h2h3 h7h4 h3h4 g8h8|1399|anastasiaMate,attraction,mateIn2,sacrifice
+1c6eE|4R1k1/p4r1p/3p2p1/3P4/3NP3/5R2/5PPP/q1r2BK1 b - -|g8g7 d4e6 g7h6 f3h3|1399|anastasiaMate,mateIn2

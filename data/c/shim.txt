@@ -1,0 +1,78 @@
+#include <algorithm>
+#include <array>
+#include <cctype>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <functional>
+#include <iomanip>
+#include <iostream>
+#include <iterator>
+#include <map>
+#include <memory>
+#include <numeric>
+#include <optional>
+#include <set>
+#include <sstream>
+#include <stdexcept>
+#include <string>
+#include <string_view>
+#include <tuple>
+#include <type_traits>
+#include <unordered_map>
+#include <unordered_set>
+#include <utility>
+#include <vector>
+//EXTRA
+namespace trn {
+inline bool wait_ = false; inline int no_ = 0, bad_ = 0;
+struct Case { const char* n; void (*f)(); }; inline std::vector<Case>& all() { static std::vector<Case> v; return v; }
+struct Reg { Reg(const char* n, void (*f)()) { all().push_back({n, f}); } };
+[[noreturn]] inline void stop(int c) { std::cout.flush(); std::fflush(stdout); std::exit(c); }
+template <class E> auto what(const E& e, int) -> decltype(std::string(e.what())) { return e.what(); }
+template <class E> std::string what(const E&, long) { return "a value"; }
+struct Thrower { template <class E> void operator=(const E& e) { std::cout.flush(); if (wait_) { std::cout << "\x1dP\n"; stop(0); } std::cout << "\x1dT" << what(e, 0) << "\n"; stop(0); } };
+template <class T> auto show(std::ostream& o, const T& v, int) -> decltype(o << v, void()) { if constexpr (std::is_same_v<T, bool>) o << (v ? "true" : "false"); else if constexpr (std::is_same_v<T, std::string> || std::is_convertible_v<T, const char*>) o << '"' << v << '"'; else if constexpr (std::is_same_v<T, char>) o << '\'' << v << '\''; else o << v; }
+template <class A, class B> void show(std::ostream& o, const std::pair<A, B>& v, long);
+template <class T> void show(std::ostream& o, const T& v, ...);
+template <class T> auto show(std::ostream& o, const T& v, long) -> decltype(v.begin(), void()) { o << "{"; int i = 0; for (auto const& x : v) { if (i) o << ", "; if (i++ == 12) { o << "..."; break; } show(o, x, 0); } o << "}"; }
+template <class A, class B> void show(std::ostream& o, const std::pair<A, B>& v, long) { show(o, v.first, 0); o << ": "; show(o, v.second, 0); }
+inline void show(std::ostream& o, std::nullptr_t, int) { o << "nullptr"; }
+template <class T> void show(std::ostream& o, const T& v, ...) { if constexpr (std::is_enum_v<T>) o << "value " << static_cast<int>(v); else o << "(an object)"; }
+template <class T> std::string str(const T& v) { std::ostringstream o; o << std::boolalpha; show(o, v, 0); return o.str(); }
+struct Res { bool ok; std::string t; };
+template <class T> struct L { const T& v;
+#define TRN_OP(op) template <class U> Res operator op(const U& u) const { return {static_cast<bool>(v op u), str(v) + " " #op " " + str(u)}; }
+  TRN_OP(==) TRN_OP(!=) TRN_OP(<) TRN_OP(>) TRN_OP(<=) TRN_OP(>=)
+  operator Res() const { return {static_cast<bool>(v), str(v)}; } };
+struct D { template <class T> L<T> operator<=(const T& v) const { return {v}; } };
+inline bool ck(Res r, const char* e, bool want = true) { ++no_; if (r.ok == want) return true; ++bad_; std::cout.flush(); std::cout << "\x1d" "F" << e << "\x1f" << r.t << "\n"; return false; }
+}
+namespace Catch {
+struct Approx { double v, e = 1.2e-5, m = 0; explicit Approx(double x) : v(x) {} Approx epsilon(double x) const { auto a = *this; a.e = x; return a; } Approx margin(double x) const { auto a = *this; a.m = x; return a; }
+  bool is(double x) const { return std::fabs(x - v) <= std::max(m, e * (1 + std::fabs(v))); }
+  template <class T> friend bool operator==(const T& a, const Approx& b) { return b.is(static_cast<double>(a)); } template <class T> friend bool operator==(const Approx& b, const T& a) { return b.is(static_cast<double>(a)); }
+  friend std::ostream& operator<<(std::ostream& o, const Approx& a) { return o << "about " << a.v; } };
+namespace Matchers {
+template <class T> struct MatcherBase { virtual ~MatcherBase() = default; virtual bool match(const T&) const = 0; virtual std::string describe() const { return ""; } protected: virtual std::string d_() const { return describe(); } };
+struct Within { double v, t; bool rel; bool match(double x) const { return std::fabs(x - v) <= (rel ? t * std::max(std::fabs(x), std::fabs(v)) : t); } std::string describe() const { std::ostringstream o; o << "should be about " << v; return o.str(); } };
+inline Within WithinAbs(double v, double t) { return {v, t, false}; } inline Within WithinRel(double v, double t = 1e-9) { return {v, t, true}; }
+} using namespace Matchers; }
+using Catch::Approx;
+#define TRN_J2(a, b) a##b
+#define TRN_J(a, b) TRN_J2(a, b)
+#define TRN_N(n, ...) n
+#define TEST_CASE(...) static void TRN_J(trn_f, __LINE__)(); static trn::Reg TRN_J(trn_r, __LINE__){TRN_N(__VA_ARGS__, 0), TRN_J(trn_f, __LINE__)}; static void TRN_J(trn_f, __LINE__)()
+#define INFO(...) do {} while (0)
+#define SECTION(...) if (true)
+#define REQUIRE(...) do { if (!trn::ck(trn::D() <= __VA_ARGS__, #__VA_ARGS__)) return; } while (0)
+#define CHECK(...) REQUIRE(__VA_ARGS__)
+#define REQUIRE_FALSE(...) do { if (!trn::ck(trn::D() <= __VA_ARGS__, "NOT " #__VA_ARGS__, false)) return; } while (0)
+#define CHECK_FALSE(...) REQUIRE_FALSE(__VA_ARGS__)
+#define REQUIRE_NOTHROW(...) do { __VA_ARGS__; } while (0)
+#define REQUIRE_THAT(a, ...) do { auto const& m_ = __VA_ARGS__; auto const& a_ = a; if (!trn::ck({m_.match(a_), trn::str(a_) + " " + m_.describe()}, #a)) return; } while (0)
+#define CHECK_THAT(a, ...) REQUIRE_THAT(a, __VA_ARGS__)
+#define REQUIRE_THROWS_AS(e, ...) do { trn::wait_ = true; (void)(e); trn::wait_ = false; trn::ck({false, "nothing was thrown"}, #e); return; } while (0)
+#define REQUIRE_THROWS(e) REQUIRE_THROWS_AS(e, 0)
+#define throw ::trn::Thrower() =

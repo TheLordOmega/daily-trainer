@@ -14,7 +14,7 @@
   // What the notifications need to know when the app is closed. The service worker reads it from this cache.
   const note = async s => {
     const st = JSON.parse(s), o = { days: Object.keys(st.days).filter(d => active(d)).slice(-400), user: st.set.user || '', off: st.set.off || {}, k: {} };
-    for (const k of KEYS) { const n = next(k), d = n && T[k].data[n - 1]; o.k[k] = { name: T[k].name, at: st.set[k], title: d ? d.t : '', sub: d ? sub(k, d) : '', last: Object.keys(st.days).filter(d => st.days[d][k]).sort().at(-1) || '' } }
+    for (const k of KEYS) { const l = nextL(k); o.k[k] = { name: T[k].name, at: st.set[k], title: l ? l.name : '', sub: l ? l.sub : '', last: Object.keys(st.days).filter(d => st.days[d][k]).sort().at(-1) || '' } }
     await (await caches.open('trainer-note')).put('state', new Response(JSON.stringify(o)));
   };
   const times = () => [...KEYS.filter(k => !S.set.off?.[k]).map(k => S.set[k]), ...(S.set.off?.late ? [] : ['21:00'])].sort().join();
@@ -42,12 +42,13 @@
     // One short line that the Claude widget reads: day, streak, points, next lesson of each subject, the last 7 days.
     line: () => `Trainer ${day()}: ${streak()} days, ${xpAll()} points, lessons ${KEYS.map(k => next(k) || 29).join('.')}, week ${Array.from({ length: 7 }, (_, i) => +active(addDays(i - 6))).join('')}`,
     toWidget: async () => { const text = window.TrainerApp.line(); try { if (nav.share) await nav.share({ text }); else { await nav.clipboard.writeText(text); say('Copied. Paste it in the widget.') } LS.set('tow', text); event() } catch { } },
+    keep: async () => { await swr; if (reg?.active) reg.active.postMessage('all') },
     pinWidget: () => { install(); return true },
   };
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => applyTheme());
   addEventListener('DOMContentLoaded', () => {
     nav.storage?.persist?.().catch(() => { });
-    nav.serviceWorker?.addEventListener('message', e => { if (typeof e.data == 'string' && e.data[0] == '#') location.hash = e.data });
+    nav.serviceWorker?.addEventListener('message', e => { if (typeof e.data == 'string' && e.data[0] == '#') location.hash = e.data; else if (e.data?.dl) { const p = $('#dlp'), { dl, of, end } = e.data; if (end) LS.set('dl', dl >= of); if (p) p.textContent = dl >= of ? 'Everything is on this device.' : end ? `Stopped at ${Math.floor(100 * dl / of)}%. Check your internet, then press the button again.` : `${Math.floor(100 * dl / of)}% is on this device.` } });
     // The back button of the phone closes the lesson, the book or a sheet first.
     if (!window.CloseWatcher || !matchMedia('(pointer:coarse)').matches) return; let cw = null;
     const sync = () => { const open = $('.sheet') || RD || !$('#lesson').hidden; if (open && !cw) { cw = new CloseWatcher(); cw.onclose = () => { cw = null; window.appBack(); setTimeout(sync, 500) } } else if (!open && cw) { cw.destroy(); cw = null } };

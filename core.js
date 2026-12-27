@@ -22,6 +22,7 @@ const I = {
   sound: ico('<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z" fill="currentColor"/><path d="M16 8.500a5 5 0 0 1 0 7M18.700 5.500a9 9 0 0 1 0 13"/>'),
   star: ico('<path d="M12 3.200 14.700 8.900 21 9.700 16.400 14 17.600 20.200 12 17.200 6.400 20.200 7.600 14 3 9.700 9.300 8.900z" fill="currentColor"/>'),
   flag: ico('<path d="M6 21V4h12l-3 4 3 4H6"/>'), list: ico('<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>'), moon: ico('<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>'),
+  sign: ico('<path d="M12 2.500 21.500 12 12 21.500 2.500 12z"/><path d="M12 7.500v5M12 16h.01"/>'),
   code: ico('<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>'), plus: ico('<path d="M12 5v14M5 12h14"/>'), minus: ico('<path d="M5 12h14"/>'), flip: ico('<path d="M7 4v14M4 7l3-3 3 3M17 20V6M14 17l3 3 3-3"/>'), sync: ico('<path d="M20 11a8 8 0 0 0-14-4.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4.500L20 15M20 20v-5h-5"/>'),
 };
 const flame = (n = 1) => `<svg class="flame ${n ? '' : 'cold'}" viewBox="0 0 48 56" aria-hidden="true"><path class="f1" d="M25 2c2 10-13 15-15.500 28C7 43 14 54 25 54s18-8 17-20C41 26 37 22 35 17c-1.500 3.500-3 5-5.500 6C31 14 29 7 25 2z"/><path class="f2" d="M25 26c.5 5-8 8-8 15.500C17 48 20.500 52 25 52s8-4 8-10c0-6-5-8-8-16z"/></svg>`;
@@ -39,13 +40,16 @@ const sub = (k, d) => k == 'code' ? (d.test ? `Test, ${d.test} minutes` : `Read 
 
 // ---- state. localStorage is the fast copy. The artifact's db, or the Android app's own file, is the lasting one.
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem('tr.' + k)) } catch { return null } }, set: (k, v) => { try { localStorage.setItem('tr.' + k, JSON.stringify(v)); return true } catch { return false } } };
-const blank = () => ({ v: 1, done: { chess: {}, code: {}, zh: {} }, days: {}, words: {}, read: {}, miss: {}, pz: { r: 800, n: 0, t: 0 }, set: { chess: '17:00', code: '18:00', zh: '20:00', off: {}, user: '', auto: true, sfx: true, t: 0 } });
+const blank = () => ({ v: 1, done: { chess: {}, code: {}, zh: {} }, days: {}, words: {}, les: { chess: {}, code: {}, zh: {} }, srs: {}, read: {}, miss: {}, pz: { r: 800, n: 0, t: 0 }, set: { chess: '17:00', code: '18:00', zh: '20:00', off: {}, goal: 3, user: '', auto: true, sfx: true, t: 0 } });
 function merge(a, b) {
   const o = blank();
   for (const s of [a, b]) if (s?.v) {
-    for (const k of KEYS) for (const [n, d] of Object.entries(s.done?.[k] || {})) o.done[k][n] = o.done[k][n] < d ? o.done[k][n] : d;
-    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of KEYS) if (v[k]) e[k] = 1 }
-    for (const f of ['words', 'miss']) for (const [w, v] of Object.entries(s[f] || {})) if (!o[f][w] || o[f][w].t < v.t) o[f][w] = v;
+    for (const k of KEYS) for (const f of ['done', 'les']) for (const [n, d] of Object.entries(s[f]?.[k] || {})) o[f][k][n] = o[f][k][n] < d ? o[f][k][n] : d;
+    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of [...KEYS, 'sg', 'l', 'r', 'c']) if (v[k]) e[k] = Math.max(e[k] || 0, v[k]) }
+    for (const [c, v] of Object.entries(s.srs || {})) if (!o.srs[c] || o.srs[c][3] < v[3]) o.srs[c] = v;
+    // words from the first version of the app become cards
+    for (const [h, v] of Object.entries(s.words || {})) if (!o.srs['w:' + h]) o.srs['w:' + h] = [[.5, 1, 2, 4, 8, 16][v.s] || .5, 5, Math.round(Date.parse(v.d) / 864e5) || 0, v.t || 0, 1, 0];
+    for (const f of ['miss']) for (const [w, v] of Object.entries(s[f] || {})) if (!o[f][w] || o[f][w].t < v.t) o[f][w] = v;
     for (const [p, d] of Object.entries(s.read || {})) o.read[p] = o.read[p] < d ? o.read[p] : d;
     if (s.pz && (s.pz.t || 0) >= o.pz.t) o.pz = { ...o.pz, ...s.pz };
     if (s.set && (s.set.t || 0) >= o.set.t) o.set = { ...o.set, ...s.set };
@@ -54,9 +58,10 @@ function merge(a, b) {
 }
 let S = merge(LS.get('state'), null), db = null, dbReady = false, dbWait, writing = false, dirty = false;
 if (APP) try { S = merge(S, JSON.parse(APP.load() || 'null')) } catch { }
+// the next day of the old 28-day plan. The course itself is in course.js
 const next = k => { for (let i = 1; i <= 28; i++) if (!S.done[k][i]) return i; return 0 };
 const did = (k, d = day()) => !!S.days[d]?.[k];
-const active = d => KEYS.some(k => S.days[d]?.[k]);
+const active = d => [...KEYS, 'sg'].some(k => S.days[d]?.[k]);
 function streak() { let n = 0, i = active(day()) ? 0 : -1; while (active(addDays(i - n))) n++; return n }
 const xpToday = () => S.days[day()]?.xp || 0, xpAll = () => Object.values(S.days).reduce((n, d) => n + d.xp, 0);
 const setS = o => { S.set = { ...S.set, ...o, t: Date.now() }; save() };
@@ -65,7 +70,7 @@ let appWait; const toApp = () => { clearTimeout(appWait); appWait = setTimeout((
 // Flat and small on purpose: a widget can use this document as it is.
 function widget() {
   const o = { at: new Date().toISOString(), date: day(), streak: streak(), xp: xpToday(), points: xpAll(), doneCount: KEYS.filter(k => did(k)).length, active: Array.from({ length: 7 }, (_, i) => addDays(i - 6)).filter(active) };
-  for (const k of KEYS) { const n = todayDay(k) || 28, d = T[k].data[n - 1]; o[k + 'Day'] = n; o[k + 'Title'] = d.t; o[k + 'Sub'] = sub(k, d); o[k + 'Done'] = did(k); o[k + 'At'] = S.set.off?.[k] ? '' : S.set[k] }
+  for (const k of KEYS) { const l = nextL(k); o[k + 'Day'] = next(k) || 28; o[k + 'Title'] = l ? l.name : 'Course finished'; o[k + 'Sub'] = l ? l.sub : ''; o[k + 'Done'] = did(k); o[k + 'At'] = S.set.off?.[k] ? '' : S.set[k] }
   const w = ZH[(todayDay('zh') || 28) - 1].w[0] || ZH[0].w[0]; o.word = w[0]; o.pinyin = w[1]; o.meaning = w[2]; o.user = S.set.user || '';
   return o;
 }
@@ -177,7 +182,7 @@ function show() {
     },
     next() { if (closed || L != me) return; closed = true; me.i++; show() },
     info(t = 'Continue') { this.foot([{ t, fn: () => { sfx('tap'); this.next() } }]) },
-    count(ok) { if (counted) return; counted = true; me.all++; if (ok) { me.right++; me.combo++ } else me.combo = 0; addXp(ok ? PT.ok : PT.no); save() },
+    count(ok) { if (counted) return; counted = true; me.all++; if (ok) { me.right++; me.combo++ } else me.combo = 0; addXp(ok ? PT.ok : PT.no); const d = S.days[day()]; d.c = Math.max(d.c || 0, me.combo); save() },
     // graded result. again: the step comes back near the end of the lesson
     done(ok, msg = '', { again = true, title } = {}) {
       this.count(ok); if (!ok && again && me.q.filter(x => x == st).length < 3) me.q.splice(me.key && me.i < me.q.length - 1 ? me.q.length - 1 : me.q.length, 0, st);
@@ -197,19 +202,20 @@ function end() {
   sfx('end'); drawRings($('.end .ringbox')); rise($$('.end>*'), 90, 26); countUp($('#e1'), pts); countUp($('#e2'), all ? Math.round(100 * right / all) : 100, 1100, x => x + '%');
   setTimeout(() => { const e = $('#es'); if (!e) return; e.textContent = s; pop(e, 1.9); burst(...mid(e), 90, undefined, 1.7) }, 650);
 }
-// Three arcs, one for each subject. An arc fills while you work and closes when the lesson is done.
-const part = k => { if (did(k)) return 1; const p = LS.get('pos'), n = next(k); if (!n) return 1; if (p?.key == `${k}:${n}`) { const steps = k == 'chess' ? 14 : 20; return Math.min(.9, .06 + p.i / steps) } return 0 };
+// Three arcs, one for each subject. An arc closes when the daily goal is reached.
+const part = k => Math.min(1, (S.days[day()]?.[k] || 0) / (S.set.goal || 3));
 const rings = () => `<svg class="rings" viewBox="0 0 220 220" role="img" aria-label="${KEYS.map(k => `${T[k].name} ${did(k) ? 'done' : 'not done'}`).join(', ')}">${KEYS.map((k, i) => { const r = 100 - i * 17, c = 2 * Math.PI * r; return `<g class="${k}" transform="rotate(-90 110 110)"><circle cx="110" cy="110" r="${r}" class="tr"/><circle cx="110" cy="110" r="${r}" class="ar" data-k="${k}" stroke-dasharray="${c}" stroke-dashoffset="${c}"/></g>` }).join('')}</svg>`;
 const drawRings = el => requestAnimationFrame(() => requestAnimationFrame(() => $$('.ar', el).forEach((a, i) => { a.style.transitionDelay = i * 110 + 'ms'; const p = part(a.dataset.k); a.style.strokeDashoffset = a.getAttribute('stroke-dasharray') * (1 - p); a.style.opacity = p ? 1 : 0 })));
 // a multiple-choice step used by all subjects
-function choice({ tag, q, body = '', o, a, why = '', two, big, han, onShow, after }) {
+// pics: a picture for each option, shown in place of its text
+function choice({ tag, q, body = '', o, a, why = '', two, big, han, pics, onShow, after }) {
   return ui => {
     const ord = shuffle(o.map((_, i) => i)); let pick = null;
-    ui.html(`${tag ? `<span class="tag">${esc(tag)}</span>` : ''}<h2>${esc(q)}</h2>${body}<div class="opts ${two ? 'two' : ''}">${ord.map(i => `<button class="opt ${big ? 'big' : ''} ${han ? 'han' : ''}" data-i="${i}" aria-pressed="false">${esc(o[i])}</button>`).join('')}</div>`);
+    ui.html(`${tag ? `<span class="tag">${esc(tag)}</span>` : ''}<h2>${esc(q)}</h2>${body}<div class="opts ${two ? 'two' : ''}">${ord.map((i, n) => `<button class="opt ${pics ? 'pic1' : ''} ${big ? 'big' : ''} ${han ? 'han' : ''}" data-i="${i}" aria-pressed="false">${pics ? `<img src="${pics[i]}" alt="Picture ${n + 1}">` : esc(o[i])}</button>`).join('')}</div>`);
     const bs = $$('.opt', ui.el), check = () => {
       if (pick == null) return; const ok = pick == a;
       bs.forEach(b => { b.disabled = true; if (+b.dataset.i == a) { b.classList.add('right'); pop(b, .94) } else if (+b.dataset.i == pick) b.classList.add('wrong') });
-      after?.(ok); ui.done(ok, `${ok ? '' : `Right answer: ${esc(o[a])}. `}${esc(why)}`);
+      after?.(ok); ui.done(ok, `${ok ? '' : `Right answer: ${esc(o[a].replace(/\.$/, ''))}. `}${esc(why.call ? why(ok) : why)}`);
     };
     ui.foot([{ t: 'Check', off: 1, fn: check }]);
     bs.forEach(b => b.onclick = () => { sfx('tap'); pick = +b.dataset.i; bs.forEach(x => x.setAttribute('aria-pressed', x == b)); $('#lb0').disabled = false });

@@ -729,7 +729,7 @@ class API {
     this.memfs.addFile(input, contents);
     const clang = await this.getModule(this.clangFilename);
     return await this.run(clang, 'clang', '-cc1', '-emit-obj',
-                          ...this.clangCommonArgs, '-O2', '-o', obj, '-x',
+                          ...this.clangCommonArgs, '-O2', '-std=c++17', '-fno-threadsafe-statics', '-mthread-model', 'single', '-o', obj, '-x',
                           'c++', input);
   }
 
@@ -775,7 +775,7 @@ class API {
         lld, 'wasm-ld', '--no-threads',
         '--export-dynamic',  // TODO required?
         '-z', `stack-size=${stackSize}`, `-L${libdir}`, crt1, obj, '-lc',
-        '-lc++', '-lc++abi', '-lcanvas', '-o', wasm)
+        '-lc++', '-lc++abi', '-lcanvas', 'lib/clang/8.0.1/lib/wasi/libclang_rt.builtins-wasm32.a', '-o', wasm)
   }
 
   async run(module, ...args) {

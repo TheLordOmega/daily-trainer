@@ -1,0 +1,420 @@
+Qt037|3r4/p3kp1p/2p5/2b1q3/4n3/PP6/1B1PN1PP/2RK1B1R w - -|b2e5 d8d2 d1e1 c5f2|1400|mateIn2,morphysMate
+78fqN|2k1rb2/p5p1/8/1p3r2/2pKnP2/2P5/PP1B4/4RR2 w - -|e1e4 f8c5|1400|mateIn1,morphysMate
+bYq5P|8/6N1/4B1p1/3P2k1/2b2b2/R4K1P/5P2/4r3 w - -|e6g4 c4d5|1401|mateIn1,morphysMate
+LK3cC|5k2/p4p2/1p3P1N/3pb1K1/7P/P3B3/1P1R4/3b1r2 w - -|d2d5 e5f6|1402|mateIn1,morphysMate
+wKmBI|1k6/5p1p/1B2p3/NP1bPp2/5P2/3p4/2n4r/2RK1R2 w - -|f1g1 d5f3|1402|mateIn1,morphysMate
+mT8Q2|1nk3r1/p1pp1q1p/1p1P1B1b/4P3/3P4/1Q1B1b2/PP3PPP/R4RK1 w - -|b3f7 g8g2 g1h1 g2g4|1403|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+i4xtK|r2r2k1/1p2pp2/p1n4p/1B4p1/8/2b1PNB1/b3KPPP/2R4R w - -|b5c6 a2c4|1403|mateIn1,morphysMate
+S2NqM|5rk1/p1p3pp/2Q5/2b5/8/2P1qP1b/Pr4PP/R3R2K w - -|e1e3 h3g2 h1g1 c5e3|1404|intermezzo,mateIn2,morphysMate
+cdsK5|3r4/p4pk1/QpP3p1/2b1p2p/P3P1bP/2P3P1/1PB4K/R7 w - -|a6a7 d8d2 h2h1 g4f3|1404|fork,mateIn2,morphysMate
+yDCsd|5rRk/1pp1rB2/1b1p3p/pP2p3/P2P4/KQP5/5q2/6R1 b - -|f8g8 g1g8 h8h7 f7g6|1404|mateIn2,morphysMate
+GG5Pl|2n2rk1/pp5p/3BP1p1/2p3rn/2PbB3/2N2P1P/PP5K/R6R w - -|d6f8 d4e5 f3f4 e5f4|1404|mateIn2,morphysMate
+h6er8|rnb2b1r/ppp1kBp1/4Pn1p/6N1/4p3/1P6/P1P2PPP/RNBR2K1 b - -|h6g5 c1a3 c7c5 a3c5|1405|mateIn2,morphysMate
+qdCUf|2R5/6p1/p1Br1p1k/1p4p1/1P1p4/P1nP1R1P/2P1rPK1/8 b - -|e2c2 c8h8 h6g6 c6e8|1405|mateIn2,morphysMate
+ubRkl|7r/ppk3pp/2n3r1/2b5/8/2N2PKP/PP1P4/R1B3NR w - -|g3h2 c5d6 f3f4 d6f4|1405|mateIn2,morphysMate
+mmn7v|5B2/R1P3p1/5pk1/8/P5b1/8/2r4p/7K w - -|c7c8q g4f3|1405|mateIn1,morphysMate
+gRJCB|r4rk1/p6p/4Bp2/2bp3b/5P2/1PB5/P1P5/R4R1K b - -|h5f7 f1g1 c5g1 a1g1 g8h8 c3f6|1406|mateIn3,morphysMate,sacrifice
+Sc4Uf|b7/6pk/1R1N4/2B2p2/3P3K/5P1P/6r1/8 w - -|d6f5 g7g5 h4h5 a8f3|1406|mateIn2,morphysMate
+zBgrK|8/1R6/7k/3BKN2/4P3/8/7P/1qq5 b - -|h6g5 b7g7 g5h5 d5f7|1406|mateIn2,morphysMate
+TI6eU|r1b1kb1r/pp4pp/2n2n2/1N2pp2/2B1p3/4B3/PPP2PPP/3RK1NR b Kkq -|a8b8 b5c7 e8e7 e3c5|1406|mateIn2,morphysMate
+lYu1y|r7/p5bk/1pn3N1/2p3Pp/8/1BP3q1/PP1B4/1K3R2 b - -|h7g6 b3c2 g3d3 c2d3|1407|mateIn2,morphysMate
+prdJj|8/6pk/3Bb2p/R7/5P1K/7P/6r1/8 w - -|d6e5 g7g5 f4g5 h6g5 h4h5 e6f7|1408|mateIn3,morphysMate
+WrY2X|8/1p1b4/p3r2p/P1RpBKp1/1P1P4/3k1P1P/6P1/8 w - -|c5d5 e6d6|1408|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+YNFDM|r1r4k/1Q2B1bp/6p1/p7/1p2p1n1/8/P1P1K3/1R5R w - -|b1g1 c8c2 e2d1 g4e3 d1e1 g7c3|1408|exposedKing,mateIn3,morphysMate
+3DnsT|6r1/2q1kp2/1P2p2p/1B1p3b/3P3b/2N1P1p1/1PP2P1P/R4RK1 w - -|b6c7 g3f2 g1h1 h5f3|1409|advancedPawn,discoveredCheck,doubleCheck,kingsideAttack,mateIn2,morphysMate
+JMGgF|1r2r3/b4p1k/3p1N2/1p5p/4P3/1P5P/PB4R1/7K b - -|h7h6 b2c1 a7e3 c1e3|1410|mateIn2,morphysMate
+pTVVC|1rb1kb1r/ppN2ppp/1nn1p3/2p1P3/2P5/4BN2/PP3PPP/2KR1B1R b - -|e8e7 e3c5|1410|mateIn1,morphysMate
+FXo8f|8/1p4pn/p2p1p1p/P2P2kP/1P2P1n1/2r1P2K/8/3BR3 b - -|g4e5 e1g1 e5g4 g1g4 g5h5 g4g7|1410|discoveredAttack,discoveredCheck,mateIn3,morphysMate
+1CVsr|5r2/7p/1p2Bnpk/1P3p2/3B1b2/2QP1R1P/r7/2NRK2q w - -|f3f1 f4g3 d4f2 g3f2|1411|attackingF2F7,mateIn2,morphysMate
+afduN|8/3R2p1/P3pk2/1R6/5bp1/4p3/r5P1/3K4 w - -|a6a7 e3e2 d1e1 f4g3|1412|advancedPawn,mateIn2,morphysMate
+tRClj|2kr1bnr/ppp2ppp/4b3/4P3/1n6/2N1PN2/PP3PPP/R1B1KB1R w KQ -|a1b1 b4c2 e1e2 e6c4|1412|mateIn2,morphysMate
+2hVi6|8/pp4k1/3b2p1/8/3pB3/3PnR2/PP3K1r/6R1 w - -|f2e1 d6b4|1412|mateIn1,morphysMate
+86srR|4b3/5k2/Q4pp1/4p2p/4P2K/P4P1P/6r1/8 w - -|a6f1 g6g5 h4h5 f7g7|1412|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+eE2r0|r5k1/2p2p2/3b1Pp1/2p4K/2P4P/1P1RB3/5Pr1/3R4 w - -|h5h6 d6f8|1412|mateIn1,morphysMate
+rIH8K|r4r2/bpp2p2/p3bn1p/4Bk2/PPB5/2P3R1/5PPP/4R1K1 b - -|f6d7 c4d3|1414|mateIn1,morphysMate
+bTbfx|r3r1nk/1p2qp2/2p1bpPp/7P/1Pp1BP2/P1Q1P3/5K2/6RR b - -|e6f5 g6g7 h8h7 e4f5|1414|advancedPawn,kingsideAttack,mateIn2,morphysMate
+XJ3bl|3n2rk/p1ppB3/1p6/4p3/3P4/5b2/PP3PPP/R4RK1 w - -|e7d8 g8g2 g1h1 g2g7|1414|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+cfXfW|8/3B4/2pR2k1/5p2/2P5/6K1/2r3PP/r7 b - -|g6g5 h2h4 g5h5 d7e8|1415|mateIn2,morphysMate
+yLOND|5r1k/3Q2p1/p6p/1p4n1/8/2PB2P1/1P5K/3b4 w - -|d7d6 f8f2 h2g1 g5h3 g1h1 d1f3|1415|mateIn3,morphysMate
+Xmo1m|3R4/pp2rpk1/2pB1n2/7p/7K/PP2r3/6R1/8 b - -|g7h6 d8h8 f6h7 d6f4|1415|mateIn2,morphysMate
+zLj74|1r3k1r/pp2Qppp/2B1pn2/5b2/2P5/2P5/P4PPP/R1BR2K1 b - -|f8e7 c1a3|1416|mateIn1,morphysMate
+9n4jk|2r3k1/7p/2b2R2/b2pR3/2rB2P1/2P2PKP/8/8 b - -|a5c3 e5g5 g8h8 f6f8|1416|discoveredCheck,doubleCheck,mateIn2,morphysMate,pillsburysMate
+EoHC3|2r5/1R5R/4pk1p/4n1p1/1B4P1/6KP/P1r5/8 b - -|f6g6 b7g7 g6f6 b4e7|1417|mateIn2,morphysMate
+9HTL9|r4b1k/6pp/2b3N1/1pq1p3/3pP2Q/6PB/1Pp4P/5RK1 b - -|h8g8 h3e6|1417|mateIn1,morphysMate
+7YfnG|7r/5kpp/pp1B1pn1/8/1P6/b4K2/2B2PPP/4R3 b - -|h8d8 c2b3|1419|mateIn1,morphysMate
+iKjeS|6k1/5pb1/2p3p1/B1p2q2/P2p1QPK/1P1P3P/2P1R3/6r1 w - -|g4f5 g7f6 f4g5 f6g5|1419|mateIn2,morphysMate
+HAcNi|8/2p5/2p5/2P2pp1/1P3k1p/1K5P/rB3nP1/4R3 b - -|a2a8 b2e5|1419|mateIn1,morphysMate
+gGKKE|3kr3/1pp2p1p/6pn/2PB4/6b1/2b3P1/3N1P1P/3R1K1R w - -|f2f3 g4h3 f1f2 c3d4|1419|mateIn2,morphysMate
+GiaMI|r7/ppp2N2/3k1BR1/3P4/2Pn1K2/1P6/r7/8 b - -|d6c5 f6e7|1419|mateIn1,morphysMate
+pYfI3|2kr4/pppbnp2/4p3/7B/3b4/2N3B1/PPP4P/R4RK1 w - -|g3f2 d8g8 g1h1 d7c6 c3e4 c6e4 h5f3 e4f3|1420|kingsideAttack,mateIn4,morphysMate
+VyPvl|r5n1/pb2n1p1/1p1R3p/1B3k2/5P2/BPP3PP/8/6K1 b - -|b7e4 b5d7|1420|mateIn1,morphysMate
+5R6Bn|1rb2b1r/1pN1kppp/p1n1pn2/4p1N1/2B5/1P6/P4PPP/R1BR2K1 b - -|h7h6 c1a3 c6b4 a3b4|1420|mateIn2,morphysMate
+wkvJL|6k1/5bb1/3p1p2/1p1P2p1/p3Q1Pp/P1rB1P1P/5q1B/4R2K b - -|c3a3 e4h7 g8f8 h2d6|1421|kingsideAttack,mateIn2,morphysMate
+dGDpb|6k1/8/4pBp1/2b1P1K1/5P2/6r1/R7/8 w - -|g5h6 c5f8 f6g7 f8g7|1421|mateIn2,morphysMate
+JEYz0|r3k2r/ppp2Ppp/5n2/8/2B2pq1/1P3N2/P1P1R1PP/b1B3K1 b kq -|e8f8 c1a3 c7c5 a3c5|1421|mateIn2,morphysMate
+HVVOa|r6r/8/5R1p/p1p3p1/3p1kP1/PB1P1Pbn/3K4/2B2R2 b - -|f4e5 f6e6 e5f4 d2c2|1421|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+LaQ6Z|5Q2/1N2p1rp/4P2k/3Pp3/5b1K/7P/PP6/8 w - -|b7d8 f4g3|1421|mateIn1,morphysMate
+uOnZP|2k5/p5pp/3p1r2/1BP5/1P1pP3/P2n4/4bP1P/R4RK1 w - -|b5d3 f6g6 g1h1 e2f3|1421|mateIn2,morphysMate
+kTQ0w|5r2/2p1k1pQ/Pb2P2p/1P6/6rP/3B4/6PK/1R6 w - -|d3e2 g4h4 h2g3 b6f2|1422|mateIn2,morphysMate
+IajkN|1r5r/p3kppp/1pB1pn2/1P6/8/2b3P1/P4P1P/2BRR1K1 b - -|c3e1 c1a3 e1b4 a3b4|1422|mateIn2,morphysMate
+JkyYy|7r/7p/2B5/5p2/7k/1bP3R1/rP3B1P/2K5 b - -|h4h5 c6f3 h5h6 f2e3 f5f4 e3f4|1422|mateIn3,morphysMate
+eOlYF|7k/p5p1/1bb4p/1p6/1P6/P2B4/5rPP/2BR3K w - -|d1d2 c6g2 h1g1 f2d2|1424|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+plHlW|1Rk5/p5p1/4r1p1/3pP1qn/3P4/P2B1pP1/K6P/1R6 b - -|c8c7 b1b7 c7c6 d3b5|1424|mateIn2,morphysMate
+msqFt|Q7/1R3pkp/1N1p2p1/6b1/3P4/1N2n2P/r7/3K4 w - -|d1e1 g5h4|1425|mateIn1,morphysMate
+ZcPC3|8/7p/3R4/1p3k2/p1b2B2/2P2BP1/1r3b1P/3K4 w - -|f4c1 c4b3|1425|mateIn1,morphysMate
+x9oEr|2b1B3/p5k1/1p6/3p4/P2P4/1nP1P3/6rN/1K1R3R w - -|d1g1 c8f5 e3e4 f5e4|1425|mateIn2,morphysMate
+FhWOi|8/8/1pR5/p1b1kpBp/2P4P/5K2/1n6/8 b - -|a5a4 g5f6|1426|mateIn1,morphysMate
+nBtKA|8/1p4B1/6p1/2pR2kp/2P5/PP3PbP/r3r1P1/6K1 b - -|g5f4 g7h6 g6g5 h6g5|1426|mateIn2,morphysMate
+HpYXO|2r2b1k/8/p2pBpRp/3P4/5P2/8/1qP4P/6RK b - -|c8c2 g6g8 h8h7 e6f5|1427|fork,mateIn2,morphysMate
+i03W3|2kr3r/ppp3pp/4p3/2b1np2/2b1KB2/2N3P1/PPP2PBP/R3R3 w - -|e4e5 c5d4|1428|mateIn1,morphysMate
+a0Gnx|6k1/pbp3p1/2q5/2p2r1p/2P2pQ1/8/P2B1PPP/2R2RK1 w - -|g4f3 c6f3 g2f3 f5g5 g1h1 b7f3|1428|intermezzo,kingsideAttack,mateIn3,morphysMate
+77PGo|8/p4r1k/7p/p1P2p2/5q2/2Bpp2r/B2N2RP/7K b - -|f7c7 a2g8|1428|mateIn1,morphysMate
+4UX2k|r6r/ppN1kpp1/4p1b1/4P1q1/1b1RP2p/1P4nP/PB4B1/2R1Q1K1 b - -|b4e1 b2a3 e1b4 a3b4|1428|mateIn2,morphysMate
+R6QEE|8/6rk/p3b2N/1p5K/6PP/2P5/1P3R2/8 w - -|h6f5 e6f7|1429|mateIn1,morphysMate
+LXk3f|1R6/Q7/7p/7b/2p1P3/8/1P2r3/2RK1k2 w - -|b8f8 e2f2 f8f3 h5f3|1430|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+PJoZw|6rk/4P2p/8/2p2p1B/3b2n1/7K/Pr4PP/R3R3 w - -|e7e8q g4f2 h3h4 d4f6|1431|mateIn2,morphysMate
+evDmY|rnb2k1r/ppp3p1/5nq1/6N1/5b2/1Q6/PP1B1PP1/4RRK1 b - -|f4g5 d2b4 c7c5 b4c5|1431|mateIn2,morphysMate
+nRxIN|R7/6k1/8/p1p2r2/2b5/6PK/5r1P/1B2R3 w - -|e1d1 f5h5 h3g4 c4e2|1432|mateIn2,morphysMate
+gcPCl|7N/2k1P2p/1pP4b/1B1P3p/2P5/8/2n1r1PP/2K4R w - -|c1b1 c2a3 b1a1 h6g7|1432|mateIn2,morphysMate
+Ju90o|3rk2r/ppp2ppp/3b4/8/8/nP4PP/P1P1PP2/RN2KB1R w KQk -|b1a3 d6b4 c2c3 b4c3|1432|fork,mateIn2,morphysMate
+1FH0f|4rrk1/1pp2ppp/p1p2Bb1/5P1Q/8/6R1/P1q3PP/5RK1 b - -|g6h5 g3g7 g8h8 g7g5|1432|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+knmYW|r1br2k1/p4p1p/1p2pp2/8/1b2B3/4PN1P/PpP1KPP1/1R5R w - -|e4a8 c8a6 c2c4 a6c4|1433|mateIn2,morphysMate
+JH6AK|2k3rr/pbp5/8/1Pp2P2/P1P5/3P1p2/1q3Q1p/R4R1K w - -|f2b2 f3f2|1433|advancedPawn,discoveredAttack,discoveredCheck,mateIn1,morphysMate
+IrZS8|5k2/1R1R1p2/4p1p1/7b/2P4P/2P1b3/5rBP/7K w - -|g2e4 f2f1 h1g2 f1g1 g2h3 h5g4|1433|mateIn3,morphysMate
+Bpimp|8/5r1k/2R3p1/4b2p/6KN/7P/5PP1/8 w - -|g4g5 e5f4|1433|mateIn1,morphysMate
+9192s|7r/7p/R6B/2p2kp1/nbP5/5K2/3r1PP1/8 b - -|h8d8 g2g4 f5e5 h6g7|1435|mateIn2,morphysMate
+f8JkV|8/1p5p/pR6/2pB1p1k/P2b3P/4rPP1/3K4/8 b - -|f5f4 d5f7|1435|mateIn1,morphysMate
+GEJ5l|r4rk1/pp3ppp/5B2/3b3q/8/2P3R1/PP2Q1PP/R6K b - -|h5e2 g3g7 g8h8 g7g3|1435|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+dh7xA|6k1/R2N4/5p2/3p2p1/2bP2Kp/4P2P/5rP1/8 w - -|g2g3 c4e2|1436|mateIn1,morphysMate
+gmDrQ|6k1/pp4p1/2p3Np/4bB2/6K1/1P4rP/P2R4/8 w - -|g4h5 g3g5 h5h4 e5g3|1436|fork,mateIn2,morphysMate
+cX0B3|6B1/6p1/3R2k1/3Pp1p1/5r2/7P/2r2PK1/8 b - -|g6f5 g8h7 g7g6 h7g6|1436|mateIn2,morphysMate
+192cL|r1b2b1r/pp4p1/1npqNnkp/8/2BP4/3Q4/PPP2PPP/R1B1R1K1 b - -|g6f7 e6g5|1436|discoveredCheck,doubleCheck,mateIn1,morphysMate
+uK9hI|3r1r1k/5R1p/6p1/p1P1B3/2P5/5bP1/P4P1P/6K1 b - -|h8g8 f7g7 g8h8 g7g6 f8f6 e5f6|1437|discoveredAttack,discoveredCheck,mateIn3,morphysMate
+Kyu8e|2r3nr/pp2k1pp/2n1N1b1/4P1B1/1bp1P3/5N2/PP4PP/2KR1B1R b - -|e7e6 f1c4|1439|mateIn1,morphysMate
+azRzJ|3r2k1/pp3ppp/2n5/2b1p3/8/PbNKPP2/1P2N1PP/R6R w - -|d3e4 b3c2|1440|mateIn1,morphysMate
+rAhqv|2krr3/1pp3pp/p1b2n2/8/8/2b1BN2/PPP1KPPP/R3R3 w - -|b2c3 c6b5 c3c4 b5c4|1440|mateIn2,morphysMate
+EG846|7k/8/8/P4ppP/2Bb4/1P3P2/R3P1KP/2r5 w - -|f3f4 c1g1 g2h3 g5g4 h3h4 d4f6|1440|mateIn3,morphysMate
+WPLar|r4rk1/p5pp/8/7q/3bQK2/8/PPPB1PP1/R3R3 w - -|f4g3 d4f2|1440|mateIn1,morphysMate
+S3xG1|6R1/4p2p/4r2k/2P5/3b2PB/8/5P2/6K1 b - -|d4c5 h4g5|1441|mateIn1,morphysMate
+mOrOn|r4r1k/ppp1qpRp/3p1n2/8/3QP3/1b3P2/PB3P1K/R7 b - -|h8g7 a1g1 g7h8 d4f6 e7f6 b2f6|1442|deflection,mateIn3,morphysMate
+O0WYB|8/pp4bk/6b1/3B2P1/6QP/P1NPn3/1r6/4K3 w - -|g4f3 g7c3|1442|hangingPiece,mateIn1,morphysMate
+vrmK9|R7/1p2k3/1r5p/2b2bpB/4p3/6B1/P1r2PPP/K2R4 b - -|c5b4 a8e8 e7f6 g3e5|1443|mateIn2,morphysMate
+M6MGd|8/1k3p2/p5r1/3p3p/N2bp3/1P3b1B/R4P1K/2B5 w - -|c1e3 d4e5 e3f4 e5f4|1443|mateIn2,morphysMate
+KMT15|8/p1k2P2/1p2B2b/2p1N2p/2P1b3/1P6/P5r1/2K2R2 w - -|c1d1 e4c2 d1e1 h6d2|1444|mateIn2,morphysMate
+qcq4h|r3k1r1/1p2Pp2/1qN4p/p7/2b2P2/5QnP/PP4BK/3RR3 b q -|b7c6 f3c6 b6c6 g2c6|1444|fork,mateIn2,morphysMate
+HOVWA|8/3N1k1p/4p1p1/1B3p2/P4b2/1Pr4P/4Q1Pq/3R1K2 w - -|b5c4 h2h1 f1f2 f4g3|1446|mateIn2,morphysMate
+7LJBb|1rb1kb1r/pp2pppp/2n2n2/1N6/2B5/4B3/PP3PPP/2KR2NR b k -|e7e5 b5c7 e8e7 e3c5|1446|mateIn2,morphysMate
+HYwSJ|8/3R1p2/4p1pp/1Br1kn2/P7/4PP2/5K1P/8 b - -|f7f6 f3f4 e5e4 b5d3|1447|mateIn2,morphysMate
+Cdy4g|5rk1/bp5p/p7/PPpP2pb/8/B2BP1KP/3P1r2/R5NR w - -|b5b6 a7b8 d5d6 b8d6|1448|mateIn2,morphysMate
+KJdrF|2kr4/pb3p1p/2q2B2/2b1p3/8/2NP1N2/PPP1QPrP/R4RK1 w - -|g1g2 d8g8 f6g5 g8g5 g2h1 c6f3 e2f3 b7f3|1448|deflection,mateIn4,morphysMate,pin
+687AH|8/6kR/p5p1/B3ppN1/3p2n1/1P4K1/1r6/8 b - -|g7f6 a5d8|1448|mateIn1,morphysMate
+AmTh7|3r3k/pb3p1p/1p3pP1/2p1p3/8/P3B1P1/5Q1P/R1R2K1q w - -|f1e2 b7a6 c1c4 a6c4|1449|mateIn2,morphysMate
+YmICf|5r2/p5Rk/1p3P2/7p/2p4r/PbB5/1P2K3/8 b - -|h7h6 c3d2 h4f4 d2f4|1449|mateIn2,morphysMate
+1zE06|r4r2/pp3pBk/1qp2n2/8/2Bb4/2N2P1P/PPK2PR1/6R1 b - -|f8g8 c4d3 f6e4 d3e4 f7f5 e4f5|1450|exposedKing,mateIn3,morphysMate
+3NaNK|8/8/4b3/2p3k1/2Pr1p1N/5K2/5P2/2R5 w - -|h4g2 e6g4|1450|mateIn1,morphysMate
+wUVkY|2k2b1r/ppp3pp/1r2p3/5p2/2BP1P2/2q1P2P/P1Q2P1B/1K1R3R w - -|b1c1 f8a3|1450|mateIn1,morphysMate
+vBypk|6r1/1bk5/pp1p4/2p5/4PKP1/2NP3r/PPP1B3/6R1 w - -|g4g5 g8f8 f4g4 b7c8|1451|mateIn2,morphysMate
+78xzw|1r2k3/1BR2pbp/4p1p1/4P3/5P2/1p6/1r4PP/3R2K1 b - -|g7f8 b7c6|1452|mateIn1,morphysMate
+NCk5f|r4rk1/ppp2ppp/1b1p1B2/8/1P2b3/2PB4/P4P1P/RN2K1R1 b Q -|e4d3 g1g7 g8h8 g7g1|1452|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+flE6Y|4R3/6p1/2pr4/p3R2Q/Pb3k2/3KnP2/1P1N3P/8 w - -|d3e2 d6d2 e2e1 d2b2|1452|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+00Vdx|2k3rr/ppp2p1p/2np1B2/8/4P3/2NB1b2/PPP2PPP/R4RK1 w - -|f6h8 g8g2 g1h1 g2g4|1453|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+8jRCD|r4rk1/5ppp/p3pB2/1p2P3/2p3R1/P4n1K/5P1P/8 b - -|c4c3 g4g7 g8h8 g7g2|1453|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+k3ibH|1rr2k2/2Q1Rppp/p2B4/3q4/1p6/6PP/PPP2P2/1K2R3 b - -|c8c7 e7e8|1454|discoveredCheck,doubleCheck,mateIn1,morphysMate,pillsburysMate
+TMShc|3r1rk1/p1Q1n1bp/1p2pqp1/8/2P2B2/2N1P3/PP2BPbP/R3K2R w KQ -|h1g1 f6c3 b2c3 g7c3|1456|mateIn2,morphysMate,sacrifice
+feBgh|3r4/p6p/2n2Rk1/4p3/6b1/PBP3P1/3r3P/4KR2 b - -|g6g5 h2h4 g5h5 b3f7|1457|mateIn2,morphysMate
+Vfpkj|4r3/1ppk2pp/1pp5/8/1n6/P2b1PN1/6rP/R1BK3R w - -|a3b4 d3c2|1457|mateIn1,morphysMate
+xklxA|3k2r1/p2bb2p/1p5P/3P3K/4NR2/5N2/PB3PP1/2R5 w - -|d5d6 d7e8 f4f7 e8f7|1458|mateIn2,morphysMate
+DHQbV|3rkbnr/1p3ppp/p3b3/8/1n2P3/2N2N2/PP3PPP/R1B1KB1R w KQk -|a1b1 b4c2 e1e2 e6c4|1459|mateIn2,morphysMate
+HFvAo|rn2kb1r/pp3pp1/2p1pn1p/1N3b2/Q7/4B2N/PPq2PP1/3RK2R b Kkq -|c2a4 b5c7 e8e7 e3c5|1459|fork,mateIn2,morphysMate
+pxBy2|4rr2/7B/1p6/p6k/8/PK3p1p/1P6/2B3R1 b - -|f3f2 h7g6 h5h4 c1g5|1459|fork,mateIn2,morphysMate
+Wadch|4R3/1P4kp/3N2p1/4p3/5b2/4p2P/1r4P1/3K4 w - -|b7b8q e3e2 d1e1 f4g3|1459|advancedPawn,mateIn2,morphysMate
+cCq59|4rrk1/pp5p/3p1p2/3P1Pp1/q1PQ1n2/2B5/P1P2P2/R4KR1 b - -|f4e2 g1g5 g8h8 d4f6 f8f6 c3f6|1460|kingsideAttack,mateIn3,morphysMate,sacrifice
+daD5E|4R3/1p4bN/1rn3p1/3p1k1p/5p2/1BP4P/PP2K1P1/8 b - -|b6b5 b3c2|1460|mateIn1,morphysMate
+ieHBH|r2k2r1/2p4p/p1p2p2/2pN4/7B/5b2/PP3PPP/R4RK1 w - -|d5f6 g8g2 g1h1 g2g6|1461|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+df7eS|4k3/p3b2p/8/1p2Pb1K/5P2/1PPR1P2/P5rP/3R4 w - -|d3d2 f5g6 h5h6 e7f8|1461|mateIn2,morphysMate
+4abOF|4kn2/1N2b1Q1/p2pb1p1/1p2p3/4P3/5P2/Pnr2B2/R3KB2 w Q -|f2b6 e7h4 b6f2 h4f2|1461|attackingF2F7,mateIn2,morphysMate
+NO73r|6k1/5pp1/1pQNpb2/4N2p/3P4/4n3/r5P1/3K4 w - -|d1e1 f6h4 g2g3 h4g3|1462|mateIn2,morphysMate
+Dh3y7|5B2/Q5pk/5p2/P3n1p1/7P/2P5/r5b1/5K2 w - -|f1e1 e5d3 e1d1 g2f3|1463|mateIn2,morphysMate
+jrbbR|5r2/4k3/3p2QP/2b1p1N1/4P3/4r3/6P1/1R1R1K2 w - -|f1g1 e3h3 d1d4 c5d4|1463|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+ALKDn|R7/2N2k1p/3p4/3P4/4PBb1/6Pn/4r2K/8 w - -|h2h1 g4f3|1463|mateIn1,morphysMate
+2G2Y1|1rR5/bP6/B2p4/3k3p/5P2/3K4/8/8 b - -|h5h4 a6c4|1464|mateIn1,morphysMate
+I6u5u|rn2k2r/pp1b1pp1/3Rpn1p/8/Q3B3/2N1B2q/PP3P1P/2KR4 b kq -|d7a4 d6d8 e8e7 e3c5|1465|mateIn2,morphysMate
+dHZHT|8/pRk4p/2p3p1/2Npb1Bn/8/5P1K/P3r2P/8 b - -|c7d6 g5e7|1466|mateIn1,morphysMate
+rTlxD|k5r1/4Q3/p3p3/4P3/2Pp1P2/3r4/P3bR1P/2B4K w - -|h2h4 d3h3 f2h2 e2f3|1467|mateIn2,morphysMate
+qVKjY|5kr1/p7/1p2P2p/2p1B3/2P1B3/2P5/P1b4P/3qQ2K w - -|e1d1 c2e4 d1f3 e4f3|1467|hangingPiece,mateIn2,morphysMate
+ki7yY|r1br2k1/5pp1/2p5/p7/1b2p3/2N1B3/PPP1KPPP/R6R w - -|c3a4 c8a6 c2c4 a6c4|1467|mateIn2,morphysMate
+y1UcC|8/1p3Bp1/3P2k1/6Np/4R2P/2Pn2PK/5r2/r7 b - -|g6f6 e4e6 f6f5 f7g6|1468|mateIn2,morphysMate
+uNbSp|6k1/1p5p/p2p2p1/3Pbr2/2P5/1P3KPP/P2NR3/8 w - -|f3g4 h7h5 g4h4 e5f6|1468|mateIn2,morphysMate
+WjUqI|2krr3/p1p2ppp/b1p5/8/1b2PB2/P1N2P2/1P2K1PP/R6R w - -|e2e3 b4c5|1469|mateIn1,morphysMate
+GCL7P|6rk/p1p2p1p/2b5/8/5P1P/2NP3K/PP3Pr1/R1B2R2 w - -|c3e4 c6d7 f4f5 d7f5|1469|mateIn2,morphysMate
+8Bv71|3r2B1/R6p/6pk/5p2/5P1K/p6P/8/r7 b - -|g6g5 f4g5 h6g6 g8h7|1469|mateIn2,morphysMate
+qaqpa|r1b1kb2/1p4p1/p3pp2/5B2/1np2n2/2N1B3/PP2QP2/3R1K2 b q -|f4e2 f5g6 e8e7 e3c5|1470|mateIn2,morphysMate
+fMTOx|8/pbp3k1/1p6/2b1P1p1/2P5/3B4/PP1N1rPP/4R2K w - -|e1e2 b7g2 h1g1 f2e2|1470|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+xrPXI|5rk1/pR2p3/2p5/3pbr2/3Pb3/4P1PK/P2Q1P2/4R3 w - -|d4e5 f5h5 h3g4 e4f3|1470|mateIn2,morphysMate
+8ZcaA|k7/8/1RP5/1N6/1P3b1p/4p2P/1r6/3K4 w - -|c6c7 e3e2 d1e1 f4g3|1470|advancedPawn,mateIn2,morphysMate
+xUACU|8/1R6/8/P3bk1p/1R5P/4n3/r7/4K3 w - -|b4b3 e5g3|1471|mateIn1,morphysMate
+5KfAv|6k1/5p1p/1p3b2/8/pP2B3/PbN1P3/5rPP/1KR5 w - -|c3d1 b3a2|1472|mateIn1,morphysMate
+m5970|8/4R3/2p5/2PbBp1p/4pk2/7r/5K2/8 b - -|f4g4 e7g7 g4h4 e5f6|1472|mateIn2,morphysMate
+s2td1|3r1bnr/p5p1/1p3p2/3B2Pp/3P1k1P/2P4R/PP6/2K2R2 b - -|f4g4 d5e6 f6f5 e6f5|1472|mateIn2,morphysMate
+Kr6bG|8/p1R5/7k/4BK2/2P1b1pP/3P2P1/5r2/8 w - -|f5g4 e4f5|1473|mateIn1,morphysMate
+BVn7v|4q2r/r1p1k1b1/p1Pp1npp/Bp2Q3/4PpbP/PB3N2/1PP2PP1/2KR3R b - -|d6e5 a5b4|1473|mateIn1,morphysMate
+6G8sD|1k5r/p1p1R1R1/1p2B1p1/6K1/1PP5/P5P1/2b2r1P/8 w - -|e7c7 h8h5 g5g4 c2d1|1474|mateIn2,morphysMate
+6BPzq|4Q3/p5pk/2p4p/8/1PP2R2/P5Pb/5rr1/4R1K1 w - -|g1h1 g2h2 h1g1 f2g2 g1f1 g2g3|1474|discoveredAttack,discoveredCheck,exposedKing,mateIn3,morphysMate
+mvksg|1r1k4/Rn2bppp/3p2b1/4p1P1/QP4qP/4BNn1/5P2/2R1K3 b - -|g4f3 e3b6|1474|mateIn1,morphysMate
+AA8oD|kr6/1r2bppb/P3p2p/3pP2P/P1p2BP1/q1N2P2/Q1PR4/2KR4 w - -|a2a3 e7a3|1474|mateIn1,morphysMate,queensideAttack
+sBI7J|1rb5/R5p1/2B1pk1p/2Pp1p2/3P1N1P/1r2P1P1/5P2/6K1 b - -|g7g5 f4h5 f6g6 c6e8|1475|mateIn2,morphysMate
+FJqyF|7r/p2pkppp/4p3/2b5/2P1Q3/2NBn3/Pr4PP/4K2R w K -|c3a4 c5b4 a4c3 b4c3|1475|mateIn2,morphysMate
+MnUjG|7k/8/5r2/BPP4p/6p1/2pR4/2Pb1KPP/8 w - -|f2g3 d2e1|1476|mateIn1,morphysMate
+gLxL9|3q2kr/5Q1p/3P1ppB/8/8/3B4/r4PPP/4R1K1 b - -|g8f7 d3c4|1476|mateIn1,morphysMate
+emGm0|4r3/8/2p1q2k/bp2p2p/4QR2/1PP4P/P6B/6RK b - -|e5f4 h2f4|1477|mateIn1,morphysMate
+TYaZV|2k4B/p1p2p2/1p3n1p/6r1/8/5b2/P4PPP/R4RK1 w - -|h8f6 g5g2 g1h1 g2g8|1477|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+IXiyR|2kr2nr/pbp3pp/5p2/8/1b6/4PN2/PB3PPP/R3KB1R w - -|e1e2 b7a6|1477|mateIn1,morphysMate
+JLbGE|2r1r3/pp3p2/1n5k/1b1P3p/2R1B3/1P5P/PB5K/6R1 b - -|c8c4 b2g7|1478|mateIn1,morphysMate
+15hhz|1r5k/pbp2p1p/1p2p3/8/2P2n2/B2P1B2/P1PK1P1P/6R1 b - -|b7f3 a3b2 e6e5 b2e5 f7f6 e5f6|1478|fork,mateIn3,morphysMate
+14Cs1|rn3bnr/1bp1kp2/p3pN1p/4P3/B5p1/2P5/P4PPP/R1BR2K1 b - -|g8f6 c1a3 c7c5 a3c5|1480|mateIn2,morphysMate
+PgNHe|r1k4r/p2b4/2pp3p/Q2Pnp2/6pN/2P1q1P1/P3B1PP/1R3K2 b - -|c6d5 e2a6|1480|mateIn1,morphysMate
+yKeC9|2r3k1/p5p1/5P2/3p3K/3PbQ1P/B3P3/P6q/R5r1 w - -|f4h2 e4f3|1480|mateIn1,morphysMate
+UTyP2|1b4rr/pp1k1p2/4pn2/1N4Bp/2B5/P6P/2P1bPP1/R3R1K1 w - -|g5f6 g8g2 g1g2 h8g8 f6g7 g8g7 g2h1 e2f3|1480|attraction,kingsideAttack,mateIn4,morphysMate,sacrifice
+PYhtb|6R1/p4p1p/1kp5/4P3/N7/2B4b/1PPK4/5q2 b - -|b6c7 c3a5 c7d7 a4c5 d7e7 a5d8|1481|mateIn3,morphysMate
+go9U4|r3rb1k/pb5p/5R2/1n1p4/5B2/6RP/5PPK/8 b - -|b5d4 f6f8 e8f8 f4e5 f8f6 e5f6|1481|fork,mateIn3,morphysMate,sacrifice
+Db3aC|8/6p1/p6p/b2B2P1/2R1P1NP/P7/r2rkP2/2K4R w - -|c1b1 d2b2 b1c1 a5d2|1481|mateIn2,morphysMate
+84Hrs|r7/1p3kpp/p2B1pn1/2p5/1b6/1PpB3P/P1P2PP1/2K1R3 b - -|a8d8 d3c4|1482|mateIn1,morphysMate
+qSYRK|6B1/4R3/1p5k/6Pp/7P/2r2r2/P3K3/8 b - -|h6g6 g8h7|1482|mateIn1,morphysMate
+kJtsY|8/3b3k/3P1p2/3B3p/4PQp1/5n2/1r5P/R5K1 w - -|g1f1 d7b5 d5c4 b5c4|1484|mateIn2,morphysMate
+7uZ2F|4Bbk1/1b4r1/p3NB1Q/3q4/2p5/5P2/P6P/4R2K w - -|e8h5 d5f3 h5f3 b7f3|1485|mateIn2,morphysMate,sacrifice
+DDhQB|4r3/7p/1p1p1kp1/2b5/2b1BP2/5KP1/P5NP/3R4 w - -|e4d5 c4e2|1485|mateIn1,morphysMate
+Lhmjw|r4rk1/1pQ2Rpp/2q5/8/p2pP3/2bP4/B1P3PP/5RK1 b - -|c6c7 f7f8|1486|discoveredCheck,doubleCheck,mateIn1,morphysMate,pillsburysMate
+VfDlB|2b2b2/6p1/pqn3k1/1pp3P1/6nQ/P2PP3/BPP3P1/5RK1 b - -|b6d8 a2f7|1486|mateIn1,morphysMate
+drzfk|3r4/R3k3/3b1nBr/4p2P/1p6/p2K4/P7/5R2 b - -|e7e6 g6f7|1486|mateIn1,morphysMate
+q2zTs|3r1k2/pbp2pp1/2n1p2p/2p1Pn2/5B1P/2P2NP1/PP3PB1/4RK2 w - -|f1e2 b7a6 c3c4 a6c4|1486|mateIn2,morphysMate
+Vqtvv|2Q5/1P4p1/8/4b3/7k/6n1/1r6/6K1 w - -|b7b8q e5d4|1486|mateIn1,morphysMate
+dIMEC|6k1/6p1/R4b2/4p2K/pB2P2P/P5r1/8/8 w - -|a6a4 g7g6 h5h6 f6g7|1487|mateIn2,morphysMate
+IdR6M|8/1p6/2p5/4kRB1/7p/1r1rNK2/6P1/8 b - -|e5d4 g5f6|1487|mateIn1,morphysMate
+anY1g|8/7k/1p1p2p1/2p1b1K1/2P1P1PP/5r2/3Q1P2/8 w - -|h4h5 e5f6|1487|mateIn1,morphysMate
+YkU91|4rbk1/1r3p2/p1pQ2p1/4P1Bp/p1B2P1P/2q5/2P3P1/2KR3R w - -|d6d4 f8a3|1487|mateIn1,morphysMate
+TnQhG|8/r1b1B2p/R5p1/3k1p2/2P1p3/1P4P1/5K1P/8 b - -|d5e5 e7f6|1488|mateIn1,morphysMate
+XsCLq|3R2B1/p5pk/1p5p/8/5B2/2r3PK/P4q2/8 b - -|h7g6 d8d6 g6f5 g8h7 g7g6 h7g6|1488|mateIn3,morphysMate
+qWubn|r2nk2r/pR2pp1p/1p2n1pB/2p1P3/1PB1N3/8/P4PPP/2KR4 b kq -|d8b7 c4b5|1488|mateIn1,morphysMate
+5X3Gl|r6r/1p2k1pp/pB3nb1/6N1/N5P1/7P/PP3P2/3R2K1 b - -|h8e8 b6c5|1488|mateIn1,morphysMate
+FdUtW|8/5ppk/p7/6p1/3b4/1B1q4/P6R/4KR2 b - -|h7g6 b3f7|1488|mateIn1,morphysMate
+z9xhR|r3k1r1/ppq2p1p/5p2/8/1P1Q4/P3Pb2/5PPP/2R2RK1 w q -|c1c7 g8g2 g1h1 g2g4|1489|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+QSElM|3r3r/p2n3p/1p3N1b/2p1pN1k/2B5/4P3/PPP1K2P/6R1 b - -|d7f6 c4f7|1489|mateIn1,morphysMate
+Dq9eQ|6k1/p3rpb1/1p1p2p1/3Bn1N1/2P2P2/3b2P1/P5P1/1R3K1R w - -|f1f2 e5g4 f2f3 d3e2|1490|mateIn2,morphysMate
+SVivo|2r2rk1/4R1pp/8/8/3B2n1/n7/P1p2PPP/5RK1 b - -|c2c1q e7g7 g8h8 g7g4 f8f6 d4f6|1491|discoveredAttack,discoveredCheck,fork,mateIn3,morphysMate
+xpnUo|r1b4r/p2p1ppp/1p1B1k2/2pp4/7N/2P5/P1P2PPP/4R1K1 b - -|h8g8 d6e7|1491|mateIn1,morphysMate
+LN6nf|8/4B1k1/p3B2p/1p6/8/P3n3/1r1r3P/6RK b - -|g7h7 e6g8 h7h8 e7f6|1491|mateIn2,morphysMate
+fac6u|5b2/1k3p1p/p1r1p1p1/1pP5/3KPPP1/P7/B6P/2R5 w - -|d4e5 f8g7|1491|mateIn1,morphysMate
+t7jI2|8/p1p1k1pp/8/2b5/4P3/6Pb/PP1PPr1P/R1B1R2K w - -|b2b3 h3g2 h1g1 f2e2 d2d4 c5d4 c1e3 d4e3|1491|discoveredAttack,discoveredCheck,fork,mateIn4,morphysMate
+Zr2hk|2Q2br1/pp3k2/4p3/6Kp/5p2/3r4/PP2N1P1/R1B1R3 w - -|g5f4 g8g4 f4e5 f8d6|1491|mateIn2,morphysMate
+eONFC|5kr1/p4p2/2bb1p2/2p2B1p/3p1q1P/1P4P1/P1Q2P1K/2R5 w - -|g3f4 d6f4 h2h3 c6g2|1491|fork,mateIn2,morphysMate
+i7FN3|k2r2r1/p1q4p/2p2p2/Q2p4/3Pp3/1P3b2/P1P2PPP/R4RK1 w - -|a5c7 g8g2 g1h1 g2g7|1491|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+5nrYU|1r4k1/4bpp1/5P1p/7P/1q5B/2r5/QP3PP1/2KR3R w - -|b2c3 b4c3 a2c2 e7a3|1491|mateIn2,morphysMate
+inSf4|8/5k2/bp2p1p1/2pp2P1/pP1n1PB1/P2PQ3/1K1P3r/8 w - -|e3e5 h2d2 b2a1 d4b3 a1b1 a6d3|1492|mateIn3,morphysMate
+clH2G|5r1k/2p2N2/3pBn2/2rPp2p/pp2Pp1P/5P2/PPP2P2/2K3R1 b - -|h8h7 e6f5|1492|mateIn1,morphysMate
+Ze9Xg|7k/2p3pp/bp2r3/p2BP3/P7/6P1/1B2nr1P/R3R2K w - -|d5e6 a6b7 e6d5 b7d5|1492|mateIn2,morphysMate
+D1Gh4|8/8/3R1kpB/1pP2p1p/8/1P3K2/2r4b/8 b - -|f6e5 h6g7|1493|mateIn1,morphysMate
+enhZ2|3r1rk1/pp4pp/4bp2/q1b5/Qn3B2/2N1PN2/PP3PPP/R3KB1R w KQ -|a4a5 b4c2 e1e2 e6c4|1493|fork,mateIn2,morphysMate
+22ujm|8/5pk1/2B5/bP4pp/P7/6K1/R5PP/5r2 w - -|h2h3 a5c7|1493|mateIn1,morphysMate
+NI3os|r1b1kb1r/pp3pp1/4pn2/1Np1n3/8/4B1P1/PPP3BP/R2R2K1 b kq -|a8b8 b5c7 e8e7 e3c5|1494|interference,mateIn2,morphysMate
+kqRW4|1rb5/p1p1R1k1/1pB4r/2b2pp1/8/2N3Pp/PPP4P/5R1K b - -|g7f6 c3d5 f6g6 c6e8|1495|mateIn2,morphysMate
+gT65X|r1b3r1/pp1p1k1R/8/3p4/3B1PP1/5n2/P1P5/2K1R3 b - -|f7f8 d4c5 d7d6 c5d6|1495|mateIn2,morphysMate
+aCWPo|6k1/1p4pp/p1b2p1r/2P5/5KP1/6B1/1PB1r2P/2R3R1 w - -|g1e1 g7g5 f4f5 c6d7|1495|mateIn2,morphysMate
+0iH3s|5k2/2b3pp/5r2/2pB4/2P1N1b1/4BnP1/Pr3P1P/R3R1K1 w - -|g1f1 g4h3|1495|mateIn1,morphysMate
+Ps5IK|4r2k/6b1/p1R4p/1p4p1/5p2/2N1rPQP/PPP3P1/5K2 w - -|g3g4 e3e1 f1f2 g7d4|1496|mateIn2,morphysMate
+7YDld|r3kb2/p4pp1/2b1p2r/2p1P3/2Np2Q1/1P3q1P/P1P2PKP/R4R2 w q -|g4f3 h6g6 g2h1 c6f3|1497|mateIn2,morphysMate,pin
+hnHcA|3r3k/pb3p1p/1p2pNpB/6P1/1PK1P1Qb/P1P4N/1r6/R7 w - -|g4h4 b7a6 b4b5 a6b5|1498|mateIn2,morphysMate
+Vn5xe|4r3/ppp5/2kp4/6p1/2bQ4/2P1K1P1/P2B3r/R7 w - -|e3f3 c4e2|1499|mateIn1,morphysMate
+LM1oV|r6r/pp1R4/n1p1k2p/4pNpP/3RP3/4B3/PP6/2K5 b - -|e5d4 d7e7 e6f6 e3d4|1499|intermezzo,mateIn2,morphysMate
+8m25M|r1b1kbr1/pp1n1Npp/2p2n2/5p2/2B1pB2/8/PPP2PPP/RN1R2K1 b q -|d7b6 d1d8 e8e7 f4d6|1500|mateIn2,morphysMate
+JgI5W|r6k/8/7p/4N2n/2B2p2/2p2P1b/1P1B3P/6RK b - -|c3d2 e5f7 h8h7 c4d3 h3f5 d3f5|1500|exposedKing,mateIn3,morphysMate
+5Mklh|r1q1kb1r/ppp2Bpp/5n2/n3p3/4P3/1QN1BP2/PP3P1P/3RK2R b Kkq -|e8e7 e3c5|1500|mateIn1,morphysMate
+rZqDH|r1b3k1/pp1n1Bbp/3q1np1/6N1/5B2/2N4P/PP3PP1/4R1K1 b - -|g8f8 f4d6|1501|hangingPiece,mateIn1,morphysMate
+U15gU|r1bqk3/pp3pp1/3p4/2p1P1b1/4P1n1/1NN5/PPP4r/R1BQKBR1 w Qq -|g1g4 g5h4 g4g3 h4g3|1501|mateIn2,morphysMate
+B9MBK|1rb1kbnr/5ppp/4p3/1Np1P3/Pn6/4BN2/1P3PPP/2KR3R b k -|g8h6 b5c7 e8e7 e3c5|1501|interference,mateIn2,morphysMate
+iHoM0|r3kb2/1b2pp2/p1p5/1pq5/4QBp1/6P1/PPP2RBr/2KR4 b q -|c5f2 e4c6 b7c6 g2c6|1502|mateIn2,morphysMate,sacrifice
+2BOEN|2b1kr2/p2n1pQ1/8/3pP3/5N2/2p5/Pr3pPP/R4K2 w - -|f4d5 c8a6|1502|mateIn1,morphysMate
+WI0QR|6r1/p7/1pR1b3/4k3/5p2/1P6/P4P1P/2R3K1 w - -|g1h1 e6d5 f2f3 d5f3|1503|fork,mateIn2,morphysMate
+KWng6|5Q2/6pk/2p4p/1pPpB3/1P1Pb3/6KP/6r1/8 w - -|g3h4 g7g5 h4h5 e4g6|1504|mateIn2,morphysMate
+Kccex|1rb2b1r/1pN1kpp1/p1n1pn1p/4p1N1/2B5/1P6/P4PPP/R1BR2K1 b - -|h6g5 c1a3 c6b4 a3b4|1504|mateIn2,morphysMate
+excjh|r1b1rbk1/p1p2B1p/1p4p1/6P1/4P3/2P5/PB4PP/n4R1K b - -|g8g7 c3c4 e8e5 b2e5|1504|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+piWaF|2k5/pp6/2b1p3/2PpPn1K/1Q1P4/2P5/4R3/1R3Nr1 w - -|f1e3 c6e8|1505|mateIn1,morphysMate
+P109j|8/p1k4p/2pp2nK/2P5/NP2Pb2/8/P7/R2Q2r1 w - -|h6h7 g6f8 h7h8 f4e5|1505|mateIn2,morphysMate
+PL2Jd|7r/R7/p2r1k1p/1p2R2B/2b3P1/6K1/5P2/8 b - -|h8d8 e5f5 f6e6 h5f7|1506|mateIn2,morphysMate
+YSNI4|6k1/R7/5K1P/1b1P2P1/8/1B6/PP6/5r2 w - -|f6g6 b5e8 a7f7 e8f7|1507|mateIn2,morphysMate
+yDwlO|r3kb1r/ppp2ppp/2n1bn2/qN2p3/Q7/4B3/PPP3PP/2KR1BNR b kq -|a5a4 b5c7 e8e7 e3c5|1507|fork,mateIn2,morphysMate
+Huy2W|8/p5pp/2B4k/2b3P1/1r3R1P/7K/8/8 b - -|h6g6 c6e8|1508|mateIn1,morphysMate
+8SRyl|r3kbnr/3q1ppb/p6p/2pNP3/Q5PP/4B3/PPP2P2/2KR3R b kq -|d7a4 d5c7 e8e7 e3c5|1508|fork,interference,mateIn2,morphysMate
+WPZql|8/2b1B1k1/1p2B2p/p1p1p3/2P1P2n/PPK5/3p3r/6R1 b - -|g7h7 e6g8 h7h8 e7f6|1509|mateIn2,morphysMate
+EDFjU|4r3/2PR1p2/1p1B2k1/p1p2p1p/P1Pb1K1P/5PP1/8/8 w - -|d7d8 d4e3|1509|mateIn1,morphysMate
+diXnM|6k1/1b4p1/5r1p/p7/5P2/2PP1n2/PP3PKP/R2Q4 w - -|g2g3 f6g6 g3h3 b7c8 f4f5 c8f5|1510|mateIn3,morphysMate
+98mLB|8/3k4/3Pb1p1/4P2p/3KpB1P/1p2P1P1/1R6/3r4 w - -|d4e4 e6d5|1510|mateIn1,morphysMate
+9Onsn|4r1k1/ppp2pbp/2br4/4p3/8/2P1PNP1/PP2KP1P/RN5R w - -|h1e1 c6b5 c3c4 b5c4|1510|mateIn2,morphysMate
+FdjK0|2B1k3/7R/P4P2/6p1/5b2/4p3/r7/3K4 w - -|c8e6 e3e2 d1e1 f4g3|1511|advancedPawn,mateIn2,morphysMate
+Y6eyH|2r2rk1/1p3ppp/p7/4B3/1n2N2R/3R2P1/PP3PP1/1K6 b - -|b4d3 e4f6 g7f6 h4g4 g8h8 e5f6|1511|intermezzo,mateIn3,morphysMate,sacrifice
+iXpll|1k2r1r1/1p3p1p/pQpq1p2/7b/1P2P3/P2N3P/2PP1PP1/R4RK1 w - -|d3c5 g8g2 g1g2 e8g8 g2h1 h5f3|1512|attraction,kingsideAttack,mateIn3,morphysMate,sacrifice
+CD6wv|6k1/5p2/pp4p1/7p/B1PbPQq1/P2R3K/1P5P/6r1 w - -|f4g4 h5g4 h3h4 d4f6|1512|mateIn2,morphysMate
+wkRyi|5r1k/p5Rp/1p4pB/8/2p3P1/2Pb3P/PP2n2K/3R4 w - -|g7a7 f8f2 h2h1 d3e4|1512|mateIn2,morphysMate
+bX8KD|1k5r/1bp2p1p/p7/1p2Q3/5P2/1P6/1PP3rP/R1B4K w - -|e5h8 g2g8|1512|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+KGAu8|3r1b1r/ppN2kpp/8/4pp2/2b5/5P2/PPP1K3/4RBNR w - -|e2e3 f8c5|1514|mateIn1,morphysMate
+fHI97|6B1/4r1p1/1p1R2k1/1P6/pr3P2/6PK/7P/8 b - -|g6f5 g8h7 g7g6 h7g6|1514|mateIn2,morphysMate
+J9VyV|5k2/3R3p/p3R3/1p4pn/5b2/1B5P/Pr6/7K w - -|e6b6 h5g3 h1g1 f4e3|1515|mateIn2,morphysMate
+6O1cI|8/R7/7k/4Bp2/P2Pp2K/3bPP2/6rP/8 w - -|f3e4 g2g4 h4h3 d3f1|1515|mateIn2,morphysMate
+ZsGrj|8/3B4/7p/8/4k1R1/2b1p3/r7/2K5 b - -|e4d3 d7b5|1516|mateIn1,morphysMate
+LZqSf|3r2k1/p5pp/1p1N4/5p2/P3pP1b/1b2B3/7r/1BR2KR1 w - -|d6f5 b3c4 b1d3 c4d3|1517|mateIn2,morphysMate
+nXfMp|r1b1qr1k/pp2n2p/2n2p2/3pN3/7N/2Q4P/PB2PP2/R3KBR1 b Q -|f6e5 c3e5 c6e5 b2e5 f8f6 e5f6|1517|kingsideAttack,mateIn3,morphysMate,sacrifice
+Sey0W|3B4/1p2R3/p2p4/6p1/PPk4p/5rr1/3R4/4K3 b - -|f3b3 e7e4 c4c3 d8f6|1518|mateIn2,morphysMate
+6fMhz|r1r2n1k/1R5p/8/3pB3/3P4/1pb5/2P2PPP/2KR4 b - -|h8g8 b7g7 g8h8 g7g4|1519|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+aMfOV|5rk1/1pp2pp1/8/1bbpq1NQ/2nP3P/2P3P1/r4P2/1RB1K2R w K -|d4e5 c5f2 e1d1 b5a4 b1b3 a4b3|1519|attackingF2F7,mateIn3,morphysMate
+091zO|6r1/1k2B2p/p7/1p3B2/P7/5b2/1P3PPP/5RK1 w - -|f5e6 g8g2 g1h1 g2g7|1519|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+vYeyb|1r5r/p2R1R2/4k1p1/1B2p3/P7/4b3/2P3P1/5K2 b - -|h8f8 b5c4|1520|mateIn1,morphysMate
+BdFBG|r1b1kb1r/pp3pp1/5n2/qN2p1p1/Q3P3/4B3/PP4PP/3R1K1R b kq -|a5a4 b5c7 e8e7 e3c5|1522|fork,mateIn2,morphysMate
+qYmNk|8/p1p3k1/1b1pR3/6p1/2P1B3/4n1P1/PP3K1r/5R2 w - -|f2e1 b6a5 b2b4 a5b4|1523|mateIn2,morphysMate
+7obBv|6k1/2R5/8/4p3/PP2P1b1/6b1/1r6/2R3K1 w - -|b4b5 g3h2 g1f1 g4h3 f1e1 h2g3 e1d1 h3g4|1524|exposedKing,mateIn4,morphysMate
+0Eytw|6B1/R7/1n4pk/7p/4pK1P/2n1P1P1/pr2P3/8 b - -|g6g5 h4g5 h6g6 g8h7|1525|mateIn2,morphysMate
+IBrIJ|1R4k1/3q3p/4ppNB/2b5/2p5/P6P/5PP1/6K1 b - -|g8f7 g6h8 f7e7 h6f8|1525|mateIn2,morphysMate
+RuXWe|r7/p2kpp1p/1qNp1p1b/7b/Q3P3/2PB3P/PP3Pr1/R4RK1 w - -|g1g2 a8g8 g2h2 h6f4 h2h1 h5f3|1525|mateIn3,morphysMate
+cvXoL|8/1b1p3p/1k2rp2/1P3K2/2P3P1/3n2P1/8/R4R2 w - -|a1d1 b7e4|1526|mateIn1,morphysMate
+En4y4|2kr2r1/p1p1qp2/2Qbpp2/3p4/5P1p/2P1P3/P2nB1PP/1R3RK1 b - -|e7e8 e2a6|1526|mateIn1,morphysMate
+ZJciF|1rQk1r2/p3q1p1/p2Np1pp/4P3/5PP1/3P4/6B1/2R3K1 b - -|b8c8 c1c8 d8d7 g2c6|1527|mateIn2,morphysMate
+1sF5s|6k1/6pp/8/1n2p3/1B1bB3/P1N3Pb/1r5P/1R1R1K2 w - -|f1e1 d4f2|1529|mateIn1,morphysMate
+WeDce|b6r/P7/1R6/5Ppk/2B5/4p1Pp/3r1P1P/R5K1 w - -|b6b8 e3f2 g1f1 a8g2|1531|advancedPawn,mateIn2,morphysMate
+4Davv|8/5RN1/4pB2/4P3/1p1bk3/1P4P1/r1n1K2P/8 w - -|g7e6 c2e3 e2e1 d4c3|1531|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+t5cEK|2B3k1/2P5/8/3b1p2/5b1K/4R2P/6rP/2R5 w - -|e3d3 f4g5 h4h5 d5f7|1531|fork,mateIn2,morphysMate
+2OywX|8/p3kppp/pnB1p1b1/4P3/2P5/1r2B1PP/5P2/3R2K1 b - -|b3b1 e3c5|1531|mateIn1,morphysMate
+oDnbw|4r3/p7/5kp1/2p4p/P1Pb1K1P/1P1N2P1/2P5/3B4 w - -|d1f3 d4e3|1532|mateIn1,morphysMate
+wfHlO|6k1/1p1Q2b1/p5p1/6Np/3RK2P/1P4P1/7n/4r3 w - -|e4f4 g7e5|1532|mateIn1,morphysMate
+RWJwt|8/6pk/2R4p/R1Pp4/4bP2/P1P3KP/4r1P1/8 w - -|c6e6 e2g2 g3h4 g7g5 f4g5 h6g5 h4h5 e4f3|1533|mateIn4,morphysMate
+ovDJa|k7/5pb1/p5pp/2q5/P1pPb1PP/8/1r6/Q3RBK1 w - -|d4c5 g7d4 e1e3 d4e3|1535|mateIn2,morphysMate
+7O8To|5b1r/2N3pp/4B1k1/p7/4p3/3nB1PK/Pr5P/5R2 b - -|f8c5 e6f7|1535|mateIn1,morphysMate
+0StZy|q5k1/pb2rp1p/6p1/BQ6/3b4/3P2P1/PPr2PBP/1R2R1K1 w - -|e1e7 d4f2 g1f1 b7g2|1536|kingsideAttack,mateIn2,morphysMate
+bVIiQ|1r2kr2/1p2p3/1p6/4b1NP/1K3n2/1B6/P1R5/3R4 b - -|f4h5 b3a4 b6b5 a4b5|1536|mateIn2,morphysMate
+zqXGk|r2R2R1/1p1b3p/pk2r1p1/5p2/5P2/2b3P1/P1P3BP/6K1 w - -|d8a8 c3d4 g1f1 d7b5 c2c4 b5c4|1536|mateIn3,morphysMate
+RwZgo|8/6R1/7p/p5pk/7b/3B4/r1P4K/8 b - -|a5a4 d3e2 g5g4 e2g4|1537|mateIn2,morphysMate
+4WhRu|2R4R/4bpk1/2B1p1p1/3pP1n1/2r5/8/K7/8 b - -|f7f6 c8g8 g7f7 c6e8|1537|mateIn2,morphysMate
+Ppkc6|8/p4Q2/2p1P1pk/8/5p1K/1P6/P1B1bP1P/2b3r1 w - -|e6e7 g6g5 h4h3 e2f1|1538|mateIn2,morphysMate
+HcUHj|3R4/p3k2p/4pp2/5b1B/8/1P2b1P1/PBr4P/R4K2 w - -|a1d1 f5h3 f1e1 e3f2|1538|mateIn2,morphysMate
+XaOdy|6B1/2R5/7k/2p3Pp/3b1P2/6r1/3K4/8 b - -|h6g6 g8h7|1538|mateIn1,morphysMate
+jUAyv|2r1br2/1p6/p1pPpP2/3pP1Pk/3P1K1p/1P1B4/1P4R1/8 b - -|e8g6 d3e2|1539|mateIn1,morphysMate
+DwEow|rn3rk1/1p3ppb/p1p1pB2/q6P/3n4/1BN2Q2/PPP2P2/4RKR1 b - -|d4f3 g1g7 g8h8 g7g2|1539|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+stRPM|5B2/8/R6p/p5pk/8/5P1K/r4b1P/8 b - -|g5g4 f3g4 h5g5 f8h6|1540|mateIn2,morphysMate
+ulQsE|6R1/7p/2r1p2k/p2pB3/3P2P1/2Pb1P1P/r7/6K1 b - -|c6c3 e5f4|1540|mateIn1,morphysMate
+KPJ7U|r1b1r3/pp6/2p2n1p/2B1k1p1/4p1P1/2N2n1P/PP3PN1/R2R3K b - -|c8e6 c5d6|1540|mateIn1,morphysMate
+b5ezF|1r5k/4bp1p/p4N2/q3pQ2/3p3P/P7/2P2PP1/1K1R3R w - -|b1c1 e7a3|1541|mateIn1,morphysMate,queensideAttack
+71PZd|6rr/8/pR1kp2p/P2p1p2/3n1n2/2BB3P/7K/4R3 b - -|d6c5 c3b4|1542|mateIn1,morphysMate
+evmPH|r6k/ppp3Rp/3p1B2/4pP2/2q5/8/PPP3PP/3R2K1 b - -|c4e2 g7g3|1542|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+MrEjF|2k3r1/pR3p2/3p4/2p1nP2/P3P3/2P1Q1p1/2q1B1Pr/1R4K1 b - -|g8h8 b7b8 c8d7 b1b7 d7c6 e2b5|1543|exposedKing,mateIn3,morphysMate,queensideAttack
+vd1BJ|4kr2/1R6/2N5/p3P3/6P1/3b3P/P3n3/4R1K1 w - -|g1h2 f8f2 h2h1 d3e4|1543|mateIn2,morphysMate
+sqeMk|2kr4/R5p1/2B1p3/4P1P1/P5Pp/b3P3/1rP4P/2K4R w - -|a7a8 b2b8|1543|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+xqk12|r4k1r/1b4p1/p3R3/1p5p/5Rn1/1B4P1/PPP2P1b/2K5 b - -|f8g8 e6h6 b7d5 b3d5|1543|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+k0NRe|r2q1b1r/p4kp1/npBPQpp1/2p3B1/6P1/2N5/PP3P1P/2KR3R b - -|f7e6 h1e1 e6f7 c6d5|1544|mateIn2,morphysMate
+IYbio|5k2/1bp2P1p/1p1p2r1/p1b5/2P2r2/PP5P/1BQ4K/5R2 w - -|f1f4 c5g1|1544|mateIn1,morphysMate
+uUiJf|4r1k1/1R4pp/5p2/p2pB3/b2K2P1/P2N3P/2r2P2/7R w - -|e5d6 e8e4 d4d5 a4c6|1545|mateIn2,morphysMate
+61U0L|r2q3r/pp3kpp/6n1/b1Bp1R2/8/1BPP3P/PP4P1/4R1K1 b - -|d8f6 b3d5|1545|mateIn1,morphysMate,pin
+zUgYD|8/p4p2/2R2kpB/1p1p4/1b4PP/5K2/r7/8 b - -|f6e5 h6g7 f7f6 g7f6|1546|mateIn2,morphysMate
+3eNLO|3r1rk1/pp3ppp/5Q2/3p4/3R4/PP2P1bP/1B4P1/6K1 b - -|g7f6 d4g4 g8h8 b2f6|1547|discoveredAttack,fork,mateIn2,morphysMate
+zg0Of|3B4/7p/R2kpp1b/1p1bp3/8/1P6/1P3P1r/3R1K2 b - -|d6c5 d8e7|1547|mateIn1,morphysMate
+2e3dv|r4r2/p4pk1/2n2Q1p/2p2B2/7q/P3PP1P/1B3P2/R6K b - -|h4f6 a1g1 g7h8 b2f6|1548|mateIn2,morphysMate,pin
+qkxWU|2nR4/2p2pkp/5Np1/1B3b2/1P3B2/6P1/r4b1P/2R3K1 w - -|g1f1 f5h3|1548|mateIn1,morphysMate
+FKU3m|r2bR3/8/8/2B2p2/1P2kPp1/8/6K1/8 b - -|e4f4 c5e3|1549|mateIn1,morphysMate
+iulQF|8/p1pk3p/P1R1p1p1/4b1K1/8/6rP/2R2P2/5r2 w - -|f2g3 f1f5 g5g4 h7h5 g4h4 e5f6|1549|mateIn3,morphysMate
+4XDFt|4k3/1R6/P7/1p4p1/2P1Bb2/3PnNr1/5K2/8 w - -|a6a7 g3g2 f2e1 f4g3|1549|mateIn2,morphysMate
+76BCM|b2r1kr1/P4p2/8/7p/2B1q3/5N2/2P4P/1RQ2R1K w - -|b1b8 e4f3 f1f3 a8f3|1549|mateIn2,morphysMate
+nQFYc|8/6pp/3Npb2/3b1P1k/8/3PB1QP/6r1/1K6 w - -|g3e1 d5a2 b1c1 f6b2 c1d1 a2b3|1549|exposedKing,mateIn3,morphysMate
+PsrL6|4N3/5R1k/3B4/pp6/3p2P1/KP1bn3/2r5/8 b - -|h7g6 f7g7 g6h6 d6f4|1550|mateIn2,morphysMate
+F1CdU|1r2k2r/p1p2ppp/2B1b3/4P3/2P2nP1/1P2n2P/PB1R4/RN2b2K b k -|e8e7 b2a3 b8b4 a3b4|1550|mateIn2,morphysMate
+KKjJl|8/1p4k1/3p4/1b1P4/4p3/4BnP1/PP3RKP/3r1N2 w - -|f1d2 d1g1 g2h3 b5d7 g3g4 d7g4|1551|mateIn3,morphysMate
+BPeUt|r6r/pQpbkp2/1b2pNp1/4nqP1/7p/2P4P/P4P2/R1BR2K1 b - -|d7c6 c1a3 b6c5 a3c5|1551|mateIn2,morphysMate
+wiclX|5r2/R4pk1/1p2R1p1/3pP3/3PbP2/P3Nn2/5Q1r/5K2 w - -|f2g3 e4d3|1552|mateIn1,morphysMate
+ws55G|7R/1r3p2/2r2B2/2n3pk/p1qp4/8/PP5P/5R1K b - -|h5g4 h2h3 g4g3 f6e5|1552|mateIn2,morphysMate
+aJ70T|6k1/3R2p1/3N3p/B3b1pP/4n3/5PP1/4r1K1/8 w - -|g2f1 e4g3 f1g1 e5d4|1552|mateIn2,morphysMate
+FMEeP|2k3r1/p4p1p/2p5/2B2n2/8/5b1K/P1P2P1P/R3R3 w - -|e1e5 f3g2|1552|mateIn1,morphysMate
+sT8lb|4r1k1/2R5/7p/1p3Bp1/1Pb3P1/5p1P/3r1P2/R5K1 w - -|a1a7 e8e1 g1h2 d2f2 h2g3 f2g2 g3f3 c4d5 f5e4 d5e4|1553|deflection,morphysMate
+6gIkp|6B1/r5p1/3R3p/6k1/5P2/6PP/pr6/6K1 b - -|g5f5 g8h7 g7g6 h7g6|1553|mateIn2,morphysMate
+k0dT9|2k5/pp6/2p4P/5b2/4pB2/2N1Rn2/PPr5/5K2 w - -|c3e4 f5h3|1554|mateIn1,morphysMate
+9dR4g|r4rk1/4Bpp1/p3p2p/1p1bP3/2p1NP1P/7R/PPQKB1P1/6q1 b - -|f8e8 e4f6 g7f6 h3g3 g8h8 e7f6|1554|intermezzo,kingsideAttack,mateIn3,morphysMate,sacrifice
+3839t|r3br2/ppq2k1p/2pR2p1/2PN4/5P2/1PB3P1/P5BP/4R1K1 b - -|c6d5 g2d5|1555|mateIn1,morphysMate
+mlsrH|6k1/8/bBp5/P2p4/3Pr2p/2P3pK/R5P1/R3r3 w - -|a1e1 a6c8|1555|mateIn1,morphysMate
+ETuFl|8/p1R5/2pp2k1/6p1/2BbP3/2N3Pb/PPP2r1P/7K w - -|c7c6 h3g2 h1g1 f2c2|1556|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+XurUp|r7/5pb1/p6p/1pB4P/P1p1R3/1Pk5/2P3P1/2K5 b - -|c4b3 c5b4|1556|mateIn1,morphysMate
+z8dqc|8/6r1/2bkr3/1p1p3K/5P1B/P3P3/8/4RR2 w - -|f4f5 c6e8|1556|mateIn1,morphysMate
+5LZFv|2RB4/3n1r2/p4r2/1k1Rp3/p2pP3/8/KP6/8 b - -|b5b4 d8a5|1556|mateIn1,morphysMate
+NIosa|r6r/8/1B3kN1/1p3p1P/1bp1n3/8/P1K5/4R2R w - -|g6h8 a8a2 c2b1 e4c3 b1c1 b4a3|1557|exposedKing,mateIn3,morphysMate
+imREa|8/pR6/6k1/6Bp/3n1P1P/8/b1r5/R5K1 w - -|b7a7 d4f3 g1f1 a2c4|1558|mateIn2,morphysMate
+6aiEz|8/5pk1/2b2Pp1/7p/5PP1/7P/r4B2/4R1K1 b - -|g7f6 f2d4|1558|mateIn1,morphysMate
+IiLxP|3r2k1/p4p1p/bp2p1p1/2p1P2q/4QBPP/2P1PP2/PP3K2/RB5r w - -|g4h5 d8d2 f2g3 h1g1 g3h3 a6f1|1558|mateIn3,morphysMate
+ThL8U|3r3k/6Rp/6p1/1p2B1P1/5PK1/1r5P/1P6/8 b - -|d8d3 g7g6|1559|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+dYyAZ|3r2k1/1bp1bppp/6r1/1Q6/8/2P2N2/PB3PKP/R4R2 w - -|g2h3 b7c8 b5f5 c8f5|1559|mateIn2,morphysMate
+Vp6hV|r3kb1r/1q3ppp/4Pn2/1Nn5/5PP1/P3BQ2/1PP4P/2KR3R b kq -|b7f3 b5c7 e8e7 e3c5|1559|fork,interference,mateIn2,morphysMate
+69ZOW|2R5/5ppk/3Q3p/8/4bP2/6KP/Pr2r3/6R1 w - -|d6d4 e2g2 g1g2 b2g2 g3h4 g7g5 f4g5 h6g5 h4h5 e4g6|1559|morphysMate
+moGSx|3r4/kp3p2/p1P1b3/8/P1P3pN/2b1P1B1/4rPP1/1R3K1R w - -|f1e2 e6c4|1559|mateIn1,morphysMate
+swYVE|2k5/pp3ppp/5n2/2b5/2Pr1Pb1/2N1r1P1/PP3K1P/R4B1R w - -|f2e3 d4d1|1560|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+MO5yM|5bk1/7p/4p1p1/B7/2NP1P2/2PbP3/7r/2K1R3 w - -|c4e5 f8a3 c1d1 d3c2|1561|mateIn2,morphysMate
+7MnPP|6nr/ppp1kppp/4b3/1B6/8/1P6/PBP2PPP/3R2K1 b - -|g8f6 b2a3 c7c5 a3c5|1562|mateIn2,morphysMate
+02gM8|4k1r1/8/p7/2pP2b1/P5p1/7p/2BNr1PP/R4R1K w - -|f1e1 h3g2 h1g1 g5e3|1563|advancedPawn,mateIn2,morphysMate
+dtL6B|r7/1p4pk/p2p2p1/2nPpBPp/1q2P2P/8/PPP1Q3/1K3R2 b - -|c5a4 e2h5 h7g8 f5e6|1563|mateIn2,morphysMate,pin
+MIsJY|5k1r/pp2b1p1/2n1Rpn1/7p/B6P/2P1R3/P5P1/6K1 b - -|e7c5 e6e8 f8f7 a4b3|1564|mateIn2,morphysMate
+n0VVi|2R5/r6p/P2rp3/3k1p2/5P2/3BK3/2P3P1/8 b - -|e6e5 d3c4|1564|mateIn1,morphysMate
+KScH0|6k1/1bN2p2/p6p/1p6/3B4/2P1p2P/PPQ2Prb/R4R1K w - -|d4e3 g2f2 c7d5 b7d5 c2e4 d5e4|1564|discoveredAttack,discoveredCheck,exposedKing,mateIn3,morphysMate
+C1WF5|N1br4/p3kppp/8/2b5/1n6/5N2/PPP1PPPP/R1B1KB1R w KQ -|e2e3 b4c2 e1e2 c8a6|1565|fork,mateIn2,morphysMate
+FBecu|4br2/R5pk/4p2p/4P3/P1Nn2P1/1P1P3P/2P5/4B1K1 w - -|e1b4 d4e2 g1h2 f8f2 h2h1 e8c6|1566|exposedKing,mateIn3,morphysMate
+EF5lG|8/p5Qp/1p6/1kp5/4bB2/1P1n2PP/5r2/3K4 w - -|g7a7 e4f3|1566|mateIn1,morphysMate
+hZvvo|rn3b1r/1bp2qpp/p3Bn2/1p1P4/8/PR2B3/2k2PPP/1R4K1 b - -|f8a3 e6f5 f6e4 f5e4|1566|mateIn2,morphysMate
+t1jbB|2kr4/1b3p1p/p2bpB2/8/8/2NP1q1P/PPP2PK1/R2Q1R2 w - -|d1f3 d8g8 f6g5 g8g5 g2h1 b7f3|1567|mateIn3,morphysMate,pin
+XhdVL|5r1k/6p1/Q3P2p/3P4/4r3/1P2b3/P1N3P1/6K1 w - -|g1h2 e4h4 h2g3 e3f2|1567|mateIn2,morphysMate
+YANVD|1Q6/2B5/bPk5/p7/2r1p1p1/2b1P3/4KPP1/8 w - -|c7d8 c4d4|1569|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+ol6W1|r4rk1/5ppp/p1pbpB2/3p1b2/N7/1P1P1P2/P1P1K2P/R5R1 b - -|d6h2 g1g7 g8h8 g7g5|1570|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+qcA6H|8/3k3p/1R1p4/2pbnRB1/p7/P5P1/2r4P/6K1 w - -|g5f4 e5f3 g1f1 d5c4|1570|mateIn2,morphysMate
+V1zia|5k2/5p2/p2N2pp/8/5n2/1B3PP1/Pr2b2P/R2R3K w - -|d1e1 e2f3 h1g1 f4h3 g1f1 f3g2|1570|mateIn3,morphysMate
+L7yXX|6B1/1R6/7k/5pPp/2Kp3P/2b3r1/8/8 b - -|h6g6 g8h7|1570|mateIn1,morphysMate
+uiWkb|2r4k/p5pp/1p2Q3/2b5/3p4/3B1b2/PP2KPqP/3RR3 w - -|e2d2 c5b4|1570|mateIn1,morphysMate
+lZHdY|8/Bbkp2R1/8/8/3PP3/3n3P/P6r/R2K4 w - -|e4e5 b7f3|1572|mateIn1,morphysMate
+CFwnI|1N5k/1R3p1p/4p3/1pb2p2/5N2/1B2n1P1/r5P1/5K2 w - -|f1e1 c5b4|1572|mateIn1,morphysMate
+SgbSF|2krq2r/p1p1n3/2n1bp2/2Np3p/3Pp2p/P3P3/4BPPP/1R1QK2R b K -|e6g4 e2a6|1572|mateIn1,morphysMate
+cTuek|rn2r3/1p4kp/pP6/q1p1b3/4b1R1/7P/1Q1PNP2/B3KB2 b - -|g7h8 b2e5 e8e5 a1e5|1573|kingsideAttack,mateIn2,morphysMate
+x6qQI|7k/pb4pp/6r1/R7/2PPn3/4Pr2/P5PP/R3B2K w - -|g2f3 e4f2 e1f2 b7f3|1573|discoveredAttack,mateIn2,morphysMate,pin,sacrifice
+qtHoJ|4kbnr/r1B2ppp/4b3/1B6/8/5n2/PP3PPP/2KR3R b k -|e8e7 c7d8|1575|mateIn1,morphysMate
+lETnO|3b2rk/ppN2p1p/3r4/4p3/1P2N3/P3Pb2/5PPP/2R2RK1 w - -|e4d6 g8g2 g1h1 g2g7|1575|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+6TJm7|5k2/5p1p/3Rb1p1/1B6/P3P3/1P2bPP1/2r3KP/3R4 w - -|g2f1 e6h3 f1e1 e3f2|1576|mateIn2,morphysMate
+4e8sl|r6k/p1p3Rp/1p6/1n6/8/3b4/PB3PPP/6K1 b - -|b5d6 g7g3|1578|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+9Bol9|1r6/4p1k1/7p/3b3Q/5B2/2b5/Pnr3PP/RR2K3 w - -|e1f1 d5g2 f1g1 c3d4 f4e3 d4e3|1578|mateIn3,morphysMate
+C57Ec|4b1k1/5p1p/4p3/2Bp1P2/2p5/2n2K1P/r1B5/2R5 b - -|e6f5 c1g1 g8h8 c5d4 f7f6 d4f6|1578|fork,mateIn3,morphysMate
+4u3IT|3r4/ppp1kp1p/4p3/4P1p1/bPP1p1Pn/2B4P/3KBP2/6NR w - -|d2e3 h4g2 e3e4 a4c6|1578|mateIn2,morphysMate
+poKOg|r4r1k/6Rp/8/3pBp2/p2P4/P2K2P1/n1P2P1P/8 b - -|f8c8 g7g5|1579|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+W9QkW|1R6/6pk/3Np2p/p2bPn2/5P1P/8/P1P3r1/6BK w - -|d6f5 g2c2|1580|discoveredAttack,discoveredCheck,mateIn1,morphysMate
+mVe6t|5r2/7p/R2P4/3kb2P/6BK/8/P6r/2R5 w - -|h4g5 e5f4|1580|mateIn1,morphysMate
+OJx77|1q1b1r1k/p7/5p2/3Nn2b/7P/1PQ5/P4PP1/R3NRK1 w - -|e1d3 e5f3 g2f3 f8g8 g1h1 h5f3|1580|intermezzo,mateIn3,morphysMate,sacrifice
+2EvsB|r5k1/N4ppp/1p2b3/8/1bPB4/1PnB4/2K2PPP/7R w - -|a7c6 a8a2 c2c1 b4a3|1581|mateIn2,morphysMate
+YNhPO|8/R5pp/1N2p1k1/1b2P3/3r4/8/5P1P/6K1 w - -|b6c8 d4g4 g1h1 b5c6 f2f3 c6f3|1582|mateIn3,morphysMate
+54jML|r3k3/ppp1qp1r/4bQ1p/8/7p/4BP2/PPP2P2/2KR1BR1 b q -|e7f6 g1g8 e8e7 e3c5|1582|mateIn2,morphysMate
+NroUI|8/p4p1p/p5pQ/2P5/P1bBP1Pk/5P2/2q1r3/5RK1 b - -|h4g3 d4e5|1582|mateIn1,morphysMate
+T5xIj|6r1/p1k2N2/B2p1B1p/1Pp1p3/2N1P3/2b2b2/P4PPP/5RK1 w - -|f7d6 g8g2 g1h1 g2g4|1582|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
+QfDaR|4k1r1/1pp2p1p/p7/8/3B4/2N2b2/P1p2PPP/R4RK1 w - -|a1c1 g8g2 g1h1 g2g4|1584|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+NhgBv|r6k/pb1q3r/1p2p1R1/2p2p1Q/3n1B2/3B4/PPP3P1/2K4R b - -|h7h5 h1h5 d7h7 f4e5|1585|kingsideAttack,mateIn2,morphysMate,pin
+iFE9L|7R/pppk2r1/2n3p1/1B2bpB1/6p1/1P6/P1P5/1K6 b - -|a7a6 h8d8 d7e6 b5c4|1585|mateIn2,morphysMate,pin
+dQtlQ|8/2P4R/6R1/p2P4/3b1k1P/4n3/1r6/5K2 w - -|f1e1 d4c3|1586|mateIn1,morphysMate
+5fR56|3r2k1/pb3p1p/1p3p2/8/1b6/4PN2/PP3PPP/3B1K1R w - -|f1e2 b7a6|1586|mateIn1,morphysMate
+pIDBT|1R6/2pk3r/7p/1pP1R2B/1n1pP3/3P2P1/pr3PK1/8 b - -|a2a1q h5e8|1588|mateIn1,morphysMate
+n1Cmf|5r1k/2R4p/p5p1/1p2B3/8/5P2/PP1RK1PP/2r3q1 b - -|h8g8 c7g7 g8h8 g7g6 f8f6 e5f6|1588|discoveredAttack,discoveredCheck,mateIn3,morphysMate
+0MfBA|8/1R3k2/5P2/3pB3/1prP2K1/4r3/8/8 b - -|f7g6 b7g7 g6h6 e5f4|1589|mateIn2,morphysMate
+QbBSa|k5r1/pp4rp/2nQ4/1PP2N2/5p1q/2P2b2/P4PPP/R4RK1 w - -|f5h4 g7g2 h4g2 g8g2 g1h1 g2g4|1590|discoveredAttack,discoveredCheck,kingsideAttack,mateIn3,morphysMate
+T2Zbq|2r1kb1r/pp1n1p1p/4pp2/3P1b1q/3N4/4B3/PP2QPPP/2KR1B1R w k -|c1d2 f8b4|1590|mateIn1,morphysMate
+uX7BM|r3kb1r/1b3ppp/3ppn2/1N2P3/8/4BP2/PPP3PP/2KR3R b kq -|d6e5 b5c7 e8e7 e3c5|1590|fork,mateIn2,morphysMate
+AtQil|8/3R3p/p4ppk/2B5/1P4PP/1r6/r4PK1/8 b - -|b3c3 c5f8|1590|mateIn1,morphysMate
+dSIaH|r1b5/ppbn1k1R/4p1p1/2B4Q/8/8/Pq3PPP/6K1 b - -|f7f6 c5e7|1591|mateIn1,morphysMate
+6Z8Ng|1R6/4ppkp/2Q3p1/2P5/4P1b1/4b1P1/2r4P/1R2K3 w - -|b8b2 e3f2 e1f1 g4h3|1592|mateIn2,morphysMate
+ZBNSB|4k3/p4ppp/4p3/1P2P3/8/4bb1P/1Rr5/Q2R2K1 w - -|g1f1 f3g2 f1e1 e3f2|1592|mateIn2,morphysMate
+XEitH|r1b2b1r/ppn3pp/2p5/4Pk2/2BP4/P1n3P1/1PP4P/R1B2RK1 b - -|f5g6 c4f7|1592|mateIn1,morphysMate
+1unmo|2rr3k/1b4bp/6p1/p4p2/1N1Nn3/1P1KP1P1/PB5P/2R3R1 w - -|b4c2 b7a6|1592|mateIn1,morphysMate
+bwR9Q|6B1/2R4p/p3p1pk/4P3/P4P1K/r7/6b1/8 b - -|g6g5 f4g5 h6g6 g8h7|1593|mateIn2,morphysMate
+dt2uy|1r1R4/2p1kp1p/p5r1/1p2P3/8/1P2Bb2/1PP2PPP/5RK1 w - -|d8b8 g6g2 g1h1 g2g4|1593|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+0aMGf|3N4/pp4kp/1n1Bp1p1/5b2/8/1B6/Pr3b1P/2R1K2R w - -|e1f1 f5h3|1593|mateIn1,morphysMate
+IRXbR|6k1/1R3N1p/3P1bp1/8/p3n3/8/2r3KN/1R6 w - -|g2h1 e4g3 h1g1 f6d4|1595|mateIn2,morphysMate
+qHitV|8/4kpp1/3Np3/2b1PbPp/5P1P/P7/1r2K3/R2R4 w - -|e2f1 f5h3 f1e1 c5f2|1596|mateIn2,morphysMate
+9CSsR|8/5pp1/b2B1k1p/2pp3P/6P1/3pRPK1/r7/8 b - -|a2e2 d6e7|1596|mateIn1,morphysMate
+WJ2Tg|1R6/k1b2PNp/2p2B2/pp6/K1P3r1/1B4P1/PP5P/R7 w - -|a4a3 c7d6 c4c5 d6c5|1596|fork,mateIn2,morphysMate
+sIfZt|1r3r2/2p2p1k/p4B2/K6p/2P3BP/P7/2q5/4R1R1 b - -|c2c4 g4f5 h7h6 f6g7|1597|mateIn2,morphysMate
+d6Fnt|r4rk1/pp3ppp/2p1pB2/8/4q3/1P4R1/P1Q2P1P/5RK1 b - -|e4c2 g3g7 g8h8 g7g2|1598|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+MWxVd|2k5/pR1rnp2/2b1p3/4P3/2Qp1Pr1/8/q1PB2P1/1R2KB2 b - -|a2c4 b7b8 c8c7 d2a5|1599|mateIn2,morphysMate,queensideAttack
+aZD6t|3r1rk1/p4ppp/1p2pB2/2p5/4P3/P2Q2R1/1P2KP1P/q7 b - -|d8d3 g3g7 g8h8 g7g2|1599|discoveredAttack,discoveredCheck,mateIn2,morphysMate
+xN5lP|6B1/6p1/1p1R2k1/p7/7P/5PB1/P6K/2q1b3 b - -|g6f5 g8h7 g7g6 h7g6|1599|mateIn2,morphysMate
+Ry7bH|r3kbr1/4pp1p/p4p2/q1pN4/8/3P1b2/PPPQ1PPP/R4RK1 w q -|d2a5 g8g2 g1h1 g2g4|1599|discoveredAttack,discoveredCheck,kingsideAttack,mateIn2,morphysMate
