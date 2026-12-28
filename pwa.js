@@ -33,7 +33,7 @@
     save: s => { note(s).catch(() => { }) },
     seen: t => { caches.open('trainer-note').then(c => c.put('seen', new Response(t))).catch(() => { }) },
     haptic: n => nav.vibrate?.(n == 'bad' ? [30, 40, 30] : n == 'end' ? [15, 50, 15, 50, 40] : n == 'ok' ? 20 : 8),
-    theme: t => { const d = t == 'dark' || t == 'auto' && matchMedia('(prefers-color-scheme:dark)').matches; $('meta[name=theme-color]').content = d ? '#0e0f1c' : '#f6f6fb' },
+    theme: t => { const d = t == 'dark' || t == 'auto' && matchMedia('(prefers-color-scheme:dark)').matches; $('meta[name=theme-color]').content = d ? '#12202a' : '#eef3f2' },
     copy: t => { nav.clipboard.writeText(t) },
     share: t => { if (nav.share) nav.share({ text: t }).catch(() => { }); else nav.clipboard.writeText(t).then(() => say('Copied. Paste it to Claude.')) },
     notif: () => window.Notification?.permission == 'granted' ? 'granted' : 'off',

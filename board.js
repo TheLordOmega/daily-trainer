@@ -29,21 +29,28 @@ const san = (fen, u) => { try { return mv(new Chess(fen), u).san } catch { retur
 const say = s => Math.abs(s) > 9000 ? (s > 0 ? 'checkmate for you' : 'checkmate for them') : (s >= 0 ? '+' : '') + (s / 100).toFixed(1);
 const NAMES = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' };
 
+// The board is painted on canvas, because the dark mode of Samsung Internet repaints CSS colours and pictures, but not a canvas.
+const PCI = {}, pcs = Promise.all(['w', 'b'].flatMap(c => ['p', 'n', 'b', 'r', 'q', 'k'].map(t => { const e = document.createElement('i'), im = new Image(), c2 = PCI[c + t] = document.createElement('canvas'); e.className = 'p-' + c + t; document.body.append(e); im.src = getComputedStyle(e).backgroundImage.slice(5, -2); e.remove(); c2.width = c2.height = 144; return im.decode().then(() => c2.getContext('2d').drawImage(im, 0, 0, 144, 144), () => { }) })));
+const piece = t => `<canvas class="pc" width="144" height="144" data-pc="${t}"></canvas>`;
+const paintPcs = el => { const go = () => $$('.pc', el).forEach(c => c.getContext('2d').drawImage(PCI[c.dataset.pc], 0, 0)); go(); if (!PCI.ok) pcs.then(() => { PCI.ok = true; $$('.pc', el).forEach(c => c.getContext('2d').clearRect(0, 0, 144, 144)); go() }) };
+const dye = (c, col, x = 0, y = 0) => { const g = c.getContext('2d'); g.fillStyle = col; g.fillRect(x, y, 1, 1) }, dot = col => `<canvas width="1" height="1" data-f="${col}"></canvas>`, dyeAll = el => $$('[data-f]', el).forEach(c => dye(c, c.dataset.f));
+const SQ = { l: '#eceed4', d: '#7a9e58', last: '#f3ec7c', dlast: '#c3cc4a', sel: '#8ad4ff', chk: '#ff7a6b' };
 class Board {
   constructor(host, { flip = false, onMove }) { Object.assign(this, { host, flip, onMove, lock: false, sel: null, arrow: null, badge: null, last: [] }); host.className = 'bd'; host.addEventListener('pointerdown', e => this.down(e)); host.addEventListener('click', e => { if (e.detail == 0) this.tap(e.target.closest('button')?.dataset.s) }) }
   set(g, last = [], slide) { this.g = g; this.last = last; this.sel = null; this.arrow = null; this.badge = null; this.draw(slide) }
   draw(slide) {
     const g = this.g, f = 'abcdefgh', sq = []; const to = this.sel ? g.moves({ square: this.sel, verbose: true }).map(m => m.to) : [];
-    const ck = g.isCheck() && g.board().flat().find(p => p?.type == 'k' && p.color == g.turn())?.square;
+    const px = []; const ck = g.isCheck() && g.board().flat().find(p => p?.type == 'k' && p.color == g.turn())?.square;
     const foc = document.activeElement?.dataset?.s;
     for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) {
       const s = f[this.flip ? 7 - c : c] + (this.flip ? r + 1 : 8 - r), p = g.get(s);
-      sq.push(`<button data-s="${s}" class="${(r + c) % 2 ? 'd' : ''} ${this.last.includes(s) ? 'last' : ''} ${this.sel == s ? 'sel' : ''} ${ck == s ? 'chk' : ''} ${to.includes(s) ? 'to' + (p ? ' cap' : '') : ''}" aria-label="${s}${p ? ', ' + (p.color == 'w' ? 'white ' : 'black ') + NAMES[p.type] : ''}">${p ? `<span class="pc p-${p.color}${p.type}"></span>` : ''}${this.badge?.s == s ? `<i class="bg" style="background:${this.badge.c}">${this.badge.t}</i>` : ''}${r == 7 ? `<small class="f">${s[0]}</small>` : ''}${c == 0 ? `<small class="r">${s[1]}</small>` : ''}</button>`);
+      const d = (r + c) % 2 ? 'd' : ''; px.push(SQ[ck == s ? 'chk' : this.sel == s ? 'sel' : this.last.includes(s) ? d + 'last' : d || 'l']);
+      sq.push(`<button data-s="${s}" class="${d} ${to.includes(s) ? 'to' + (p ? ' cap' : '') : ''}" aria-label="${s}${p ? ', ' + (p.color == 'w' ? 'white ' : 'black ') + NAMES[p.type] : ''}">${p ? `${piece(p.color + p.type)}` : ''}${this.badge?.s == s ? `<i class="bg">${dot(this.badge.c)}<span>${this.badge.t}</span></i>` : ''}${r == 7 ? `<small class="f">${s[0]}</small>` : ''}${c == 0 ? `<small class="r">${s[1]}</small>` : ''}</button>`);
     }
     const xy = s => { const c = f.indexOf(s[0]), r = 8 - s[1]; return this.flip ? [7.5 - c, 7.5 - r] : [c + .5, r + .5] };
     const line = (m, col) => { const [a, b] = [xy(m.slice(0, 2)), xy(m.slice(2, 4))], d = Math.hypot(b[0] - a[0], b[1] - a[1]), u = [(b[0] - a[0]) / d, (b[1] - a[1]) / d], e = [b[0] - u[0] * .38, b[1] - u[1] * .38]; return `<g fill="${col}" stroke="${col}" opacity=".88"><path class="ln" pathLength="1" d="M${a}L${e}" stroke-width=".17" stroke-linecap="round"/><path class="hd" stroke="none" d="M${b[0]} ${b[1]}L${e[0] - u[1] * .24} ${e[1] + u[0] * .24}L${e[0] + u[1] * .24} ${e[1] - u[0] * .24}z"/></g>` };
-    const ar = this.arrow ? `<svg viewBox="0 0 8 8">${[].concat(this.arrow).map((m, i) => line(m, i ? '#e0522b' : '#0a84d6')).join('')}</svg>` : '';
-    this.host.innerHTML = sq.join('') + ar; if (foc) $(`[data-s=${foc}]`, this.host)?.focus({ preventScroll: true });
+    const ar = this.arrow ? `<svg viewBox="0 0 8 8">${[].concat(this.arrow).map((m, i) => line(m, i ? '#ff6352' : '#1d8fe8')).join('')}</svg>` : '';
+    this.host.innerHTML = '<canvas class="sqs" width="8" height="8"></canvas>' + sq.join('') + ar; paintPcs(this.host); px.forEach((col, i) => dye($('.sqs', this.host), col, i % 8, i >> 3)); dyeAll(this.host); if (foc) $(`[data-s=${foc}]`, this.host)?.focus({ preventScroll: true });
     if (slide && !calm()) for (const [a, b] of slide) { const pc = $(`[data-s=${b}] .pc`, this.host); if (!pc) continue; const A = xy(a), B = xy(b), w = pc.parentNode.offsetWidth; pc.parentNode.style.zIndex = 3; const an = pc.animate([{ transform: `translate(${(A[0] - B[0]) * w}px,${(A[1] - B[1]) * w}px)` }, { transform: 'none' }], { duration: 210, easing: EO }); an.onfinish = () => { pc.parentNode.style.zIndex = '' } }
   }
   tap(s) {
@@ -53,7 +60,7 @@ class Board {
   }
   // The pawn reaches the last row: which piece?
   ask(a, b, c) {
-    this.sel = null; this.draw(); this.host.insertAdjacentHTML('beforeend', `<div class="prom" role="dialog" aria-label="Which piece?">${['q', 'n', 'r', 'b'].map(p => `<button data-p="${p}" aria-label="${NAMES[p]}"><span class="pc p-${c}${p}"></span></button>`).join('')}</div>`);
+    this.sel = null; this.draw(); this.host.insertAdjacentHTML('beforeend', `<div class="prom" role="dialog" aria-label="Which piece?">${['q', 'n', 'r', 'b'].map(p => `<button data-p="${p}" aria-label="${NAMES[p]}">${piece(c + p)}</button>`).join('')}</div>`); paintPcs($('.prom', this.host));
     const d = $('.prom', this.host); d.onclick = e => { e.stopPropagation(); const p = e.target.closest('[data-p]')?.dataset.p; if (p) this.go(a, b, false, p); else this.draw() }; $('button', d).focus({ preventScroll: true }); return true;
   }
   slideOf(m) { const l = [[m.from, m.to]], r = m.from[1]; if (m.flags.includes('k')) l.push(['h' + r, 'f' + r]); if (m.flags.includes('q')) l.push(['a' + r, 'd' + r]); return l }

@@ -8,22 +8,31 @@ const plural = (n, w) => n + ' ' + w + (n == 1 ? '' : 's');
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const APP = window.TrainerApp || null; // the Android app puts this object here
 const ico = (d, x = '') => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${x}>${d}</svg>`;
+// Two tones in one icon: the back shape a is lighter than the front shape b.
+const duo = (a, b) => ico(`<g fill="currentColor" stroke="none"><g opacity=".42">${a}</g>${b}</g>`);
 const I = {
-  home: ico('<circle cx="12" cy="12" r="9.500"/><circle cx="12" cy="12" r="5.500"/><circle cx="12" cy="12" r="1.200" fill="currentColor"/>'),
-  path: ico('<path d="M6 20c8 0 12-3 12-6s-12-1-12-5 5-5 12-5"/><circle cx="6" cy="20" r="1.500" fill="currentColor"/><circle cx="18" cy="4" r="1.500" fill="currentColor"/>'),
-  games: ico('<path d="M3 17l5-6 4 3 4-7 5 5"/><path d="M3 21h18"/>'),
-  book: ico('<path d="M12 6c-2-1.700-5-2.300-9-2v14c4-.3 7 .3 9 2 2-1.700 5-2.300 9-2V4c-4-.3-7 .3-9 2zM12 6v14"/>'),
-  gym: ico('<path d="M13 2 5 13.500h6L10 22l9-12.500h-6.500z"/>'),
-  gear: ico('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.800"/><circle cx="8" cy="17" r="2.800"/>'),
-  check: ico('<path d="m4.500 12.500 5 5 10-11"/>', 'style="stroke-width:3.200"'),
-  x: ico('<path d="M5.500 5.500l13 13M18.500 5.500l-13 13"/>', 'style="stroke-width:2.800"'),
-  back: ico('<path d="M15 5l-7 7 7 7"/>'), fwd: ico('<path d="M9 5l7 7-7 7"/>'), first: ico('<path d="M18 5l-7 7 7 7M7 5v14"/>'), last: ico('<path d="M6 5l7 7-7 7M17 5v14"/>'),
-  play: ico('<path d="M7 4.500v15l12-7.500z" fill="currentColor"/>'),
-  sound: ico('<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z" fill="currentColor"/><path d="M16 8.500a5 5 0 0 1 0 7M18.700 5.500a9 9 0 0 1 0 13"/>'),
+  home: duo('<path d="M5 10.500V19a2.500 2.500 0 0 0 2.500 2.500h9A2.500 2.500 0 0 0 19 19v-8.500l-7-5.700z"/>', '<path d="M10.400 2.500 2 9.500a1.500 1.500 0 1 0 1.900 2.300L12 5.200l8.100 6.600A1.500 1.500 0 1 0 22 9.500l-8.400-7a2.500 2.500 0 0 0-3.200 0zM10 14.500h4v7h-4z"/>'),
+  path: duo('<path d="M6 12.500v4.700c0 1.800 2.700 3.300 6 3.300s6-1.500 6-3.300v-4.700l-6 3z"/>', '<path d="M11.300 4 1.700 8.700a.8.8 0 0 0 0 1.500l9.600 4.700a1.500 1.500 0 0 0 1.400 0l7.600-3.700V16a1 1 0 0 0 2 0V9.400a.8.8 0 0 0-.4-.7L12.700 4a1.500 1.500 0 0 0-1.400 0z"/>'),
+  games: duo('<rect x="4" y="18" width="16" height="4" rx="1.500"/>', '<circle cx="12" cy="6.200" r="4.200"/><path d="M8.500 11h7a.8.8 0 0 1 .5 1.400l-.8.7c.3 1.700 1.100 3 2.700 4.400H6.100c1.600-1.400 2.400-2.700 2.700-4.400l-.8-.7A.8.8 0 0 1 8.500 11z"/>'),
+  book: duo('<path d="M3.500 4.300c3.500-.4 6 .2 7.800 1.500v15c-1.800-1.200-4.300-1.800-7.700-1.500a1.300 1.300 0 0 1-1.400-1.300V5.600c0-.7.600-1.200 1.300-1.300z"/>', '<path d="M20.500 4.300c-3.500-.4-6 .2-7.800 1.500v15c1.800-1.200 4.300-1.800 7.700-1.500a1.300 1.300 0 0 0 1.400-1.300V5.600c0-.7-.6-1.200-1.300-1.300z"/>'),
+  gym: duo('<rect x="1.500" y="8.700" width="3.500" height="6.600" rx="1.300"/><rect x="19" y="8.700" width="3.500" height="6.600" rx="1.300"/><rect x="9" y="10.500" width="6" height="3"/>', '<rect x="4.700" y="5" width="4.800" height="14" rx="1.800"/><rect x="14.500" y="5" width="4.800" height="14" rx="1.800"/>'),
+  gear: ico('<path d="M4 7h8M20 7h0M4 17h0M12 17h8"/><circle cx="16" cy="7" r="3" fill="currentColor"/><circle cx="8" cy="17" r="3" fill="currentColor"/>'),
+  check: ico('<path d="m4.500 12.500 5 5 10-11"/>', 'style="stroke-width:3.400"'),
+  x: ico('<path d="M5.500 5.500l13 13M18.500 5.500l-13 13"/>', 'style="stroke-width:3"'),
+  back: ico('<path d="M15 5l-7 7 7 7"/>', 'style="stroke-width:3"'), fwd: ico('<path d="M9 5l7 7-7 7"/>', 'style="stroke-width:3"'), first: ico('<path d="M18 5l-7 7 7 7M7 5v14"/>', 'style="stroke-width:3"'), last: ico('<path d="M6 5l7 7-7 7M17 5v14"/>', 'style="stroke-width:3"'),
+  play: ico('<path d="M7.500 5v14l11-7z" fill="currentColor"/>'),
+  sound: duo('<path d="M15.500 7.800a1.200 1.200 0 0 1 1.700 0 6 6 0 0 1 0 8.400 1.200 1.200 0 0 1-1.700-1.700 3.600 3.600 0 0 0 0-5 1.200 1.200 0 0 1 0-1.700zM18.300 4.800a1.200 1.200 0 0 1 1.700 0 10.200 10.200 0 0 1 0 14.400 1.200 1.200 0 0 1-1.700-1.700 7.800 7.800 0 0 0 0-11 1.200 1.200 0 0 1 0-1.700z"/>', '<path d="M4 8.500h3l4.700-4.200A1 1 0 0 1 13.300 5v14a1 1 0 0 1-1.600.8L7 15.500H4A1.500 1.500 0 0 1 2.500 14v-4A1.500 1.500 0 0 1 4 8.500z"/>'),
   star: ico('<path d="M12 3.200 14.700 8.900 21 9.700 16.400 14 17.600 20.200 12 17.200 6.400 20.200 7.600 14 3 9.700 9.300 8.900z" fill="currentColor"/>'),
-  flag: ico('<path d="M6 21V4h12l-3 4 3 4H6"/>'), list: ico('<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>'), moon: ico('<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>'),
-  sign: ico('<path d="M12 2.500 21.500 12 12 21.500 2.500 12z"/><path d="M12 7.500v5M12 16h.01"/>'),
-  code: ico('<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>'), plus: ico('<path d="M12 5v14M5 12h14"/>'), minus: ico('<path d="M5 12h14"/>'), flip: ico('<path d="M7 4v14M4 7l3-3 3 3M17 20V6M14 17l3 3 3-3"/>'), sync: ico('<path d="M20 11a8 8 0 0 0-14-4.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4.500L20 15M20 20v-5h-5"/>'),
+  flag: duo('<path d="M6 4h12.300a1 1 0 0 1 .8 1.600L16.600 9l2.500 3.400a1 1 0 0 1-.8 1.600H6z"/>', '<rect x="4" y="2.500" width="2.800" height="19" rx="1.400"/>'),
+  list: duo('<rect x="8.500" y="4.500" width="13" height="3" rx="1.500"/><rect x="8.500" y="10.500" width="13" height="3" rx="1.500"/><rect x="8.500" y="16.500" width="13" height="3" rx="1.500"/>', '<circle cx="4.500" cy="6" r="2"/><circle cx="4.500" cy="12" r="2"/><circle cx="4.500" cy="18" r="2"/>'),
+  sign: duo('<path d="M10.600 2.100a2 2 0 0 1 2.800 0l8.500 8.500a2 2 0 0 1 0 2.800l-8.500 8.500a2 2 0 0 1-2.800 0l-8.500-8.500a2 2 0 0 1 0-2.800z"/>', '<rect x="10.600" y="6.500" width="2.800" height="7" rx="1.400"/><circle cx="12" cy="16.700" r="1.700"/>'),
+  code: ico('<path d="M8 6.500 2.700 12 8 17.500M16 6.500l5.300 5.500-5.300 5.500M13.700 4.500l-3.400 15"/>', 'style="stroke-width:2.600"'), plus: ico('<path d="M12 5v14M5 12h14"/>', 'style="stroke-width:3"'), minus: ico('<path d="M5 12h14"/>', 'style="stroke-width:3"'), flip: ico('<path d="M7 4v14M4 7l3-3 3 3M17 20V6M14 17l3 3 3-3"/>', 'style="stroke-width:2.600"'), sync: ico('<path d="M20 11a8 8 0 0 0-14-4.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4.500L20 15M20 20v-5h-5"/>', 'style="stroke-width:2.600"'),
+  cards: duo('<rect x="2.500" y="6" width="12" height="15.500" rx="2.500"/>', '<rect x="8.500" y="2.500" width="13" height="16" rx="2.500"/>'),
+  match: duo('<circle cx="8.300" cy="12" r="7"/>', '<path d="M15.700 5a7 7 0 1 1 0 14 7 7 0 0 1-3.700-1.100 7 7 0 0 0 0-11.800A7 7 0 0 1 15.700 5z"/>'),
+  clock: duo('<circle cx="12" cy="13" r="9"/>', '<rect x="10.700" y="7.500" width="2.600" height="7" rx="1.300"/><rect x="8.500" y="1.300" width="7" height="2.700" rx="1.300"/>'),
+  target: duo('<circle cx="12" cy="12" r="10"/>', '<circle cx="12" cy="12" r="4.500"/>'),
+  pen: duo('<rect x="3" y="19.500" width="18" height="2.500" rx="1.200"/>', '<path d="M14 3.900a2 2 0 0 1 2.800 0l2.300 2.300a2 2 0 0 1 0 2.800l-8.300 8.300a2 2 0 0 1-1 .5l-3.600.7a.9.9 0 0 1-1-1l.6-3.700a2 2 0 0 1 .6-1.100z"/>'),
+  thumb: duo('<rect x="2.500" y="10" width="4.300" height="11" rx="1.500"/>', '<path d="M8.300 10.700 11.700 3a1 1 0 0 1 .9-.6c1.600 0 2.800 1.500 2.500 3.100L14.500 9H19a2.500 2.500 0 0 1 2.500 3l-1.300 6.500A3 3 0 0 1 17.300 21h-6.800a2.200 2.200 0 0 1-2.200-2.200z"/>'),
 };
 const flame = (n = 1) => `<svg class="flame ${n ? '' : 'cold'}" viewBox="0 0 48 56" aria-hidden="true"><path class="f1" d="M25 2c2 10-13 15-15.500 28C7 43 14 54 25 54s18-8 17-20C41 26 37 22 35 17c-1.500 3.500-3 5-5.500 6C31 14 29 7 25 2z"/><path class="f2" d="M25 26c.5 5-8 8-8 15.500C17 48 20.500 52 25 52s8-4 8-10c0-6-5-8-8-16z"/></svg>`;
 

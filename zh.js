@@ -76,7 +76,7 @@ const writeStep = w => ui => {
   (cs.every(c => ZK[c]) ? Promise.resolve(ZK) : strokeData()).then(D => {
     const run = () => {
       if (!ui.live()) return; $('#wb').innerHTML = ''; if (cs.length > 1) $('#wt').textContent = `Character ${c + 1} of ${cs.length}. Follow the grey shape.`;
-      wr = HanziWriter.create($('#wb'), cs[c], { width: 266, height: 266, padding: 16, showCharacter: false, showOutline: true, strokeColor: ink, outlineColor: dark ? '#3b3f60' : '#d5d7e6', drawingColor: '#cc4d06', drawingWidth: 16, highlightColor: '#f08a3c', charDataLoader: (ch, ok) => { ok(D[ch]) } });
+      wr = HanziWriter.create($('#wb'), cs[c], { width: 266, height: 266, padding: 16, showCharacter: false, showOutline: true, strokeColor: ink, outlineColor: dark ? '#3a5362' : '#cfdad9', drawingColor: '#e8583a', drawingWidth: 16, highlightColor: '#ffab98', charDataLoader: (ch, ok) => { ok(D[ch]) } });
       quiz();
     };
     const quiz = () => wr.quiz({ showHintAfterMisses: 2, onComplete: r => { bad += r.totalMistakes; if (++c < cs.length) setTimeout(run, 700); else ui.done(bad <= 4 * cs.length, bad ? `${plural(bad, 'stroke')} did not fit at first.` : 'Every stroke was right.', { again: false }) } });
