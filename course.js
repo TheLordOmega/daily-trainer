@@ -98,6 +98,7 @@ async function cardStep(key) {
   if (key[0] == 'c') { const [u, q] = id.split('.'), D = await J('cpp/' + u); return D.q[q] && card(key, codeItem(some(D.q[q]))) }
   if (key[0] == 'p') { const p = S.srs[key][6]; return p && card(key, puzzle({ id, fen: p[0], m: p[1].split(' '), r: p[2], th: p[3] }, 'You missed this one before', () => '')) }
   if (key[0] == 's') { await signs(); return SIGN[id] && card(key, signAsk(SIGN[id])) }
+  if (key[0] == 'm') { const x = ownItem(key); if (!x) { delete S.srs[key]; return null } return card(key, ownAsk(x)) }
   const C = await J('chess'); if (key[0] == 'o') return C.O[id] && card(key, lineStep(C.O[id], false)); if (key[0] == 'e') return C.E[id] && card(key, playStep({ ...C.E[id] }, 4));
 }
 async function review(from, kinds) {
@@ -105,7 +106,7 @@ async function review(from, kinds) {
   // Endgames take long, so at most one in a session.
   let e = 0; const take = keys.filter(k => k[0] != 'e' || !e++).slice(0, 18); toast('Collecting your cards…');
   const st = await reviewSteps(take), all = [...shuffle(st), ...ms.map(missStep)]; if (!all.length) return toast('The cards did not load. Check your internet.');
-  const ks = [...new Set(take.map(k => 'wg'.includes(k[0]) ? 'zh' : k[0] == 'c' ? 'code' : k[0] == 's' ? 'signs' : 'chess'))], k = ks.length == 1 ? ks[0] : 'mixed';
+  const ks = [...new Set(take.map(k => 'wg'.includes(k[0]) ? 'zh' : k[0] == 'c' ? 'code' : k[0] == 's' ? 'signs' : k[0] == 'm' ? 'mixed' : 'chess'))], k = ks.length == 1 ? ks[0] : 'mixed';
   play({ k, title: 'Repeat', steps: all, from, onEnd() { S.days[day()].l = (S.days[day()].l || 0) + 1; const left = dueKeys(kinds).length; return left ? `${plural(left, 'card')} left for today.` : 'All cards are done for today.' } });
 }
 const dueCount = kinds => dueKeys(kinds).length + (!kinds || kinds.includes('p') ? missDue().length : 0);

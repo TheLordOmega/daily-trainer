@@ -1,6 +1,6 @@
 // The installed web app: install button, notifications, back button. It offers the same calls as the Android app (TrainerApp), so the pages need no second version.
 (() => {
-  const KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
+  const VER = '29 December 2026', KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
   const nav = navigator, alone = () => matchMedia('(display-mode: standalone)').matches || nav.standalone === true, say = t => window.toast?.(t);
   let ask = null, reg = null, box = null; const swr = 'serviceWorker' in nav ? nav.serviceWorker.register('sw.js').then(() => nav.serviceWorker.ready).then(r => reg = r).catch(() => null) : Promise.resolve(null);
   const event = () => window.appEvent?.('notif');
@@ -33,7 +33,8 @@
     save: s => { note(s).catch(() => { }) },
     seen: t => { caches.open('trainer-note').then(c => c.put('seen', new Response(t))).catch(() => { }) },
     haptic: n => nav.vibrate?.(n == 'bad' ? [30, 40, 30] : n == 'end' ? [15, 50, 15, 50, 40] : n == 'ok' ? 20 : 8),
-    theme: t => { const d = t == 'dark' || t == 'auto' && matchMedia('(prefers-color-scheme:dark)').matches; $('meta[name=theme-color]').content = d ? '#12202a' : '#eef3f2' },
+    theme: t => { const d = t == 'dark' || t == 'auto' && matchMedia('(prefers-color-scheme:dark)').matches; $('meta[name=theme-color]').content = d ? '#000000' : '#eef3f2' },
+    about: () => `Version ${VER}. ${/SamsungBrowser/.test(nav.userAgent) ? 'Samsung Internet' : /Firefox/.test(nav.userAgent) ? 'Firefox' : /Chrome/.test(nav.userAgent) ? 'Chrome' : 'Browser'}, ${alone() ? 'installed' : 'in a tab'}.`,
     copy: t => { nav.clipboard.writeText(t) },
     share: t => { if (nav.share) nav.share({ text: t }).catch(() => { }); else nav.clipboard.writeText(t).then(() => say('Copied. Paste it to Claude.')) },
     notif: () => window.Notification?.permission == 'granted' ? 'granted' : 'off',
@@ -45,6 +46,9 @@
     keep: async () => { await swr; if (reg?.active) reg.active.postMessage('all') },
     pinWidget: () => { install(); return true },
   };
+  // An installed app stays open for days. So it looks for a new version each time you come back, and loads it when you are not in the middle of something.
+  if (nav.serviceWorker?.controller) nav.serviceWorker.addEventListener('controllerchange', () => { const t = setInterval(() => { if (document.hidden || !$('#lesson').hidden || $('.sheet') || RD || $('#sport') || $('#apf') || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return; clearInterval(t); location.reload() }, 1500) });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) reg?.update().catch(() => { }) });
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => applyTheme());
   addEventListener('DOMContentLoaded', () => {
     nav.storage?.persist?.().catch(() => { });

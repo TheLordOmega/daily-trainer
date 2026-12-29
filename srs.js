@@ -1,5 +1,5 @@
 // Spaced repetition: FSRS-5, the free open algorithm that Anki uses too. One card is [stability, difficulty, due day, last time, reviews, lapses, extra data].
-// Kinds of cards: w:你好 word, g:3 grammar, c:unit.question C++, p:id puzzle you missed, o:3 opening line, e:5 endgame, s:stop road sign.
+// Kinds of cards: w:你好 word, g:3 grammar, c:unit.question C++, p:id puzzle you missed, o:3 opening line, e:5 endgame, s:stop road sign, m:course.lesson.card your own.
 const FS = (() => {
   const w = [.40255, 1.18385, 3.173, 15.69105, 7.1949, .5345, 1.4604, .0046, 1.54575, .1192, 1.01925, 1.9395, .11, .29605, 2.2698, .2315, 2.9898, .51655, .6621], F = 19 / 81, C = -.5;
   const cl = (x, a, b) => Math.min(b, Math.max(a, x)), d0 = g => w[4] - Math.exp(w[5] * (g - 1)) + 1, recall = (days, s) => (1 + F * days / s) ** C;
@@ -26,4 +26,4 @@ function rate(key, ok, pay) {
 // Wraps a lesson step, so that its first answer counts for the card. only: make a new card only after a mistake.
 const card = (key, st, { pay, only } = {}) => ui => { let first = true; const c = ui.count; ui.count = function (ok) { if (first) { first = false; if (!only || !ok || S.srs[key]) rate(key, ok, pay) } return c.call(this, ok) }; return st(ui) };
 const KINDS = { chess: 'peo', code: 'c', zh: 'wg', signs: 's' };
-const dueKeys = (kinds = 'peocwgs') => { const t = dnum(); return Object.entries(S.srs).filter(([k, c]) => kinds.includes(k[0]) && c[2] <= t).sort((a, b) => a[1][2] - b[1][2] || a[1][0] - b[1][0]).map(([k]) => k) };
+const dueKeys = (kinds = 'peocwgsm') => { const t = dnum(); return Object.entries(S.srs).filter(([k, c]) => kinds.includes(k[0]) && c[2] <= t).sort((a, b) => a[1][2] - b[1][2] || a[1][0] - b[1][0]).map(([k]) => k) };

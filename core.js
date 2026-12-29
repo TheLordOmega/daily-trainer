@@ -15,6 +15,7 @@ const I = {
   path: duo('<path d="M6 12.500v4.700c0 1.800 2.700 3.300 6 3.300s6-1.500 6-3.300v-4.700l-6 3z"/>', '<path d="M11.300 4 1.700 8.700a.8.8 0 0 0 0 1.500l9.600 4.700a1.500 1.500 0 0 0 1.400 0l7.600-3.700V16a1 1 0 0 0 2 0V9.400a.8.8 0 0 0-.4-.7L12.700 4a1.500 1.500 0 0 0-1.400 0z"/>'),
   games: duo('<rect x="4" y="18" width="16" height="4" rx="1.500"/>', '<circle cx="12" cy="6.200" r="4.200"/><path d="M8.500 11h7a.8.8 0 0 1 .5 1.400l-.8.7c.3 1.700 1.100 3 2.700 4.400H6.100c1.600-1.400 2.400-2.700 2.700-4.400l-.8-.7A.8.8 0 0 1 8.500 11z"/>'),
   book: duo('<path d="M3.500 4.300c3.500-.4 6 .2 7.800 1.500v15c-1.800-1.200-4.300-1.800-7.700-1.500a1.300 1.300 0 0 1-1.400-1.300V5.600c0-.7.600-1.200 1.300-1.300z"/>', '<path d="M20.500 4.300c-3.500-.4-6 .2-7.800 1.500v15c1.800-1.200 4.300-1.800 7.700-1.500a1.300 1.300 0 0 0 1.400-1.300V5.600c0-.7-.6-1.200-1.300-1.300z"/>'),
+  grid: duo('<rect x="13" y="3" width="8" height="8" rx="2.600"/><rect x="3" y="13" width="8" height="8" rx="2.600"/>', '<rect x="3" y="3" width="8" height="8" rx="2.600"/><rect x="13" y="13" width="8" height="8" rx="2.600"/>'),
   gym: duo('<rect x="1.500" y="8.700" width="3.500" height="6.600" rx="1.300"/><rect x="19" y="8.700" width="3.500" height="6.600" rx="1.300"/><rect x="9" y="10.500" width="6" height="3"/>', '<rect x="4.700" y="5" width="4.800" height="14" rx="1.800"/><rect x="14.500" y="5" width="4.800" height="14" rx="1.800"/>'),
   gear: ico('<path d="M4 7h8M20 7h0M4 17h0M12 17h8"/><circle cx="16" cy="7" r="3" fill="currentColor"/><circle cx="8" cy="17" r="3" fill="currentColor"/>'),
   check: ico('<path d="m4.500 12.500 5 5 10-11"/>', 'style="stroke-width:3.400"'),
@@ -49,16 +50,16 @@ const sub = (k, d) => k == 'code' ? (d.test ? `Test, ${d.test} minutes` : `Read 
 
 // ---- state. localStorage is the fast copy. The artifact's db, or the Android app's own file, is the lasting one.
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem('tr.' + k)) } catch { return null } }, set: (k, v) => { try { localStorage.setItem('tr.' + k, JSON.stringify(v)); return true } catch { return false } } };
-const blank = () => ({ v: 1, done: { chess: {}, code: {}, zh: {} }, days: {}, words: {}, les: { chess: {}, code: {}, zh: {} }, srs: {}, read: {}, miss: {}, pz: { r: 800, n: 0, t: 0 }, set: { chess: '17:00', code: '18:00', zh: '20:00', off: {}, goal: 3, user: '', auto: true, sfx: true, t: 0 } });
+const blank = () => ({ v: 1, done: { chess: {}, code: {}, zh: {} }, days: {}, words: {}, les: { chess: {}, code: {}, zh: {} }, srs: {}, todo: {}, own: {}, read: {}, miss: {}, pz: { r: 800, n: 0, t: 0 }, set: { chess: '17:00', code: '18:00', zh: '20:00', off: {}, goal: 3, user: '', auto: true, sfx: true, t: 0 } });
 function merge(a, b) {
   const o = blank();
   for (const s of [a, b]) if (s?.v) {
     for (const k of KEYS) for (const f of ['done', 'les']) for (const [n, d] of Object.entries(s[f]?.[k] || {})) o[f][k][n] = o[f][k][n] < d ? o[f][k][n] : d;
-    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of [...KEYS, 'sg', 'l', 'r', 'c']) if (v[k]) e[k] = Math.max(e[k] || 0, v[k]) }
+    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of [...KEYS, 'sg', 'ow', 'sp', 'l', 'r', 'c']) if (v[k]) e[k] = Math.max(e[k] || 0, v[k]) }
     for (const [c, v] of Object.entries(s.srs || {})) if (!o.srs[c] || o.srs[c][3] < v[3]) o.srs[c] = v;
     // words from the first version of the app become cards
     for (const [h, v] of Object.entries(s.words || {})) if (!o.srs['w:' + h]) o.srs['w:' + h] = [[.5, 1, 2, 4, 8, 16][v.s] || .5, 5, Math.round(Date.parse(v.d) / 864e5) || 0, v.t || 0, 1, 0];
-    for (const f of ['miss']) for (const [w, v] of Object.entries(s[f] || {})) if (!o[f][w] || o[f][w].t < v.t) o[f][w] = v;
+    for (const f of ['miss', 'todo', 'own']) for (const [w, v] of Object.entries(s[f] || {})) if (!o[f][w] || o[f][w].t < v.t) o[f][w] = v;
     for (const [p, d] of Object.entries(s.read || {})) o.read[p] = o.read[p] < d ? o.read[p] : d;
     if (s.pz && (s.pz.t || 0) >= o.pz.t) o.pz = { ...o.pz, ...s.pz };
     if (s.set && (s.set.t || 0) >= o.set.t) o.set = { ...o.set, ...s.set };
@@ -70,7 +71,7 @@ if (APP) try { S = merge(S, JSON.parse(APP.load() || 'null')) } catch { }
 // the next day of the old 28-day plan. The course itself is in course.js
 const next = k => { for (let i = 1; i <= 28; i++) if (!S.done[k][i]) return i; return 0 };
 const did = (k, d = day()) => !!S.days[d]?.[k];
-const active = d => [...KEYS, 'sg'].some(k => S.days[d]?.[k]);
+const active = d => [...KEYS, 'sg', 'ow', 'sp'].some(k => S.days[d]?.[k]);
 function streak() { let n = 0, i = active(day()) ? 0 : -1; while (active(addDays(i - n))) n++; return n }
 const xpToday = () => S.days[day()]?.xp || 0, xpAll = () => Object.values(S.days).reduce((n, d) => n + d.xp, 0);
 const setS = o => { S.set = { ...S.set, ...o, t: Date.now() }; save() };
@@ -160,15 +161,15 @@ let L = null;
 function play({ k, title, steps, onEnd, key, from, quiet }) {
   const at = LS.get('pos'), i = at && key && at.key == key && at.i < steps.length ? at.i : 0;
   morph('open', () => {
-    L = { k, title, q: [...steps], n: steps.length, i, right: at && i ? at.right : 0, all: at && i ? at.all : 0, combo: 0, onEnd, key, quiet, back: scrollY };
-    const el = $('#lesson'); el.hidden = false; el.className = k; $('#app').inert = true; document.documentElement.classList.add('locked');
+    L = { k, title, q: [...steps], n: steps.length, i, right: at && i ? at.right : 0, all: at && i ? at.all : 0, combo: 0, onEnd, key, quiet, back: $('#app').scrollTop };
+    const el = $('#lesson'); el.hidden = false; el.className = k; $('#app').inert = true;
     el.innerHTML = `<div class="ltop"><button class="x" id="lx" aria-label="Leave the lesson">${I.x}</button><div class="bar" role="progressbar" aria-label="Progress"><i></i></div><b id="lxp"></b></div><div class="lbody"></div><div class="foot"><div></div></div>`;
     $('#lx').onclick = () => leave(); show();
   }, from);
 }
 function leave() {
   if (!L) return; const b = L.back; L.clean?.(); L = null;
-  morph('close', () => { $('#lesson').hidden = true; $('#lesson').innerHTML = ''; $('#app').inert = false; document.documentElement.classList.remove('locked'); render(); scrollTo(0, b) });
+  morph('close', () => { $('#lesson').hidden = true; $('#lesson').innerHTML = ''; $('#app').inert = false; render(); $('#app').scrollTop = b });
 }
 function show() {
   L.clean?.(); L.clean = null;

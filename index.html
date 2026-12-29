@@ -5,6 +5,16 @@
 <title>Daily trainer</title>
 <meta name="claude:search" content="A daily learning trainer with one lesson a day for chess, C++ and Mandarin Chinese over 28 days. Stockfish 19 reviews your games move by move, trains you with rated puzzles and plays against you. Read your own C++ book inside the page with your reading counted, run C++ code in the browser, and learn Chinese by ear, by writing and with dialogues. It keeps a streak and points, and sends reminders when installed as a desktop app.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<script>
+// How big everything is. The phone scales the whole page. On a small screen a little less, so that all of it still fits.
+let fitAt = 1;
+function fit() {
+  if (!matchMedia('(pointer:coarse)').matches) return; let want = 1.15; try { want = +localStorage.getItem('tr.size') || want } catch { }
+  const s = +Math.max(1, Math.min(want, document.documentElement.clientWidth * fitAt / 326)).toFixed(3); if (s == fitAt) return; fitAt = s;
+  document.querySelector('meta[name=viewport]').content = `initial-scale=${s},minimum-scale=${s},maximum-scale=${s},viewport-fit=cover,interactive-widget=resizes-content`;
+}
+fit(); addEventListener('resize', fit);
+</script>
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="engine/pieces.css">
 <link rel="stylesheet" href="app.css">
@@ -43,6 +53,8 @@
 <script src="c-zh.js"></script>
 <script src="library.js"></script>
 <script src="signs.js"></script>
+<script src="todo.js"></script>
+<script src="apps.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
