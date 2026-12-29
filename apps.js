@@ -10,16 +10,15 @@ const aic = (k, c) => `<i style="--k:${c}"><svg viewBox="0 0 24 24" fill="none" 
 const NOTES = { id: 'notes', name: 'Notes', sub: 'Write, draw, mark up PDFs', color: '#e0a100', icon: 'note' }, SPORT = { id: 'sport', name: 'Sport', sub: 'Every exercise as a moving figure', color: '#0b8074', icon: 'sport' };
 const appList = async () => LS.get('pack') ? [NOTES, ...await openPack().then(p => { const a = p.apps || []; return [a[0], SPORT, ...a.slice(1)] }, () => [SPORT]).then(l => l.filter(Boolean))] : [NOTES];
 const appIcon = a => `<a class="ap" href="#${a.id == 'sport' ? 'sport' : 'app=' + a.id}">${aic(a.icon, a.color)}<b>${a.name}</b><span>${a.sub}</span></a>`;
-const LOCKED = () => `<a class="ap" href="#settings">${aic('lock', '#4c6575')}<b>Your private apps</b><span>Paste your code once in Settings</span></a>`;
 let opened = null; // the icon that was tapped: the app grows out of it
 const wireApps = el => $$('.ap', el).forEach(a => a.onclick = () => { opened = $('i', a).getBoundingClientRect(); sfx('tap') });
 function appsPage(m) {
   m.innerHTML = '<header class="top"><h1>Apps</h1></header><div class="aps"></div>';
-  appList().then(l => { const b = $('.aps', m); if (!b) return; b.innerHTML = l.map(appIcon).join('') + (LS.get('pack') ? '' : LOCKED()); wireApps(b) });
+  appList().then(l => { const b = $('.aps', m); if (!b) return; b.innerHTML = l.map(appIcon).join(''); wireApps(b) });
 }
 // The row of icons on Today.
 const appRow = () => '<nav class="aprow" aria-label="Your apps"></nav>';
-const fillRow = m => { const b = $('.aprow', m); if (b) appList().then(l => { b.innerHTML = l.map(appIcon).join('') + (LS.get('pack') ? '' : LOCKED()); wireApps(b) }) };
+const fillRow = m => { const b = $('.aprow', m); if (b) appList().then(l => { b.innerHTML = l.map(appIcon).join(''); wireApps(b) }) };
 // The service worker has to be there first: it is the one that opens the locked files.
 const swReady = () => { const n = navigator.serviceWorker; return !n ? Promise.reject(Error('sw')) : n.controller ? Promise.resolve() : new Promise((ok, no) => { n.addEventListener('controllerchange', () => ok(), { once: true }); setTimeout(() => n.controller ? ok() : no(Error('sw')), 9000) }) };
 const closeApp = () => { const n = window.navigation; n?.canGoBack ? n.back() : location.replace('#apps') };
