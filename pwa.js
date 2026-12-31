@@ -1,6 +1,6 @@
 // The installed web app: install button, notifications, back button. It offers the same calls as the Android app (TrainerApp), so the pages need no second version.
 (() => {
-  const VER = '29 December 2026', KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
+  const VER = '31 December 2026', KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
   const nav = navigator, alone = () => matchMedia('(display-mode: standalone)').matches || nav.standalone === true, say = t => window.toast?.(t);
   let ask = null, reg = null, box = null; const swr = 'serviceWorker' in nav ? nav.serviceWorker.register('sw.js').then(() => nav.serviceWorker.ready).then(r => reg = r).catch(() => null) : Promise.resolve(null);
   const event = () => window.appEvent?.('notif');
@@ -47,7 +47,7 @@
     pinWidget: () => { install(); return true },
   };
   // An installed app stays open for days. So it looks for a new version each time you come back, and loads it when you are not in the middle of something.
-  if (nav.serviceWorker?.controller) nav.serviceWorker.addEventListener('controllerchange', () => { const t = setInterval(() => { if (document.hidden || !$('#lesson').hidden || $('.sheet') || RD || $('#sport') || $('#apf') || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return; clearInterval(t); location.reload() }, 1500) });
+  if (nav.serviceWorker?.controller) nav.serviceWorker.addEventListener('controllerchange', () => { const t = setInterval(() => { if (document.hidden || !$('#lesson').hidden || $('.sheet') || RD || $('#apf') || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return; clearInterval(t); location.reload() }, 1500) });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) reg?.update().catch(() => { }) });
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => applyTheme());
   addEventListener('DOMContentLoaded', () => {

@@ -21,9 +21,9 @@ function libraryPage(m) {
   <h2 class="gap">C++</h2><div class="tiles two3 code">${[['malik', I.book, 'Your Malik book', has ? 'Reading plan and your pages' : 'Pick your PDF, then read it here'], ['ref', I.list, 'C++ reference', '1,038 pages of cppreference'], ['exs', I.code, 'Exercises', '98 from Exercism, with real tests']].map(tileL).join('')}</div>
   <h2 class="gap">Chinese</h2><div class="tiles two3 zh">${[['dict', I.list, 'Dictionary', 'HSK 1 to 4: 3,181 words with sound'], ['gram', I.book, 'Grammar', '82 patterns with examples'], ['pin', I.sound, 'Pinyin chart', 'Every syllable in four tones']].map(tileL).join('')}</div>
   <h2 class="gap">Chess</h2><div class="tiles two3 chess">${[['lich', I.path, 'Lichess Practice', '30 interactive courses'], ['open', I.flag, 'Opening lines', '27 lines to know by heart'], ['them', I.target, 'All themes', '166,000 puzzles by theme']].map(tileL).join('')}</div>
-  <h2 class="gap">Watch</h2><div class="tiles two3">${VID.map((g, i) => tileL(['vid=' + i, I.play, g[0], plural(g[2].length, 'course'), g[1]])).join('')}</div>`;
+  ${X.lib()}<h2 class="gap">Watch</h2><div class="tiles two3">${VID.map((g, i) => tileL(['vid=' + i, I.play, g[0], plural(g[2].length, 'course'), g[1]])).join('')}</div>`;
   J('lib').then(L => { const e = $('#sh'); if (!e) return; e.innerHTML = SHELF.map(([id, c, d]) => { const b = id == 'capa' ? CAPB : L.find(x => x.id == id), n = b.ch?.length || 41, r = Object.keys(S.les[kOf(id)]).filter(x => x.startsWith(`b:${id}.`)).length; return `<a class="bkc" href="#lib=${id}" style="--k:${c}"><span><b>${esc(b.t)}</b><small>${esc(b.a)}</small><i style="--p:${r / n}"></i></span><em>${d}</em></a>` }).join('') }).catch(() => { });
-  let t; $('#q').oninput = () => { clearTimeout(t); t = setTimeout(find, 180) };
+  X.wire(m, 'book'); let t; $('#q').oninput = () => { clearTimeout(t); t = setTimeout(find, 180) };
 }
 const tileL = ([h, ic, t, s, k = '']) => `<a class="tile rowt ${k}" href="#${h}"><i class="ic">${ic}</i><span class="grow"><b>${t}</b><span>${s}</span></span>${I.fwd}</a>`;
 async function find() {
@@ -32,6 +32,7 @@ async function find() {
   if (D) res.push(...dictFind(q).slice(0, 6).map(w => row('#dict=' + encodeURIComponent(w.h), 'zh', `<span class="han">${esc(w.h)}</span> ${esc(w.p)}`, esc(w.m))), ...D.g.map((g, i) => [g, i]).filter(([g]) => q.length > 1 && (g.t.toLowerCase().includes(q) || g.p.includes(q))).slice(0, 3).map(([g, i]) => row('#gram=' + i, 'zh', esc(g.t), 'Grammar: ' + esc(g.p))));
   const nm = q.replace(/^std::/, ''); res.push(...R.filter(x => x[1].toLowerCase().includes(nm) || x[0].endsWith('/' + nm)).sort((a, b) => sc(a[1].toLowerCase().replace(/^std::/, ''), nm) - sc(b[1].toLowerCase().replace(/^std::/, ''), nm) || a[1].length - b[1].length).slice(0, 6).map(x => row('#ref=' + x[0], 'code', esc(x[1]), 'C++ reference, ' + esc(x[2]))));
   if (q.length > 2) res.push(...L.flatMap(b => b.ch.map((c, i) => [b, c, i])).filter(([, c]) => c[0].toLowerCase().includes(q)).slice(0, 6).map(([b, c, i]) => row(`#lib=${b.id}.${i + 1}`, 'code', esc(c[0]), esc(BKN[b.id]))), ...Object.entries(THN).filter(([, n]) => n.toLowerCase().includes(q)).slice(0, 3).map(([k, n]) => row('#them=' + k, 'chess', esc(n), 'Chess theme')));
+  if (q.length > 1) res.unshift(...X.find(q).slice(0, 8).map(x => row(...x)));
   out.innerHTML = res.join('') || '<p class="note">Nothing found. Try a shorter word.</p>';
 }
 // ---- books

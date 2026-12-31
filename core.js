@@ -37,6 +37,9 @@ const I = {
 };
 const flame = (n = 1) => `<svg class="flame ${n ? '' : 'cold'}" viewBox="0 0 48 56" aria-hidden="true"><path class="f1" d="M25 2c2 10-13 15-15.500 28C7 43 14 54 25 54s18-8 17-20C41 26 37 22 35 17c-1.500 3.500-3 5-5.500 6C31 14 29 7 25 2z"/><path class="f2" d="M25 26c.5 5-8 8-8 15.500C17 48 20.500 52 25 52s8-4 8-10c0-6-5-8-8-16z"/></svg>`;
 
+// ---- the locked part (pack.bin). It hangs its own subjects, pages and boxes in here once it is open.
+const X = { on: false, tabs: [], arcs: () => [], plan: null, cards: () => '', more: () => '', lib: () => '', find: () => [], prac: () => '', set: () => '', wire() { }, left() { }, out: null, join: null };
+
 // ---- tracks
 const T = {
   chess: { name: 'Chess', data: CHESS, units: ['Stop losing pieces', 'Pins, skewers and endings', 'Attack and pawns', 'Think deeper'], min: () => 25 },
@@ -55,7 +58,7 @@ function merge(a, b) {
   const o = blank();
   for (const s of [a, b]) if (s?.v) {
     for (const k of KEYS) for (const f of ['done', 'les']) for (const [n, d] of Object.entries(s[f]?.[k] || {})) o[f][k][n] = o[f][k][n] < d ? o[f][k][n] : d;
-    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of [...KEYS, 'sg', 'ow', 'sp', 'l', 'r', 'c']) if (v[k]) e[k] = Math.max(e[k] || 0, v[k]) }
+    for (const [d, v] of Object.entries(s.days || {})) { const e = o.days[d] ||= { xp: 0 }; e.xp = Math.max(e.xp, v.xp || 0); for (const k of [...KEYS, 'sg', 'ow', 'sp', 'of', 'l', 'r', 'c']) if (v[k]) e[k] = Math.max(e[k] || 0, v[k]) }
     for (const [c, v] of Object.entries(s.srs || {})) if (!o.srs[c] || o.srs[c][3] < v[3]) o.srs[c] = v;
     // words from the first version of the app become cards
     for (const [h, v] of Object.entries(s.words || {})) if (!o.srs['w:' + h]) o.srs['w:' + h] = [[.5, 1, 2, 4, 8, 16][v.s] || .5, 5, Math.round(Date.parse(v.d) / 864e5) || 0, v.t || 0, 1, 0];
@@ -71,7 +74,7 @@ if (APP) try { S = merge(S, JSON.parse(APP.load() || 'null')) } catch { }
 // the next day of the old 28-day plan. The course itself is in course.js
 const next = k => { for (let i = 1; i <= 28; i++) if (!S.done[k][i]) return i; return 0 };
 const did = (k, d = day()) => !!S.days[d]?.[k];
-const active = d => [...KEYS, 'sg', 'ow', 'sp'].some(k => S.days[d]?.[k]);
+const active = d => [...KEYS, 'sg', 'ow', 'sp', 'of'].some(k => S.days[d]?.[k]);
 function streak() { let n = 0, i = active(day()) ? 0 : -1; while (active(addDays(i - n))) n++; return n }
 const xpToday = () => S.days[day()]?.xp || 0, xpAll = () => Object.values(S.days).reduce((n, d) => n + d.xp, 0);
 const setS = o => { S.set = { ...S.set, ...o, t: Date.now() }; save() };
@@ -144,7 +147,11 @@ function sfx(n) {
   APP?.haptic(n); if (!S.set.sfx) return;
   try { AC ||= new AudioContext(); if (AC.state == 'suspended') AC.resume(); for (const [f, at, len = .13] of SFX[n]) { const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + at; o.type = n == 'move' || n == 'take' ? 'triangle' : 'sine'; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.12, t + .008); g.gain.exponentialRampToValueAtTime(.001, t + len + .06); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + len + .08) } } catch { }
 }
-function toast(t) { $('#toast')?.remove(); document.body.insertAdjacentHTML('beforeend', `<div id="toast" role="status">${esc(t)}</div>`); const e = $('#toast'); setTimeout(() => { e.classList.add('out'); setTimeout(() => e.remove(), 250) }, 2600) }
+// btn and fn: a button in it, such as Undo.
+function toast(t, btn, fn) {
+  $('#toast')?.remove(); document.body.insertAdjacentHTML('beforeend', `<div id="toast" role="status">${esc(t)}${btn ? `<button>${esc(btn)}</button>` : ''}</div>`); const e = $('#toast'), out = () => { e.classList.add('out'); setTimeout(() => e.remove(), 250) };
+  if (btn) $('button', e).onclick = () => { out(); fn() }; setTimeout(out, btn ? 6000 : 2600);
+}
 // A sheet from below. Drag it down or tap outside to close.
 function sheet(html, onClose) {
   const d = document.createElement('div'); d.className = 'sheet'; d.innerHTML = `<div class="scrim"></div><div class="panel" role="dialog" aria-modal="true"><div class="grab" aria-hidden="true"></div><div class="in">${html}</div></div>`; document.body.append(d); const p = $('.panel', d), was = document.activeElement; requestAnimationFrame(() => requestAnimationFrame(() => d.classList.add('on')));
@@ -168,7 +175,7 @@ function play({ k, title, steps, onEnd, key, from, quiet }) {
   }, from);
 }
 function leave() {
-  if (!L) return; const b = L.back; L.clean?.(); L = null;
+  if (!L) return; const b = L.back; L.clean?.(); L = null; X.left();
   morph('close', () => { $('#lesson').hidden = true; $('#lesson').innerHTML = ''; $('#app').inert = false; render(); $('#app').scrollTop = b });
 }
 function show() {
@@ -205,17 +212,17 @@ function show() {
 }
 function end() {
   const { k, right, all, onEnd, quiet } = L; if (L.key) LS.set('pos', null); const was = streak();
-  addXp(PT.end); const extra = onEnd?.() || ''; save(); if (quiet) return leave();
+  addXp(PT.end); let extra = onEnd?.() || '', own = {}; if (extra.m) { own = extra; extra = esc(own.m) } save(); if (quiet) return leave();
   const s = streak(), left = KEYS.filter(x => !did(x)), pts = right * PT.ok + (all - right) * PT.no + PT.end, up = s > was; $('.ltop .bar i').style.transform = 'scaleX(1)';
-  $('.lbody').innerHTML = `<div class="step end"><div class="ringbox">${rings(true)}<div>${flame(s)}<b id="es">${up ? s - 1 : s}</b><span>${s == 1 ? 'day' : 'days'} in a row</span></div></div><h1>${up ? (s == 1 ? 'Your streak starts' : `${s} days in a row`) : 'Lesson complete'}</h1><p>${extra || (left.length ? `Still to do today: ${left.map(x => T[x].name).join(' and ')}.` : 'All three subjects are done for today.')}</p><div class="stats"><div><b id="e1">0</b><small>points</small></div><div><b id="e2">0%</b><small>right first time</small></div></div></div>`;
+  $('.lbody').innerHTML = `<div class="step end"><div class="ringbox">${rings(true)}<div>${flame(s)}<b id="es">${up ? s - 1 : s}</b><span>${s == 1 ? 'day' : 'days'} in a row</span></div></div><h1>${esc(own.t || (up ? (s == 1 ? 'Your streak starts' : `${s} days in a row`) : 'Lesson complete'))}</h1><p>${extra || (left.length ? `Still to do today: ${left.map(x => T[x].name).join(' and ')}.` : 'All three subjects are done for today.')}</p><div class="stats"><div><b id="e1">0</b><small>points</small></div><div><b id="e2">0%</b><small>right first time</small></div></div></div>`;
   $('.foot').className = 'foot'; $('.foot').innerHTML = `<div><button class="btn" id="lb0">Finish</button></div>`; $('#lb0').onclick = leave; $('#lb0').focus({ preventScroll: true });
-  sfx('end'); drawRings($('.end .ringbox')); rise($$('.end>*'), 90, 26); countUp($('#e1'), pts); countUp($('#e2'), all ? Math.round(100 * right / all) : 100, 1100, x => x + '%');
-  setTimeout(() => { const e = $('#es'); if (!e) return; e.textContent = s; pop(e, 1.9); burst(...mid(e), 90, undefined, 1.7) }, 650);
+  sfx(own.calm ? 'tap' : 'end'); drawRings($('.end .ringbox')); rise($$('.end>*'), 90, 26); countUp($('#e1'), pts); countUp($('#e2'), all ? Math.round(100 * right / all) : 100, 1100, x => x + '%');
+  setTimeout(() => { const e = $('#es'); if (!e) return; e.textContent = s; pop(e, 1.9); if (!own.calm) burst(...mid(e), 90, undefined, 1.7) }, 650);
 }
-// Three arcs, one for each subject. An arc closes when the daily goal is reached.
-const part = k => Math.min(1, (S.days[day()]?.[k] || 0) / (S.set.goal || 3));
-const rings = () => `<svg class="rings" viewBox="0 0 220 220" role="img" aria-label="${KEYS.map(k => `${T[k].name} ${did(k) ? 'done' : 'not done'}`).join(', ')}">${KEYS.map((k, i) => { const r = 100 - i * 17, c = 2 * Math.PI * r; return `<g class="${k}" transform="rotate(-90 110 110)"><circle cx="110" cy="110" r="${r}" class="tr"/><circle cx="110" cy="110" r="${r}" class="ar" data-k="${k}" stroke-dasharray="${c}" stroke-dashoffset="${c}"/></g>` }).join('')}</svg>`;
-const drawRings = el => requestAnimationFrame(() => requestAnimationFrame(() => $$('.ar', el).forEach((a, i) => { a.style.transitionDelay = i * 110 + 'ms'; const p = part(a.dataset.k); a.style.strokeDashoffset = a.getAttribute('stroke-dasharray') * (1 - p); a.style.opacity = p ? 1 : 0 })));
+// One arc for each subject. An arc closes when the daily goal is reached.
+const arcs = () => [...KEYS.map(k => [k, T[k].name, Math.min(1, (S.days[day()]?.[k] || 0) / (S.set.goal || 3))]), ...X.arcs()];
+const rings = () => { const A = arcs(), w = A.length > 3 ? 12 : 17; return `<svg class="rings ${A.length > 3 ? 'r5' : ''}" viewBox="0 0 220 220" role="img" aria-label="${A.map(([, n, p]) => `${n} ${p >= 1 ? 'done' : p ? 'started' : 'not done'}`).join(', ')}">${A.map(([k, , p], i) => { const r = 100 - i * w, c = 2 * Math.PI * r; return `<g class="${k}" transform="rotate(-90 110 110)"><circle cx="110" cy="110" r="${r}" class="tr"/><circle cx="110" cy="110" r="${r}" class="ar" data-p="${p}" stroke-dasharray="${c}" stroke-dashoffset="${c}"/></g>` }).join('')}</svg>` };
+const drawRings = el => requestAnimationFrame(() => requestAnimationFrame(() => $$('.ar', el).forEach((a, i) => { a.style.transitionDelay = i * 110 + 'ms'; const p = +a.dataset.p; a.style.strokeDashoffset = a.getAttribute('stroke-dasharray') * (1 - p); a.style.opacity = p ? 1 : 0 })));
 // a multiple-choice step used by all subjects
 // pics: a picture for each option, shown in place of its text
 function choice({ tag, q, body = '', o, a, why = '', two, big, han, pics, onShow, after }) {
