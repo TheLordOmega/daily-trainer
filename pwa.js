@@ -1,6 +1,6 @@
 // The installed web app: install button, notifications, back button. It offers the same calls as the Android app (TrainerApp), so the pages need no second version.
 (() => {
-  const VER = '31 December 2026', KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
+  const VER = '1 January 2027', KEY = 'BFNzn1C7z4VQCANLQK9vhgCRvffhth2XsWD1qTq_lEcTgC2ISK8FFW5gg_giUS-uM6_rsPEzPehQBkMJVJyUNBc'; // public half of the push key
   const nav = navigator, alone = () => matchMedia('(display-mode: standalone)').matches || nav.standalone === true, say = t => window.toast?.(t);
   let ask = null, reg = null, box = null; const swr = 'serviceWorker' in nav ? nav.serviceWorker.register('sw.js').then(() => nav.serviceWorker.ready).then(r => reg = r).catch(() => null) : Promise.resolve(null);
   const event = () => window.appEvent?.('notif');
